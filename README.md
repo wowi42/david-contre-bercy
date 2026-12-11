@@ -1,17 +1,19 @@
 # David contre Bercy
 
-Base documentaire pour étudier l’adaptation en France du **Small Business Act américain** et, plus largement, d’instruments de développement des petites entreprises : commande publique, financement, innovation et simplification réglementaire.
+Base documentaire et proposition politique pour une France favorable aux TPE/PME : adaptation du **Small Business Act américain**, commande publique, financement, innovation, droit du travail et simplification administrative.
 
-Le dépôt contient un corpus de sources et une première matrice comparative. Il ne contient pas encore de projet de loi ni de traduction annotée.
+Le dépôt contient un corpus de sources et leurs conversions Markdown, une matrice comparative et une proposition pour l’élection présidentielle de 2027. Il ne contient pas encore de projet de loi ni de traduction annotée.
 
 ## Accès rapide
 
+- [Proposition politique TPE/PME pour 2027](analyse/proposition-vision-pme-tpe-france.md) : vision, mesures, calendrier, financement et indicateurs.
 - [Matrice de transposition en France](analyse/matrice-transposition.md) : 23 mécanismes comparés, options, contraintes juridiques et feuille de route.
+- [Corpus converti en Markdown](markdown/README.md) : 47 documents avec provenance et numéros de page.
 - [Index détaillé des sources](SOURCES.md) : provenance, millésime, liens officiels et documents non archivés.
 - [Small Business Act consolidé](sources/etats-unis/legislation/small-business-act-consolide-2026.pdf) : version GPO incorporant les modifications jusqu’à la Public Law 119-83 du 13 avril 2026.
 - [An Overview of Small Business Contracting](sources/etats-unis/analyses/crs-r45576-version35-2026-07-21-small-business-contracting.pdf) : synthèse du Congressional Research Service du 21 juillet 2026.
 - [United States Code, titre 15, chapitre 14A](sources/etats-unis/legislation/uscode-2024-titre15-chapitre14a.html) : version HTML de l’édition 2024.
-- [Code de la commande publique](sources/france/legislation/code-commande-publique-edition-2025-01-28-miroir-droit-org.pdf) : copie miroir de janvier 2025, à contrôler contre [la version courante de Légifrance](https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000037701019/).
+- [Code de la commande publique](sources/france/legislation/code-commande-publique-edition-2026-12-04-miroir-droit-org.pdf) : édition miroir du 4 décembre 2026, à contrôler contre [la version courante de Légifrance](https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000037701019/).
 
 ## Organisation du corpus
 
@@ -19,11 +21,13 @@ Le dépôt contient un corpus de sources et une première matrice comparative. I
 - `sources/etats-unis/legislation/` : Small Business Act, Small Business Investment Act et Regulatory Flexibility Act.
 - `sources/etats-unis/reglementation/` : règlements SBA de l’eCFR, partie 19 du FAR et clauses 52.219.
 - `sources/etats-unis/analyses/` : rapports du Congressional Research Service et guide de déviation du FAR, distincts des textes normatifs.
-- `sources/france/` : droit français de la commande publique ; les données et guides disponibles seulement en ligne sont référencés dans l’index.
+- `sources/france/` : droit français de la commande publique et du travail, simplification administrative, données et guides.
 - `sources/cadre-international/` : directives européennes, définition européenne des PME, aides d’État et Accord sur les marchés publics de l’OMC.
-- `analyse/` : matrice comparative, options de transposition et cadre d’évaluation.
+- `markdown/` : conversion du corpus en Markdown, avec provenance et pages d’origine.
+- `analyse/` : matrice comparative, proposition politique et cadre d’évaluation.
+- `tools/` : script reproductible de conversion et dépendance Python.
 
-Le corpus comporte **43 fichiers sources locaux**, auxquels s’ajoute la matrice d’analyse. La collecte et la consultation des sources datent du **11 décembre 2026**.
+Le corpus comporte **47 fichiers sources locaux**, auxquels s’ajoutent leurs conversions Markdown et les analyses. La collecte et la consultation des sources datent du **11 décembre 2026**.
 
 ## Points de lecture
 
@@ -36,7 +40,7 @@ Pour une adaptation française, ces mécanismes devront être comparés au Code 
 ## Précautions
 
 - Les fichiers sont des instantanés ; ils ne se mettent pas à jour automatiquement.
-- Les sources officielles sont privilégiées. La seule copie miroir clairement identifiée est le Code de la commande publique de janvier 2025, qui ne représente pas l’état du droit français à la date de collecte.
+- Les sources officielles sont privilégiées. Les miroirs droit.org sont explicitement identifiés et datés ; les versions en ligne de Légifrance restent à contrôler pour le droit en vigueur.
 - Une compilation du GPO incorpore des amendements mais ne constitue pas une nouvelle loi. Les *Statutes at Large*, l’United States Code et les textes modificatifs restent nécessaires à l’analyse juridique.
 - Les rapports CRS et GAO sont des analyses, non des textes normatifs. Le guide « FAR Overhaul » décrit un modèle de déviation et ne remplace ni le FAR ni les éventuelles déviations adoptées par chaque agence.
 - Les documents disponibles uniquement en ligne et les téléchargements refusés par les serveurs sont explicitement signalés dans [SOURCES.md](SOURCES.md).
