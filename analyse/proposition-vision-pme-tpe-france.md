@@ -42,6 +42,19 @@ Les microentreprises et les PME hors microentreprises représentent respectiveme
 
 **Principe de vocabulaire :** « microentreprise » renvoie ici à la définition statistique européenne et française, et non au seul régime fiscal et social du micro-entrepreneur. Les propositions distingueront toujours ces notions.
 
+### 2.1. Ce que disent les dirigeants sur le temps et la complexité
+
+Les enquêtes permettent de documenter le problème sans le réduire à une impression :
+
+- **82 % des dirigeants de TPE-PME rencontrent au moins une démarche compliquée**, et **74 %** estiment que la complexité leur coûte du temps. Près de la moitié font appel à des prestataires externes.
+- L’Insee mesure **42 minutes par enquête statistique pour une microentreprise** et **2 h 14 pour une PME hors microentreprise**. Les 10 % qui déclarent le plus de temps dépassent respectivement **1 h 15 et 5 heures**. Ce temps inclut recherche de données et remplissage ; il ne mesure pas toute l’administration et ne doit pas être annualisé mécaniquement.
+- Les obligations environnementales, l’obtention d’une aide publique ou d’un crédit d’impôt et la rupture d’un contrat de travail sont chacun jugés compliqués par environ **60 % des dirigeants ayant effectué ces démarches**.
+- L’Observatoire des délais de paiement estime à **15 milliards d’euros** la trésorerie dont les PME auraient bénéficié en l’absence de retards en 2024, dont **4 milliards pour les microentreprises**.
+- **49 % des dirigeants se sentent isolés** et **63 %** citent la complexité réglementaire comme facteur aggravant. **75 %** se sont récemment interrogés sur le sens de leur engagement entrepreneurial.
+- Les autres freins demeurent : **60 %** perçoivent l’insuffisance de la demande comme un problème, **34 %** une trésorerie difficile et **37 %** des difficultés de recrutement.
+
+Ces chiffres justifient une politique qui agisse sur les formulaires et les textes, mais aussi sur les délais, les interlocuteurs, la trésorerie et la charge mentale. La méthodologie et les limites de chaque enquête sont détaillées dans [Chiffres sur les dirigeants de TPE/PME](chiffres-dirigeants-tpe-pme.md).
+
 ## 3. Un Small Business Act français : une loi-cadre, pas une copie américaine
 
 ### 3.1. Objet de la loi-cadre
@@ -357,6 +370,7 @@ Les données seront publiées avec leur méthodologie, leurs limites et les effe
 ### Données
 
 - [Insee, *Le tissu productif français par catégorie d’entreprises en 2023*](../markdown/france/donnees-et-guides/insee-tissu-productif-2023.md), Insee Focus n° 372, décembre 2025 : entreprises, emploi, valeur ajoutée, secteurs et exportations.
+- [Chiffres sur les dirigeants de TPE/PME](chiffres-dirigeants-tpe-pme.md) : temps déclaré par enquête, complexité ressentie, coût externe, retards de paiement, isolement et limites méthodologiques.
 - [OECP, *2024, les chiffres des marchés publics*](https://www.economie.gouv.fr/files/files/directions_services/daj/media-document/Recensement2024-0326DEF.pdf), mars 2026 : 223 383 marchés, 233,3 milliards d’euros, 60 % des marchés TPE/PME en nombre et 25 % en montant. Les changements de couverture et l’intégration de la défense interdisent une lecture causale simple des séries.
 
 ### Droit du travail et administration
