@@ -1,0 +1,57 @@
+# Corpus converti en Markdown
+
+Les originaux sont conservés dans `sources/`. Les fichiers convertis reproduisent leur arborescence dans `markdown/`.
+Chaque conversion indique le fichier d’origine et, pour les PDF, les numéros de page.
+Les conversions automatiques sont des aides à la recherche et à la rédaction : le document d’origine fait foi en cas d’écart.
+
+**47 documents convertis.**
+
+| Document Markdown | Origine | Caractères | Statut |
+| --- | --- | ---: | --- |
+| [markdown/cadre-international/directive-2014-23-ue-concessions-fr.md](cadre-international/directive-2014-23-ue-concessions-fr.md) | `sources/cadre-international/directive-2014-23-ue-concessions-fr.html` | 275193 | ok |
+| [markdown/cadre-international/directive-2014-24-ue-marches-publics-fr.md](cadre-international/directive-2014-24-ue-marches-publics-fr.md) | `sources/cadre-international/directive-2014-24-ue-marches-publics-fr.html` | 606251 | ok |
+| [markdown/cadre-international/directive-2014-25-ue-secteurs-speciaux-fr.md](cadre-international/directive-2014-25-ue-secteurs-speciaux-fr.md) | `sources/cadre-international/directive-2014-25-ue-secteurs-speciaux-fr.html` | 524787 | ok |
+| [markdown/cadre-international/omc-accord-marches-publics-avec-bonnes-pratiques-pme-2024-en.md](cadre-international/omc-accord-marches-publics-avec-bonnes-pratiques-pme-2024-en.md) | `sources/cadre-international/omc-accord-marches-publics-avec-bonnes-pratiques-pme-2024-en.pdf` | 222407 | ok |
+| [markdown/cadre-international/omc-accord-marches-publics-revise-2012-en.md](cadre-international/omc-accord-marches-publics-revise-2012-en.md) | `sources/cadre-international/omc-accord-marches-publics-revise-2012-en.html` | 75735 | ok |
+| [markdown/cadre-international/recommandation-2003-361-ce-definition-pme-fr.md](cadre-international/recommandation-2003-361-ce-definition-pme-fr.md) | `sources/cadre-international/recommandation-2003-361-ce-definition-pme-fr.md` | 25948 | ok |
+| [markdown/cadre-international/reglement-2023-2831-de-minimis-fr.md](cadre-international/reglement-2023-2831-de-minimis-fr.md) | `sources/cadre-international/reglement-2023-2831-de-minimis-fr.html` | 56143 | ok |
+| [markdown/cadre-international/tfue-article-107-aides-etat-fr.md](cadre-international/tfue-article-107-aides-etat-fr.md) | `sources/cadre-international/tfue-article-107-aides-etat-fr.html` | 2877 | ok |
+| [markdown/etats-unis/analyses/crs-if12852-version6-2026-09-08-federal-contract-set-asides.md](etats-unis/analyses/crs-if12852-version6-2026-09-08-federal-contract-set-asides.md) | `sources/etats-unis/analyses/crs-if12852-version6-2026-09-08-federal-contract-set-asides.pdf` | 10924 | ok |
+| [markdown/etats-unis/analyses/crs-if12853-version9-2026-09-08-sole-source-contracts.md](etats-unis/analyses/crs-if12853-version9-2026-09-08-sole-source-contracts.md) | `sources/etats-unis/analyses/crs-if12853-version9-2026-09-08-sole-source-contracts.pdf` | 11520 | ok |
+| [markdown/etats-unis/analyses/crs-if13046-2025-06-26-rule-of-two.md](etats-unis/analyses/crs-if13046-2025-06-26-rule-of-two.md) | `sources/etats-unis/analyses/crs-if13046-2025-06-26-rule-of-two.pdf` | 7109 | ok |
+| [markdown/etats-unis/analyses/crs-r45576-version35-2026-07-21-small-business-contracting.md](etats-unis/analyses/crs-r45576-version35-2026-07-21-small-business-contracting.md) | `sources/etats-unis/analyses/crs-r45576-version35-2026-07-21-small-business-contracting.pdf` | 126868 | ok |
+| [markdown/etats-unis/analyses/far-overhaul-partie-19-guide-deviation.md](etats-unis/analyses/far-overhaul-partie-19-guide-deviation.md) | `sources/etats-unis/analyses/far-overhaul-partie-19-guide-deviation.html` | 200629 | ok |
+| [markdown/etats-unis/histoire/1953-pl-83-163-small-business-act-67-stat-230.md](etats-unis/histoire/1953-pl-83-163-small-business-act-67-stat-230.md) | `sources/etats-unis/histoire/1953-pl-83-163-small-business-act-67-stat-230.pdf` | 42658 | ok |
+| [markdown/etats-unis/histoire/1958-pl-85-536-small-business-act-72-stat-384.md](etats-unis/histoire/1958-pl-85-536-small-business-act-72-stat-384.md) | `sources/etats-unis/histoire/1958-pl-85-536-small-business-act-72-stat-384.pdf` | 50692 | ok |
+| [markdown/etats-unis/legislation/2026-pl-119-83-small-business-innovation-economic-security-act.md](etats-unis/legislation/2026-pl-119-83-small-business-innovation-economic-security-act.md) | `sources/etats-unis/legislation/2026-pl-119-83-small-business-innovation-economic-security-act.html` | 37973 | ok |
+| [markdown/etats-unis/legislation/2026-pl-119-83-small-business-innovation-economic-security-act.md](etats-unis/legislation/2026-pl-119-83-small-business-innovation-economic-security-act.md) | `sources/etats-unis/legislation/2026-pl-119-83-small-business-innovation-economic-security-act.pdf` | 40530 | ok |
+| [markdown/etats-unis/legislation/small-business-act-consolide-2026.md](etats-unis/legislation/small-business-act-consolide-2026.md) | `sources/etats-unis/legislation/small-business-act-consolide-2026.pdf` | 1105862 | ok |
+| [markdown/etats-unis/legislation/small-business-investment-act-consolide-2026.md](etats-unis/legislation/small-business-investment-act-consolide-2026.md) | `sources/etats-unis/legislation/small-business-investment-act-consolide-2026.pdf` | 281940 | ok |
+| [markdown/etats-unis/legislation/uscode-2024-titre15-chapitre14a.md](etats-unis/legislation/uscode-2024-titre15-chapitre14a.md) | `sources/etats-unis/legislation/uscode-2024-titre15-chapitre14a.html` | 2045589 | ok |
+| [markdown/etats-unis/legislation/uscode-2024-titre31-chapitre39-prompt-payment-act.md](etats-unis/legislation/uscode-2024-titre31-chapitre39-prompt-payment-act.md) | `sources/etats-unis/legislation/uscode-2024-titre31-chapitre39-prompt-payment-act.html` | 55960 | ok |
+| [markdown/etats-unis/legislation/uscode-2024-titre5-chapitre6-regulatory-flexibility-act.md](etats-unis/legislation/uscode-2024-titre5-chapitre6-regulatory-flexibility-act.md) | `sources/etats-unis/legislation/uscode-2024-titre5-chapitre6-regulatory-flexibility-act.html` | 440061 | ok |
+| [markdown/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-121.md](etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-121.md) | `sources/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-121.xml` | 283469 | ok |
+| [markdown/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-124.md](etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-124.md) | `sources/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-124.xml` | 276529 | ok |
+| [markdown/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-125.md](etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-125.md) | `sources/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-125.xml` | 204202 | ok |
+| [markdown/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-126.md](etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-126.md) | `sources/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-126.xml` | 137001 | ok |
+| [markdown/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-127.md](etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-127.md) | `sources/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-127.xml` | 102328 | ok |
+| [markdown/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-128.md](etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-128.md) | `sources/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-128.xml` | 92421 | ok |
+| [markdown/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-134.md](etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-134.md) | `sources/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-134.xml` | 161082 | ok |
+| [markdown/etats-unis/reglementation/far/far-52.219-1.md](etats-unis/reglementation/far/far-52.219-1.md) | `sources/etats-unis/reglementation/far/far-52.219-1.html` | 18819 | ok |
+| [markdown/etats-unis/reglementation/far/far-52.219-14.md](etats-unis/reglementation/far/far-52.219-14.md) | `sources/etats-unis/reglementation/far/far-52.219-14.html` | 9852 | ok |
+| [markdown/etats-unis/reglementation/far/far-52.219-27.md](etats-unis/reglementation/far/far-52.219-27.md) | `sources/etats-unis/reglementation/far/far-52.219-27.html` | 8115 | ok |
+| [markdown/etats-unis/reglementation/far/far-52.219-28.md](etats-unis/reglementation/far/far-52.219-28.md) | `sources/etats-unis/reglementation/far/far-52.219-28.html` | 14670 | ok |
+| [markdown/etats-unis/reglementation/far/far-52.219-29.md](etats-unis/reglementation/far/far-52.219-29.md) | `sources/etats-unis/reglementation/far/far-52.219-29.html` | 7017 | ok |
+| [markdown/etats-unis/reglementation/far/far-52.219-30.md](etats-unis/reglementation/far/far-52.219-30.md) | `sources/etats-unis/reglementation/far/far-52.219-30.html` | 7332 | ok |
+| [markdown/etats-unis/reglementation/far/far-52.219-33.md](etats-unis/reglementation/far/far-52.219-33.md) | `sources/etats-unis/reglementation/far/far-52.219-33.html` | 7239 | ok |
+| [markdown/etats-unis/reglementation/far/far-52.219-4.md](etats-unis/reglementation/far/far-52.219-4.md) | `sources/etats-unis/reglementation/far/far-52.219-4.html` | 5415 | ok |
+| [markdown/etats-unis/reglementation/far/far-52.219-6.md](etats-unis/reglementation/far/far-52.219-6.md) | `sources/etats-unis/reglementation/far/far-52.219-6.html` | 5751 | ok |
+| [markdown/etats-unis/reglementation/far/far-52.219-8.md](etats-unis/reglementation/far/far-52.219-8.md) | `sources/etats-unis/reglementation/far/far-52.219-8.html` | 12440 | ok |
+| [markdown/etats-unis/reglementation/far/far-52.219-9.md](etats-unis/reglementation/far/far-52.219-9.md) | `sources/etats-unis/reglementation/far/far-52.219-9.html` | 63325 | ok |
+| [markdown/etats-unis/reglementation/far/far-partie-19-small-business-programs.md](etats-unis/reglementation/far/far-partie-19-small-business-programs.md) | `sources/etats-unis/reglementation/far/far-partie-19-small-business-programs.html` | 306457 | ok |
+| [markdown/etats-unis/reglementation/far/far-sous-partie-32.9-prompt-payment.md](etats-unis/reglementation/far/far-sous-partie-32.9-prompt-payment.md) | `sources/etats-unis/reglementation/far/far-sous-partie-32.9-prompt-payment.html` | 36692 | ok |
+| [markdown/france/donnees-et-guides/insee-tissu-productif-2023.md](france/donnees-et-guides/insee-tissu-productif-2023.md) | `sources/france/donnees-et-guides/insee-tissu-productif-2023.html` | 46094 | ok |
+| [markdown/france/legislation/code-commande-publique-edition-2026-12-04-miroir-droit-org.md](france/legislation/code-commande-publique-edition-2026-12-04-miroir-droit-org.md) | `sources/france/legislation/code-commande-publique-edition-2026-12-04-miroir-droit-org.pdf` | 1490444 | ok |
+| [markdown/france/simplification-administrative/crpa-edition-2026-11-23-miroir-droit-org.md](france/simplification-administrative/crpa-edition-2026-11-23-miroir-droit-org.md) | `sources/france/simplification-administrative/crpa-edition-2026-11-23-miroir-droit-org.pdf` | 476125 | ok |
+| [markdown/france/simplification-administrative/loi-2018-727-article-9.md](france/simplification-administrative/loi-2018-727-article-9.md) | `sources/france/simplification-administrative/loi-2018-727-article-9.md` | 14569 | ok |
+| [markdown/france/travail/code-du-travail-edition-2026-12-08-miroir-droit-org.md](france/travail/code-du-travail-edition-2026-12-08-miroir-droit-org.md) | `sources/france/travail/code-du-travail-edition-2026-12-08-miroir-droit-org.pdf` | 9840659 | ok |

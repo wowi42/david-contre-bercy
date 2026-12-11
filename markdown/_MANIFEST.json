@@ -1,0 +1,378 @@
+[
+  {
+    "source": "sources/cadre-international/directive-2014-23-ue-concessions-fr.html",
+    "markdown": "markdown/cadre-international/directive-2014-23-ue-concessions-fr.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 275193,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/cadre-international/directive-2014-24-ue-marches-publics-fr.html",
+    "markdown": "markdown/cadre-international/directive-2014-24-ue-marches-publics-fr.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 606251,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/cadre-international/directive-2014-25-ue-secteurs-speciaux-fr.html",
+    "markdown": "markdown/cadre-international/directive-2014-25-ue-secteurs-speciaux-fr.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 524787,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/cadre-international/omc-accord-marches-publics-avec-bonnes-pratiques-pme-2024-en.pdf",
+    "markdown": "markdown/cadre-international/omc-accord-marches-publics-avec-bonnes-pratiques-pme-2024-en.md",
+    "conversion": "pypdf",
+    "pages": 150,
+    "caracteres": 222407,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/cadre-international/omc-accord-marches-publics-revise-2012-en.html",
+    "markdown": "markdown/cadre-international/omc-accord-marches-publics-revise-2012-en.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 75735,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/cadre-international/recommandation-2003-361-ce-definition-pme-fr.md",
+    "markdown": "markdown/cadre-international/recommandation-2003-361-ce-definition-pme-fr.md",
+    "conversion": "copie-markdown",
+    "pages": null,
+    "caracteres": 25948,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/cadre-international/reglement-2023-2831-de-minimis-fr.html",
+    "markdown": "markdown/cadre-international/reglement-2023-2831-de-minimis-fr.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 56143,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/cadre-international/tfue-article-107-aides-etat-fr.html",
+    "markdown": "markdown/cadre-international/tfue-article-107-aides-etat-fr.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 2877,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/analyses/crs-if12852-version6-2026-09-08-federal-contract-set-asides.pdf",
+    "markdown": "markdown/etats-unis/analyses/crs-if12852-version6-2026-09-08-federal-contract-set-asides.md",
+    "conversion": "pypdf",
+    "pages": 3,
+    "caracteres": 10924,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/analyses/crs-if12853-version9-2026-09-08-sole-source-contracts.pdf",
+    "markdown": "markdown/etats-unis/analyses/crs-if12853-version9-2026-09-08-sole-source-contracts.md",
+    "conversion": "pypdf",
+    "pages": 3,
+    "caracteres": 11520,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/analyses/crs-if13046-2025-06-26-rule-of-two.pdf",
+    "markdown": "markdown/etats-unis/analyses/crs-if13046-2025-06-26-rule-of-two.md",
+    "conversion": "pypdf",
+    "pages": 3,
+    "caracteres": 7109,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/analyses/crs-r45576-version35-2026-07-21-small-business-contracting.pdf",
+    "markdown": "markdown/etats-unis/analyses/crs-r45576-version35-2026-07-21-small-business-contracting.md",
+    "conversion": "pypdf",
+    "pages": 36,
+    "caracteres": 126868,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/analyses/far-overhaul-partie-19-guide-deviation.html",
+    "markdown": "markdown/etats-unis/analyses/far-overhaul-partie-19-guide-deviation.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 200629,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/histoire/1953-pl-83-163-small-business-act-67-stat-230.pdf",
+    "markdown": "markdown/etats-unis/histoire/1953-pl-83-163-small-business-act-67-stat-230.md",
+    "conversion": "pypdf",
+    "pages": 11,
+    "caracteres": 42658,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/histoire/1958-pl-85-536-small-business-act-72-stat-384.pdf",
+    "markdown": "markdown/etats-unis/histoire/1958-pl-85-536-small-business-act-72-stat-384.md",
+    "conversion": "pypdf",
+    "pages": 13,
+    "caracteres": 50692,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/legislation/2026-pl-119-83-small-business-innovation-economic-security-act.html",
+    "markdown": "markdown/etats-unis/legislation/2026-pl-119-83-small-business-innovation-economic-security-act.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 37973,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/legislation/2026-pl-119-83-small-business-innovation-economic-security-act.pdf",
+    "markdown": "markdown/etats-unis/legislation/2026-pl-119-83-small-business-innovation-economic-security-act.md",
+    "conversion": "pypdf",
+    "pages": 15,
+    "caracteres": 40530,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/legislation/small-business-act-consolide-2026.pdf",
+    "markdown": "markdown/etats-unis/legislation/small-business-act-consolide-2026.md",
+    "conversion": "pypdf",
+    "pages": 372,
+    "caracteres": 1105862,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/legislation/small-business-investment-act-consolide-2026.pdf",
+    "markdown": "markdown/etats-unis/legislation/small-business-investment-act-consolide-2026.md",
+    "conversion": "pypdf",
+    "pages": 93,
+    "caracteres": 281940,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/legislation/uscode-2024-titre15-chapitre14a.html",
+    "markdown": "markdown/etats-unis/legislation/uscode-2024-titre15-chapitre14a.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 2045589,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/legislation/uscode-2024-titre31-chapitre39-prompt-payment-act.html",
+    "markdown": "markdown/etats-unis/legislation/uscode-2024-titre31-chapitre39-prompt-payment-act.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 55960,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/legislation/uscode-2024-titre5-chapitre6-regulatory-flexibility-act.html",
+    "markdown": "markdown/etats-unis/legislation/uscode-2024-titre5-chapitre6-regulatory-flexibility-act.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 440061,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-121.xml",
+    "markdown": "markdown/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-121.md",
+    "conversion": "xml-elementtree",
+    "pages": null,
+    "caracteres": 283469,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-124.xml",
+    "markdown": "markdown/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-124.md",
+    "conversion": "xml-elementtree",
+    "pages": null,
+    "caracteres": 276529,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-125.xml",
+    "markdown": "markdown/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-125.md",
+    "conversion": "xml-elementtree",
+    "pages": null,
+    "caracteres": 204202,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-126.xml",
+    "markdown": "markdown/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-126.md",
+    "conversion": "xml-elementtree",
+    "pages": null,
+    "caracteres": 137001,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-127.xml",
+    "markdown": "markdown/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-127.md",
+    "conversion": "xml-elementtree",
+    "pages": null,
+    "caracteres": 102328,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-128.xml",
+    "markdown": "markdown/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-128.md",
+    "conversion": "xml-elementtree",
+    "pages": null,
+    "caracteres": 92421,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-134.xml",
+    "markdown": "markdown/etats-unis/reglementation/ecfr-2026-11-17-13-cfr-partie-134.md",
+    "conversion": "xml-elementtree",
+    "pages": null,
+    "caracteres": 161082,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/reglementation/far/far-52.219-1.html",
+    "markdown": "markdown/etats-unis/reglementation/far/far-52.219-1.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 18819,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/reglementation/far/far-52.219-14.html",
+    "markdown": "markdown/etats-unis/reglementation/far/far-52.219-14.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 9852,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/reglementation/far/far-52.219-27.html",
+    "markdown": "markdown/etats-unis/reglementation/far/far-52.219-27.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 8115,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/reglementation/far/far-52.219-28.html",
+    "markdown": "markdown/etats-unis/reglementation/far/far-52.219-28.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 14670,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/reglementation/far/far-52.219-29.html",
+    "markdown": "markdown/etats-unis/reglementation/far/far-52.219-29.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 7017,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/reglementation/far/far-52.219-30.html",
+    "markdown": "markdown/etats-unis/reglementation/far/far-52.219-30.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 7332,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/reglementation/far/far-52.219-33.html",
+    "markdown": "markdown/etats-unis/reglementation/far/far-52.219-33.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 7239,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/reglementation/far/far-52.219-4.html",
+    "markdown": "markdown/etats-unis/reglementation/far/far-52.219-4.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 5415,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/reglementation/far/far-52.219-6.html",
+    "markdown": "markdown/etats-unis/reglementation/far/far-52.219-6.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 5751,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/reglementation/far/far-52.219-8.html",
+    "markdown": "markdown/etats-unis/reglementation/far/far-52.219-8.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 12440,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/reglementation/far/far-52.219-9.html",
+    "markdown": "markdown/etats-unis/reglementation/far/far-52.219-9.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 63325,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/reglementation/far/far-partie-19-small-business-programs.html",
+    "markdown": "markdown/etats-unis/reglementation/far/far-partie-19-small-business-programs.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 306457,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/etats-unis/reglementation/far/far-sous-partie-32.9-prompt-payment.html",
+    "markdown": "markdown/etats-unis/reglementation/far/far-sous-partie-32.9-prompt-payment.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 36692,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/donnees-et-guides/insee-tissu-productif-2023.html",
+    "markdown": "markdown/france/donnees-et-guides/insee-tissu-productif-2023.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 46094,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/legislation/code-commande-publique-edition-2026-12-04-miroir-droit-org.pdf",
+    "markdown": "markdown/france/legislation/code-commande-publique-edition-2026-12-04-miroir-droit-org.md",
+    "conversion": "pypdf",
+    "pages": 485,
+    "caracteres": 1490444,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/simplification-administrative/crpa-edition-2026-11-23-miroir-droit-org.pdf",
+    "markdown": "markdown/france/simplification-administrative/crpa-edition-2026-11-23-miroir-droit-org.md",
+    "conversion": "pypdf",
+    "pages": 169,
+    "caracteres": 476125,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/simplification-administrative/loi-2018-727-article-9.md",
+    "markdown": "markdown/france/simplification-administrative/loi-2018-727-article-9.md",
+    "conversion": "copie-markdown",
+    "pages": null,
+    "caracteres": 14569,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/travail/code-du-travail-edition-2026-12-08-miroir-droit-org.pdf",
+    "markdown": "markdown/france/travail/code-du-travail-edition-2026-12-08-miroir-droit-org.md",
+    "conversion": "pypdf",
+    "pages": 2793,
+    "caracteres": 9840659,
+    "statut": "ok"
+  }
+]
