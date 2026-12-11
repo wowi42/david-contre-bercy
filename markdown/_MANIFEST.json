@@ -1,5 +1,13 @@
 [
   {
+    "source": "sources/cadre-international/commission-once-only-couts-administratifs-2024.html",
+    "markdown": "markdown/cadre-international/commission-once-only-couts-administratifs-2024.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 5674,
+    "statut": "ok"
+  },
+  {
     "source": "sources/cadre-international/directive-2014-23-ue-concessions-fr.html",
     "markdown": "markdown/cadre-international/directive-2014-23-ue-concessions-fr.md",
     "conversion": "html-parser",
@@ -336,11 +344,51 @@
     "statut": "ok"
   },
   {
+    "source": "sources/france/donnees-et-guides/bpifrance-le-lab-complexite-tpe-pme-fevrier-2025.md",
+    "markdown": "markdown/france/donnees-et-guides/bpifrance-le-lab-complexite-tpe-pme-fevrier-2025.md",
+    "conversion": "copie-markdown",
+    "pages": null,
+    "caracteres": 3489,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/donnees-et-guides/bpifrance-solitude-dirigeants-pme-2026.md",
+    "markdown": "markdown/france/donnees-et-guides/bpifrance-solitude-dirigeants-pme-2026.md",
+    "conversion": "copie-markdown",
+    "pages": null,
+    "caracteres": 2826,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/donnees-et-guides/commission-rapport-pays-france-2024.pdf",
+    "markdown": "markdown/france/donnees-et-guides/commission-rapport-pays-france-2024.md",
+    "conversion": "pypdf",
+    "pages": 85,
+    "caracteres": 288543,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/donnees-et-guides/insee-charge-reponse-2023.html",
+    "markdown": "markdown/france/donnees-et-guides/insee-charge-reponse-2023.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 21720,
+    "statut": "ok"
+  },
+  {
     "source": "sources/france/donnees-et-guides/insee-tissu-productif-2023.html",
     "markdown": "markdown/france/donnees-et-guides/insee-tissu-productif-2023.md",
     "conversion": "html-parser",
     "pages": null,
     "caracteres": 46094,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/donnees-et-guides/observatoire-delais-paiement-2024.pdf",
+    "markdown": "markdown/france/donnees-et-guides/observatoire-delais-paiement-2024.md",
+    "conversion": "pypdf",
+    "pages": 70,
+    "caracteres": 183241,
     "statut": "ok"
   },
   {

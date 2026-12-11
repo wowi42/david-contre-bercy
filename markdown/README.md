@@ -4,10 +4,11 @@ Les originaux sont conservés dans `sources/`. Les fichiers convertis reproduise
 Chaque conversion indique le fichier d’origine et, pour les PDF, les numéros de page.
 Les conversions automatiques sont des aides à la recherche et à la rédaction : le document d’origine fait foi en cas d’écart.
 
-**47 documents convertis.**
+**53 documents convertis.**
 
 | Document Markdown | Origine | Caractères | Statut |
 | --- | --- | ---: | --- |
+| [markdown/cadre-international/commission-once-only-couts-administratifs-2024.md](cadre-international/commission-once-only-couts-administratifs-2024.md) | `sources/cadre-international/commission-once-only-couts-administratifs-2024.html` | 5674 | ok |
 | [markdown/cadre-international/directive-2014-23-ue-concessions-fr.md](cadre-international/directive-2014-23-ue-concessions-fr.md) | `sources/cadre-international/directive-2014-23-ue-concessions-fr.html` | 275193 | ok |
 | [markdown/cadre-international/directive-2014-24-ue-marches-publics-fr.md](cadre-international/directive-2014-24-ue-marches-publics-fr.md) | `sources/cadre-international/directive-2014-24-ue-marches-publics-fr.html` | 606251 | ok |
 | [markdown/cadre-international/directive-2014-25-ue-secteurs-speciaux-fr.md](cadre-international/directive-2014-25-ue-secteurs-speciaux-fr.md) | `sources/cadre-international/directive-2014-25-ue-secteurs-speciaux-fr.html` | 524787 | ok |
@@ -50,7 +51,12 @@ Les conversions automatiques sont des aides à la recherche et à la rédaction 
 | [markdown/etats-unis/reglementation/far/far-52.219-9.md](etats-unis/reglementation/far/far-52.219-9.md) | `sources/etats-unis/reglementation/far/far-52.219-9.html` | 63325 | ok |
 | [markdown/etats-unis/reglementation/far/far-partie-19-small-business-programs.md](etats-unis/reglementation/far/far-partie-19-small-business-programs.md) | `sources/etats-unis/reglementation/far/far-partie-19-small-business-programs.html` | 306457 | ok |
 | [markdown/etats-unis/reglementation/far/far-sous-partie-32.9-prompt-payment.md](etats-unis/reglementation/far/far-sous-partie-32.9-prompt-payment.md) | `sources/etats-unis/reglementation/far/far-sous-partie-32.9-prompt-payment.html` | 36692 | ok |
+| [markdown/france/donnees-et-guides/bpifrance-le-lab-complexite-tpe-pme-fevrier-2025.md](france/donnees-et-guides/bpifrance-le-lab-complexite-tpe-pme-fevrier-2025.md) | `sources/france/donnees-et-guides/bpifrance-le-lab-complexite-tpe-pme-fevrier-2025.md` | 3489 | ok |
+| [markdown/france/donnees-et-guides/bpifrance-solitude-dirigeants-pme-2026.md](france/donnees-et-guides/bpifrance-solitude-dirigeants-pme-2026.md) | `sources/france/donnees-et-guides/bpifrance-solitude-dirigeants-pme-2026.md` | 2826 | ok |
+| [markdown/france/donnees-et-guides/commission-rapport-pays-france-2024.md](france/donnees-et-guides/commission-rapport-pays-france-2024.md) | `sources/france/donnees-et-guides/commission-rapport-pays-france-2024.pdf` | 288543 | ok |
+| [markdown/france/donnees-et-guides/insee-charge-reponse-2023.md](france/donnees-et-guides/insee-charge-reponse-2023.md) | `sources/france/donnees-et-guides/insee-charge-reponse-2023.html` | 21720 | ok |
 | [markdown/france/donnees-et-guides/insee-tissu-productif-2023.md](france/donnees-et-guides/insee-tissu-productif-2023.md) | `sources/france/donnees-et-guides/insee-tissu-productif-2023.html` | 46094 | ok |
+| [markdown/france/donnees-et-guides/observatoire-delais-paiement-2024.md](france/donnees-et-guides/observatoire-delais-paiement-2024.md) | `sources/france/donnees-et-guides/observatoire-delais-paiement-2024.pdf` | 183241 | ok |
 | [markdown/france/legislation/code-commande-publique-edition-2026-12-04-miroir-droit-org.md](france/legislation/code-commande-publique-edition-2026-12-04-miroir-droit-org.md) | `sources/france/legislation/code-commande-publique-edition-2026-12-04-miroir-droit-org.pdf` | 1490444 | ok |
 | [markdown/france/simplification-administrative/crpa-edition-2026-11-23-miroir-droit-org.md](france/simplification-administrative/crpa-edition-2026-11-23-miroir-droit-org.md) | `sources/france/simplification-administrative/crpa-edition-2026-11-23-miroir-droit-org.pdf` | 476125 | ok |
 | [markdown/france/simplification-administrative/loi-2018-727-article-9.md](france/simplification-administrative/loi-2018-727-article-9.md) | `sources/france/simplification-administrative/loi-2018-727-article-9.md` | 14569 | ok |
