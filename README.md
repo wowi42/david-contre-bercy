@@ -1,46 +1,107 @@
 # David contre Bercy
 
-Base documentaire et proposition politique pour une France favorable aux TPE/PME : adaptation du **Small Business Act américain**, commande publique, financement, innovation, droit du travail et simplification administrative.
+## Pourquoi ce projet ?
 
-Le dépôt contient un corpus de sources et leurs conversions Markdown, une matrice comparative et une proposition pour l’élection présidentielle de 2027. Il ne contient pas encore de projet de loi ni de traduction annotée.
+**David contre Bercy** est un projet de recherche et de proposition politique pour construire une France favorable aux très petites et petites et moyennes entreprises (TPE/PME), à l’approche de l’élection présidentielle de 2027.
 
-## Accès rapide
+Il part d’un constat simple : les petites structures ne sont pas des grandes entreprises en miniature. Elles disposent de moins de temps, de trésorerie et de compétences administratives. Une règle qui est gérable pour un groupe disposant de juristes et de comptables peut devenir, pour elles, un obstacle à la création, à l’embauche ou à l’investissement.
 
-- [Proposition politique TPE/PME pour 2027](analyse/proposition-vision-pme-tpe-france.md) : vision, mesures, calendrier, financement et indicateurs.
-- [Matrice de transposition en France](analyse/matrice-transposition.md) : 23 mécanismes comparés, options, contraintes juridiques et feuille de route.
-- [Corpus converti en Markdown](markdown/README.md) : 47 documents avec provenance et numéros de page.
-- [Index détaillé des sources](SOURCES.md) : provenance, millésime, liens officiels et documents non archivés.
-- [Small Business Act consolidé](sources/etats-unis/legislation/small-business-act-consolide-2026.pdf) : version GPO incorporant les modifications jusqu’à la Public Law 119-83 du 13 avril 2026.
-- [An Overview of Small Business Contracting](sources/etats-unis/analyses/crs-r45576-version35-2026-07-21-small-business-contracting.pdf) : synthèse du Congressional Research Service du 21 juillet 2026.
-- [United States Code, titre 15, chapitre 14A](sources/etats-unis/legislation/uscode-2024-titre15-chapitre14a.html) : version HTML de l’édition 2024.
-- [Code de la commande publique](sources/france/legislation/code-commande-publique-edition-2026-12-04-miroir-droit-org.pdf) : édition miroir du 4 décembre 2026, à contrôler contre [la version courante de Légifrance](https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000037701019/).
+Le projet cherche donc une voie précise : **rendre la règle publique plus simple sans affaiblir les salariés, la concurrence, la santé et la sécurité, ni les finances publiques.**
 
-## Organisation du corpus
+## Une vision en quatre transformations
 
-- `sources/etats-unis/histoire/` : textes de 1953 et de 1958 publiés dans les *Statutes at Large*.
-- `sources/etats-unis/legislation/` : Small Business Act, Small Business Investment Act et Regulatory Flexibility Act.
-- `sources/etats-unis/reglementation/` : règlements SBA de l’eCFR, partie 19 du FAR et clauses 52.219.
-- `sources/etats-unis/analyses/` : rapports du Congressional Research Service et guide de déviation du FAR, distincts des textes normatifs.
-- `sources/france/` : droit français de la commande publique et du travail, simplification administrative, données et guides.
-- `sources/cadre-international/` : directives européennes, définition européenne des PME, aides d’État et Accord sur les marchés publics de l’OMC.
-- `markdown/` : conversion du corpus en Markdown, avec provenance et pages d’origine.
-- `analyse/` : matrice comparative, proposition politique et cadre d’évaluation.
-- `tools/` : script reproductible de conversion et dépendance Python.
+1. **La proportionnalité** : chaque norme doit être évaluée selon son objectif, son coût pour les petites structures et les solutions moins contraignantes permettant d’atteindre le même but.
+2. **La sécurité juridique** : une entreprise de bonne foi doit pouvoir obtenir une réponse claire avant d’agir, plutôt qu’une sanction après coup.
+3. **La capacité économique** : la priorité est aussi la trésorerie, la formation, l’innovation, les garanties, les marchés et la transmission, pas seulement la réduction des formulaires.
+4. **La preuve** : les résultats sont évalués sur l’emploi durable, la qualité du travail, les nouveaux entrants, les prix et la concurrence, et non sur les seuls discours ou le nombre de créations d’entreprises.
 
-Le corpus comporte **47 fichiers sources locaux**, auxquels s’ajoutent leurs conversions Markdown et les analyses. La collecte et la consultation des sources datent du **11 décembre 2026**.
+Le Small Business Act américain sert de point de comparaison, mais **il n’est pas copié tel quel**. Le projet s’appuie aussi sur le droit français et européen, les institutions existantes et les réalités du travail, des territoires et des relations entreprises-administration.
 
-## Points de lecture
+## La méthode en trois étapes
 
-La loi de 1953 a créé la Small Business Administration. Le Small Business Act autonome résulte de la refonte de 1958, Public Law 85-536. Les deux textes historiques sont donc conservés.
+### 1. Rassembler les lois et les éléments de preuve
 
-Pour la commande publique, les principaux mécanismes à étudier sont les objectifs annuels d’attribution, la « règle des deux » (*Rule of Two*), les marchés réservés totaux ou partiels, les attributions directes, les plans de sous-traitance, les critères de taille par secteur et le rôle opérationnel de la SBA. Ils ne figurent pas tous dans la loi elle-même : il faut lire conjointement le titre 15 de l’United States Code, le titre 13 du CFR et la partie 19 du FAR.
+Le dépôt rassemble **47 sources** : textes américains, droit français de la commande publique et du travail, CRPA, directives européennes, Accord sur les marchés publics de l’OMC, règles sur les aides d’État, rapports officiels et données Insee/OECP.
 
-Pour une adaptation française, ces mécanismes devront être comparés au Code de la commande publique, aux directives 2014/23/UE, 2014/24/UE et 2014/25/UE, ainsi qu’à l’Accord sur les marchés publics de l’OMC et à ses engagements de couverture.
+Les principales sources sont référencées dans [SOURCES.md](SOURCES.md), avec leur provenance, leur millésime et les documents restant seulement en ligne.
 
-## Précautions
+### 2. Convertir les sources en Markdown
 
-- Les fichiers sont des instantanés ; ils ne se mettent pas à jour automatiquement.
-- Les sources officielles sont privilégiées. Les miroirs droit.org sont explicitement identifiés et datés ; les versions en ligne de Légifrance restent à contrôler pour le droit en vigueur.
-- Une compilation du GPO incorpore des amendements mais ne constitue pas une nouvelle loi. Les *Statutes at Large*, l’United States Code et les textes modificatifs restent nécessaires à l’analyse juridique.
-- Les rapports CRS et GAO sont des analyses, non des textes normatifs. Le guide « FAR Overhaul » décrit un modèle de déviation et ne remplace ni le FAR ni les éventuelles déviations adoptées par chaque agence.
-- Les documents disponibles uniquement en ligne et les téléchargements refusés par les serveurs sont explicitement signalés dans [SOURCES.md](SOURCES.md).
+Les documents sont convertis dans `markdown/`, sans remplacer les originaux. Les PDF sont convertis page par page ; les HTML et XML par analyseurs Python. Chaque conversion conserve le chemin du document d’origine et, pour les PDF, les numéros de page.
+
+Le sommaire se trouve dans [markdown/README.md](markdown/README.md). Le manifeste `markdown/_MANIFEST.json` décrit chaque conversion.
+
+### 3. Produire une proposition politique
+
+Deux documents structurent le travail :
+
+- [Matrice de transposition du Small Business Act](analyse/matrice-transposition.md) : 23 mécanismes américains comparés aux règles françaises, européennes et OMC, avec les options possibles et les points à vérifier.
+- [La France où il est simple d’entreprendre, d’embaucher et de grandir](analyse/proposition-vision-pme-tpe-france.md) : proposition complète pour 2027, avec mesures, calendrier, gouvernance, discipline budgétaire et indicateurs.
+
+La proposition comprend notamment un Small Business Act français, une règle des deux capacitaires dans la commande publique, le « test entreprises », le rescrit, le parcours pour le premier salarié, la simplification du travail, le paiement à 30 jours, l’innovation et l’évaluation publique.
+
+## Ce que le projet défend — et ne défend pas
+
+Le projet défend :
+
+- des règles proportionnées aux capacités, sans créer un régime inférieur de protection pour les salariés de TPE ;
+- une administration numérique qui réutilise les données déjà fournies, tout en maintenant une alternative humaine ;
+- une commande publique accessible par l’allotissement, la proportionnalité et la transparence, sans quota obligatoire de 23 % ;
+- l’usage des institutions existantes — Bpifrance, DAE, OECP, CCI/CMA, Conseil de la simplification — plutôt qu’une nouvelle agence par réflexe ;
+- des expérimentations évaluées avant d’être généralisées, notamment les lots réservés aux jeunes entreprises innovantes.
+
+Le projet ne propose pas :
+
+- de supprimer les protections fondamentales : salaire minimum, congés payés, repos, non-discrimination, santé et sécurité, rémunération des heures supplémentaires ou motif réel et sérieux du licenciement ;
+- de généraliser les marchés réservés, les attributions directes ou les préférences territoriales et de prix ;
+- de promettre des baisses d’impôts ou des exonérations non financées ;
+- de mesurer le succès uniquement par la valeur des marchés attribués aux PME ou par le nombre d’immatriculations.
+
+## Organisation du dépôt
+
+```text
+sources/
+  etats-unis/              Textes, règlements et analyses américains
+  france/                  Commande publique, travail, simplification, données
+  cadre-international/     Directives, PME, aides d’État et OMC
+markdown/                  Conversion des 47 sources en Markdown
+analyse/
+  matrice-transposition.md
+  proposition-vision-pme-tpe-france.md
+tools/
+  convertir_sources.py
+  requirements.txt
+SOURCES.md                 Bibliographie détaillée
+```
+
+La collecte et la consultation des sources datent du **11 décembre 2026**.
+
+## Régénérer les fichiers Markdown
+
+Python et `venv` sont nécessaires. Depuis la racine du dépôt :
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r tools/requirements.txt
+.venv/bin/python tools/convertir_sources.py
+```
+
+Le répertoire `.venv/` est ignoré par Git. Les conversions sont des aides à la recherche et à la rédaction : **le document d’origine fait toujours foi en cas d’écart**.
+
+## Précautions juridiques et documentaires
+
+- Les fichiers sont des instantanés et ne se mettent pas à jour automatiquement.
+- Les miroirs droit.org sont explicitement identifiés et datés ; les versions courantes de Légifrance restent à contrôler pour le droit en vigueur.
+- Les rapports CRS et GAO sont des analyses, non des normes. Le guide « FAR Overhaul » ne remplace pas le FAR ni les déviations propres à chaque agence.
+- Le taux américain de 23 % et les 25 % en montant observés pour les TPE/PME françaises dans le recensement 2024 ne sont pas directement comparables : définitions et périmètres diffèrent.
+- La réserve américaine sur les *set-asides* dans l’OMC ne bénéficie pas à la France. Toute nouvelle réservation nécessite une revue des engagements de l’Union et des accords bilatéraux.
+
+## Prochaines étapes
+
+- transformer la proposition en projet de loi-cadre et en mesures réglementaires ;
+- produire une étude d’impact juridique, économique et budgétaire ;
+- vérifier les listes de couverture OMC de l’Union et les accords bilatéraux ;
+- consulter entreprises, salariés, acheteurs, syndicats, CCI/CMA et collectivités ;
+- définir les expérimentations, leurs indicateurs de départ et leurs conditions d’arrêt.
+
+Le projet vise ainsi à passer d’une intuition politique — **une France qui redonne de la place aux TPE/PME** — à un programme démontrable, mesurable et compatible avec les droits de chacun.
