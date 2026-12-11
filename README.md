@@ -2,10 +2,11 @@
 
 Base documentaire pour étudier l’adaptation en France du **Small Business Act américain** et, plus largement, d’instruments de développement des petites entreprises : commande publique, financement, innovation et simplification réglementaire.
 
-Le dépôt en est à sa première étape : collecter et organiser les sources. Il ne contient pas encore de projet de loi, de traduction annotée ou d’analyse comparative complète.
+Le dépôt contient un corpus de sources et une première matrice comparative. Il ne contient pas encore de projet de loi ni de traduction annotée.
 
 ## Accès rapide
 
+- [Matrice de transposition en France](analyse/matrice-transposition.md) : 23 mécanismes comparés, options, contraintes juridiques et feuille de route.
 - [Index détaillé des sources](SOURCES.md) : provenance, millésime, liens officiels et documents non archivés.
 - [Small Business Act consolidé](sources/etats-unis/legislation/small-business-act-consolide-2026.pdf) : version GPO incorporant les modifications jusqu’à la Public Law 119-83 du 13 avril 2026.
 - [An Overview of Small Business Contracting](sources/etats-unis/analyses/crs-r45576-version35-2026-07-21-small-business-contracting.pdf) : synthèse du Congressional Research Service du 21 juillet 2026.
@@ -19,9 +20,10 @@ Le dépôt en est à sa première étape : collecter et organiser les sources. I
 - `sources/etats-unis/reglementation/` : règlements SBA de l’eCFR, partie 19 du FAR et clauses 52.219.
 - `sources/etats-unis/analyses/` : rapports du Congressional Research Service et guide de déviation du FAR, distincts des textes normatifs.
 - `sources/france/` : droit français de la commande publique ; les données et guides disponibles seulement en ligne sont référencés dans l’index.
-- `sources/cadre-international/` : directives européennes, définition européenne des PME et Accord sur les marchés publics de l’OMC.
+- `sources/cadre-international/` : directives européennes, définition européenne des PME, aides d’État et Accord sur les marchés publics de l’OMC.
+- `analyse/` : matrice comparative, options de transposition et cadre d’évaluation.
 
-Le corpus comporte **36 fichiers locaux**. La collecte et la consultation des sources datent du **11 décembre 2026**.
+Le corpus comporte **43 fichiers sources locaux**, auxquels s’ajoute la matrice d’analyse. La collecte et la consultation des sources datent du **11 décembre 2026**.
 
 ## Points de lecture
 
