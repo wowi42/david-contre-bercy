@@ -72,6 +72,30 @@
     "statut": "ok"
   },
   {
+    "source": "sources/emirats/decret-loi-33-2021-relations-travail-en.pdf",
+    "markdown": "markdown/emirats/decret-loi-33-2021-relations-travail-en.md",
+    "conversion": "pypdf",
+    "pages": 36,
+    "caracteres": 81596,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/emirats/decret-loi-33-2021-version-active-et-amendements.md",
+    "markdown": "markdown/emirats/decret-loi-33-2021-version-active-et-amendements.md",
+    "conversion": "copie-markdown",
+    "pages": null,
+    "caracteres": 14536,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/emirats/resolution-1-2022-reglement-application-extraits-en.md",
+    "markdown": "markdown/emirats/resolution-1-2022-reglement-application-extraits-en.md",
+    "conversion": "copie-markdown",
+    "pages": null,
+    "caracteres": 12150,
+    "statut": "ok"
+  },
+  {
     "source": "sources/etats-unis/analyses/crs-if12852-version6-2026-09-08-federal-contract-set-asides.pdf",
     "markdown": "markdown/etats-unis/analyses/crs-if12852-version6-2026-09-08-federal-contract-set-asides.md",
     "conversion": "pypdf",

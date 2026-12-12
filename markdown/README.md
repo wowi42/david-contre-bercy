@@ -4,7 +4,7 @@ Les originaux sont conservés dans `sources/`. Les fichiers convertis reproduise
 Chaque conversion indique le fichier d’origine et, pour les PDF, les numéros de page.
 Les conversions automatiques sont des aides à la recherche et à la rédaction : le document d’origine fait foi en cas d’écart.
 
-**58 documents convertis.**
+**61 documents convertis.**
 
 | Document Markdown | Origine | Caractères | Statut |
 | --- | --- | ---: | --- |
@@ -17,6 +17,9 @@ Les conversions automatiques sont des aides à la recherche et à la rédaction 
 | [markdown/cadre-international/recommandation-2003-361-ce-definition-pme-fr.md](cadre-international/recommandation-2003-361-ce-definition-pme-fr.md) | `sources/cadre-international/recommandation-2003-361-ce-definition-pme-fr.md` | 25948 | ok |
 | [markdown/cadre-international/reglement-2023-2831-de-minimis-fr.md](cadre-international/reglement-2023-2831-de-minimis-fr.md) | `sources/cadre-international/reglement-2023-2831-de-minimis-fr.html` | 56143 | ok |
 | [markdown/cadre-international/tfue-article-107-aides-etat-fr.md](cadre-international/tfue-article-107-aides-etat-fr.md) | `sources/cadre-international/tfue-article-107-aides-etat-fr.html` | 2877 | ok |
+| [markdown/emirats/decret-loi-33-2021-relations-travail-en.md](emirats/decret-loi-33-2021-relations-travail-en.md) | `sources/emirats/decret-loi-33-2021-relations-travail-en.pdf` | 81596 | ok |
+| [markdown/emirats/decret-loi-33-2021-version-active-et-amendements.md](emirats/decret-loi-33-2021-version-active-et-amendements.md) | `sources/emirats/decret-loi-33-2021-version-active-et-amendements.md` | 14536 | ok |
+| [markdown/emirats/resolution-1-2022-reglement-application-extraits-en.md](emirats/resolution-1-2022-reglement-application-extraits-en.md) | `sources/emirats/resolution-1-2022-reglement-application-extraits-en.md` | 12150 | ok |
 | [markdown/etats-unis/analyses/crs-if12852-version6-2026-09-08-federal-contract-set-asides.md](etats-unis/analyses/crs-if12852-version6-2026-09-08-federal-contract-set-asides.md) | `sources/etats-unis/analyses/crs-if12852-version6-2026-09-08-federal-contract-set-asides.pdf` | 10924 | ok |
 | [markdown/etats-unis/analyses/crs-if12853-version9-2026-09-08-sole-source-contracts.md](etats-unis/analyses/crs-if12853-version9-2026-09-08-sole-source-contracts.md) | `sources/etats-unis/analyses/crs-if12853-version9-2026-09-08-sole-source-contracts.pdf` | 11520 | ok |
 | [markdown/etats-unis/analyses/crs-if13046-2025-06-26-rule-of-two.md](etats-unis/analyses/crs-if13046-2025-06-26-rule-of-two.md) | `sources/etats-unis/analyses/crs-if13046-2025-06-26-rule-of-two.pdf` | 7109 | ok |
