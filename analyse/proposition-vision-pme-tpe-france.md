@@ -283,6 +283,14 @@ Sécuriser la transmission par l’accompagnement juridique et financier, les ga
 
 Business France, les CCI/CMA et les réseaux consulaires proposeront des offres partagées : diagnostic, conformité, première commande, assurance et financement export, mentorat et présence dans les réseaux internationaux. L’indicateur sera le nombre d’entreprises qui réalisent une première exportation durable, sans réduire l’ouverture des marchés publics nationaux à la concurrence étrangère.
 
+### 9.5. Comprendre la fiscalité avant de la réduire
+
+Le projet ne confond pas chiffre d'affaires, bénéfice, TVA, impôts locaux et cotisations sociales. Une PME réalisant 300 000 € de CA ne paie pas un taux unique sur cette somme. Dans l'exemple documenté d'une société de services à l'IS, avec 60 000 € de bénéfice imposable, l'IS s'élève à **10 750 €** grâce au taux réduit PME de 15 % jusqu'à 42 500 €, contre 15 000 € au taux normal unique. La CFE illustrative et ses taxes annexes représentent environ **2 110 €**, tandis que la CVAE est nulle sous 500 000 € de CA.
+
+La TVA doit être lue séparément : dans le même exemple, **48 000 €** sont reversés après déduction de la TVA sur les achats, mais il ne s'agit pas d'un impôt équivalent à l'IS sur le bénéfice. Les cotisations sociales sont également distinguées des impôts, car elles financent la protection sociale que le projet refuse de réduire.
+
+Toute proposition de réduction devra partir d'une simulation par situation, intégrant forme juridique, bénéfice, salaires, commune, TVA, capital et foyer fiscal. Elle devra chiffrer son coût et ses bénéficiaires, sans promettre une suppression de CVAE déjà nulle à ce niveau ni une baisse générale non financée. Le calendrier légal retient la suppression de la CVAE en 2030, non en 2027. Le calcul et ses variantes figurent dans [Fiscalité des PME avec 300 000 € de CA](fiscalite-pme-exemple-300k-ca.md).
+
 ## 10. Une France des territoires et des réseaux
 
 La simplification nationale doit être accessible hors des métropoles :
