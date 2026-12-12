@@ -1,0 +1,2281 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="fr" moznomarginboxes mozdisallowselectionprint>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<head>
+
+
+
+
+
+
+
+    <script>
+        var _mtm = window._mtm || [];
+        var _paq = window._paq || [];
+        _mtm.push({ 'mtm.startTime': (new Date().getTime()), event: 'mtm.Start' });
+        _paq.push(['setCustomDimension', 1, 'WEB4G']);
+        _paq.push(['HeatmapSessionRecording::disable']);
+        (function() {
+            var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+            g.async=true; g.src='https://cdn.matomo.cloud/insee.matomo.cloud/container_j86K86K5.js'; s.parentNode.insertBefore(g,s);
+        })();
+    </script>
+
+
+
+
+
+
+
+                <title>Salaires dans le secteur privé : caractéristiques des employeurs &minus; Emploi, chômage, revenus du travail | Insee</title>
+
+
+
+
+
+
+
+
+
+    <link rel="stylesheet" type="text/css" href="/static/css/application.css">
+    <link rel="stylesheet" type="text/css" href="/static/css/featherlight/featherlight.css">
+    <link rel="stylesheet" type="text/css" href="/static/css/swiper/swiper.min.css">
+    <link rel="stylesheet" type="text/css" href="/static/css/dateTimePicker/jquery.datetimepicker.css">
+    <script type="text/javascript">
+        var contextPath="";
+        var langue="fr";
+        var numOnglet="1";
+    </script>
+
+    <script type="text/javascript" charset="UTF-8" defer="defer" src="
+
+
+/static/js/svg/graphsvg.js
+"></script>
+    <script type="text/javascript" charset="UTF-8" defer="defer" src="
+
+
+/static/js/application-lib.min.js
+"></script>
+    <script src="/static/build/highcharts.js"></script>
+    <script src="/static/build/highcharts-insee.js"></script>
+    <script charset="UTF-8" defer="defer" src="
+
+
+/static/build/application.js
+"></script>
+    <script>
+        var contextPath="";
+        var langue="fr";
+        var numOnglet="1";
+    </script>
+    <!--[if lte IE 8]>
+        <script type="text/javascript" charset="UTF-8" defer="defer" src="
+
+
+/static/js/polyfills/css3-mediaqueries.min.js
+"></script>
+        <![endif]-->
+    <script type="text/javascript">
+var inseeConfig = {
+
+
+    };
+</script>
+
+    <script type="text/javascript">
+var features = {
+'rmesSource': 'true',
+};
+</script>
+
+
+
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=yes" />
+    <link rel="icon" type="image/png" href="
+
+
+/static/img/favicon-96x96.png
+" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="
+
+
+/static/img/favicon.svg
+" />
+    <link rel="shortcut icon" href="
+
+
+/static/img/favicon.ico
+" />
+    <link rel="apple-touch-icon" sizes="180x180" href="
+
+
+/static/img/apple-touch-icon.png
+" />
+
+    <script async src="/static/build/htmx.min.js"></script>
+</head>
+
+<body>
+<!-- Lightbox -->
+<span id="isLightbox" class="hide">false</span>
+
+<span class="controller-param hidden" id="urlAlternative" aria-hidden="true"></span>
+<span class="controller-param hidden" id="urlCible" aria-hidden="true"></span>
+<span class="controller-param hidden" id="urlCibleAlternative" aria-hidden="true"></span>
+
+
+
+
+
+
+<div id="wait" class="wait-off"><img src="
+
+
+/static/img/preloader.gif
+" alt="Veuillez-patienter..."/>
+</div>
+<div id="fond-transparent-body" class="fond-transparent-off"></div>
+
+<header class="header" role="banner">
+    <span style="height: 0;display: inline-block;">&nbsp;</span>
+    <a class="evitement" href="#contenu" data-i18n="header.evitement.contenu">Aller au contenu</a>
+
+
+
+
+
+
+
+
+
+<div id="banniere" class="banniere">
+	<div class="bandeau">
+		<div class="liens-aide-responsive">
+			<a id="lien-aide-responsive" data-i18n="header.recherche.aide-du-haut-court" href="
+
+
+/fr/information/2411108
+">Aide</a>
+
+				<a id="lien-acceo-responsive" href="
+
+
+/fr/information/5894637
+" title="Accès sourds et malentendants" ><img id="picto-acceo-responsive" alt="Accès sourds et malentendants" src="/static/img/pictooreille.svg" height="20px"/></a>
+
+		</div>
+		<div class="liens-themes-responsive">
+
+
+
+					<a href="
+
+
+/fr/information/8491408
+" data-i18n="header.recherche.themes" class="liens-themes-responsive">Thèmes</a>
+
+
+		</div>
+		<div class="loupe" tabindex="-1">
+			<a href="#" id="afficher-recherche" tabindex="-1">
+				<span class="loupe-span">
+					<br/>
+					<span data-i18n="header.responsive.recherche-loupe" class="style">Recherche</span>
+				</span>
+			</a>
+		</div>
+
+
+
+
+
+
+
+
+
+
+
+
+		<a  href="
+
+
+/fr/accueil
+" id="logo" >
+			<img class="logo logo-accueil lien-logo" src="/static/img/logoInseeFr.svg" height="75px" data-i18n="[alt]header.logo.alt" alt="Insee - Institut national de la statistique et des études économiques - Mesurer pour comprendre - Accueil" />
+			<img class="logo logo-accueil lien-logo-responsive" src="/static/img/logoInseeFr.svg" height="75px" data-i18n="[alt]header.logo.alt" alt="Insee - Institut national de la statistique et des études économiques - Mesurer pour comprendre - Accueil" />
+		</a>
+
+
+
+		<div class="langue-responsive">
+
+
+
+					<a id="lien-changement-langue-responsive" href="/langue/en" lang="en">English</a>
+
+
+		</div>
+		<div class="presse-responsive">
+			<a id="lien-presse-responsive" data-i18n="header.recherche.espace-presse" href="
+
+
+/fr/information/2008400
+">Presse</a>
+		</div>
+		<div class="hamburger">
+			<a href="#" id="afficher-menu" tabindex="-1">
+				<span class="hamburger-menu">
+					<br/>
+					<span data-i18n="header.responsive.menu-hamburger" class="style">Menu</span>
+				</span>
+			</a>
+		</div>
+
+
+		<div id="recherche-header" class="recherche-header recherche">
+			<div id="liens-acces">
+				<ul class="liste-lien-acces">
+
+						<li class="lien-evitement"><a data-i18n="header.recherche.menu" href="#menu">Menu</a></li>
+						<li><a href="https://blog.insee.fr/" target="_blank" target="_blank" rel="noopener noreferrer">Blog</a></li>
+						<li><a data-i18n="header.recherche.espace-presse" href="
+
+
+/fr/information/2008400
+">Presse</a></li>
+						<li><a data-i18n="header.recherche.aide-du-haut" href="
+
+
+/fr/information/2411108
+">Aide</a></li>
+
+							<li><a href="
+
+
+/fr/information/5894637
+" title="Accès sourds et malentendants" ><img id="picto-acceo" alt="Accès sourds et malentendants" src="/static/img/pictooreille.svg" height="20px"/></a></li>
+
+
+
+
+								<li><a id="lien-changement-langue" href="/langue/en" lang="en">English</a></li>
+
+
+				</ul>
+			</div>
+			<div id="searchbar-header" class="searchbar-header" role="search">
+				<span id="search-waiting" class="waiting-off"><img alt="Veuillez-patienter..." src="/static/img/preloader.gif"></span>
+				<input data-i18n="[placeholder]header.recherche.barre-recherche-placeholder;[title]header.recherche.barre-recherche-title" type="search" class="ui-autocomplete-input"
+					id="barre-recherche" autocomplete="off" tabindex="0" title="Rechercher sur le site" placeholder="Rechercher" />
+				<button data-i18n="[title]header.recherche.loupe-title" id="bouton-recherche" class="searchbar-icon" tabindex="0" title="rechercher">
+					<span class="hidden-accessibilite" data-i18n="[title]header.recherche.loupe-title-icon">Lancer la recherche sur le site</span>
+				</button>
+
+
+
+						<a href="
+
+
+/fr/information/8491408
+" data-i18n="header.recherche.themes" class="searchbar-theme" tabindex="0">Thèmes</a>
+
+
+				<span id="start-terms" class="hidden"></span>
+			</div>
+		</div>
+
+</div>
+	<!-- Attention : les commentaires en fin de ligne ont un rôle important ! -->
+	<nav id="menu" role="navigation" aria-hidden="false" >
+		<ul class="menu">
+			<li><a class="lien maison" href="
+
+
+/fr/accueil
+" title="accueil" ></a></li><!--
+			--><li><a data-i18n="[html]menu.statistiques.titre" class="lien" href="
+
+
+/fr/statistiques
+" >Statistiques et études</a>
+				<div class="menu-deroulant">
+					<div data-i18n="[html]menu.statistiques.en-tete" class="menu-deroulant-en-tete">
+						Cherchez vos statistiques par&hellip;
+					</div>
+					<ul>
+						<li>
+							<a class="deroulement" href="#"></a><a data-i18n="menu.statistiques.themes" class="lien titre-categorie" href="
+
+
+/fr/statistiques?idfacette=1
+">Thèmes</a>
+							<ul>
+								<li><a data-i18n="menu.statistiques.economie" class="lien" href="
+
+
+/fr/statistiques?theme=27
+">Économie - conjoncture - comptes nationaux</a></li>
+								<li><a data-i18n="menu.statistiques.demographie" class="lien" href="
+
+
+/fr/statistiques?theme=0
+">Démographie</a></li>
+								<li><a data-i18n="menu.statistiques.entreprises" class="lien" href="
+
+
+/fr/statistiques?theme=37
+">Entreprises</a></li>
+								<li><a data-i18n="[html]menu.statistiques.plus-de-themes" class="lien plusDe" href="
+
+
+/fr/statistiques?idfacette=1
+">Plus de thèmes&hellip;</a></li>
+							</ul>
+						</li>
+						<li>
+							<a class="deroulement" href="#"></a><a data-i18n="menu.statistiques.niveau-geographique" class="lien titre-categorie" href="
+
+
+/fr/statistiques?idfacette=3
+">Niveaux géographiques</a>
+							<ul>
+								<li><a class="lien" href="
+
+
+/fr/statistiques?debut=0&geo=FRANCE-1&idfacette=3
+">France</a></li>
+								<li><a data-i18n="menu.statistiques.comparaisons-reg-dep" class="lien" href="
+
+
+/fr/statistiques?debut=0&geo=COMPRD-1&idfacette=3
+">Toutes les régions ou tous les départements</a></li>
+								<li><a data-i18n="menu.statistiques.toutes-communes" class="lien" href="
+
+
+/fr/statistiques?debut=0&geo=TOUTES_COMMUNE-1
+">Toutes les communes</a></li>
+								<li><a data-i18n="[html]menu.statistiques.plus-de-niveau-geographique" class="lien plusDe" href="
+
+
+/fr/statistiques?idfacette=3
+">Plus de niveaux géographiques&hellip;</a></li>
+							</ul>
+						</li>
+						<li>
+							<a class="deroulement" href="#"></a><a data-i18n="menu.statistiques.categorie-produit" class="lien titre-categorie" href="
+
+
+/fr/statistiques?idfacette=4
+">Catégories</a>
+							<ul>
+								<li><a data-i18n="menu.statistiques.donnees" class="lien" href="
+
+
+/fr/statistiques?categorie=1
+">Données</a></li>
+								<li><a data-i18n="menu.statistiques.publications" class="lien" href="
+
+
+/fr/statistiques?categorie=2
+">Publications</a></li>
+								<li><a data-i18n="[html]menu.statistiques.plus-de-categories" class="lien plusDe" href="
+
+
+/fr/statistiques?idfacette=4
+">Plus de catégories&hellip;</a></li>
+							</ul>
+						</li>
+						<li>
+							<a class="deroulement" href="#"></a><a data-i18n="menu.statistiques.collections" class="lien titre-categorie" href="
+
+
+/fr/statistiques?idfacette=5
+">Collections</a>
+							<ul>
+								<li><a class="lien" href="
+
+
+/fr/statistiques?collection=116
+">Insee Première</a></li>
+								<li><a class="lien" href="
+
+
+/fr/statistiques?collection=119
+">Notes et points de conjoncture</a></li>
+								<li><a data-i18n="[html]menu.statistiques.plus-de-collections" class="lien plusDe" href="
+
+
+/fr/statistiques?idfacette=5
+">Plus de collections&hellip;</a></li>
+							</ul>
+						</li>
+					</ul>
+				</div>
+			</li><!--
+			--><li><a class="deroulement" href="#"></a><a class="lien" href="/fr/information/2016815">Définitions, méthodes et qualité</a><div class="menu-deroulant"><ul><li><a class="lien titre-categorie" href="/fr/metadonnees/definitions">Définitions</a><ul></ul></li><li><a class="deroulement" href="#"></a><a class="lien titre-categorie" href="/fr/information/2407637">Sources statistiques et indicateurs</a><ul><li><a class="lien" href="/fr/metadonnees/sources">Liste des sources statistiques</a></li><li><a class="lien" href="/fr/metadonnees/indicateurs">Liste des indicateurs</a></li><li><a class="lien" href="/fr/information/2383410">Documentation complémentaire sur le recensement</a></li></ul></li><li><a class="deroulement" href="#"></a><a class="lien titre-categorie" href="/fr/information/4138839">La qualité dans le Service statistique public (SSP)</a><ul><li><a class="lien" href="/fr/information/4137822">Le cadre de référence</a></li><li><a class="lien" href="/fr/information/4137865">La gouvernance</a></li><li><a class="lien" href="/fr/information/6688640">La politique et la stratégie qualité du SSP</a></li><li><a class="lien" href="/fr/information/4138814">Les engagements européens</a></li></ul></li><li><a class="deroulement" href="#"></a><a class="lien titre-categorie" href="/fr/information/2016811">Nomenclatures</a><ul><li><a class="lien" href="/fr/information/2406147">Nomenclature d’activités française</a></li><li><a class="lien" href="/fr/information/2493969">Nomenclature agrégée – NA</a></li><li><a class="lien" href="/fr/information/2493496">Classification des produits française</a></li><li><a class="lien" href="/fr/information/2493507">Classification des fonctions de consommation des ménages</a></li><li><a class="lien" href="/fr/information/2028129">Catégories juridiques</a></li><li><a class="lien" href="/fr/information/2406153">Nomenclatures des professions et catégories socioprofessionnelles</a></li></ul></li><li><a class="deroulement" href="#"></a><a class="lien titre-categorie" href="/fr/information/8391822">Géographie administrative et d'étude</a><ul><li><a class="lien" href="/fr/recherche/recherche-geographique">Recherche sur une zone géographique</a></li><li><a class="lien" href="/fr/information/7672015">Téléchargement de fichiers</a></li><li><a class="lien" href="/fr/metadonnees/historique-commune">Historique des communes</a></li></ul></li><li><a class="deroulement" href="#"></a><a class="lien titre-categorie" href="/fr/information/2022002">Modèles, méthodes et outils statistiques</a><ul><li><a class="lien" href="/fr/information/2021959">Les modèles statistiques</a></li><li><a class="lien" href="/fr/information/2021908">Les outils statistiques</a></li><li><a class="lien" href="/fr/information/2414816">Méthodologie statistique</a></li></ul></li><li><a class="lien titre-categorie" href="/fr/information/3622502">Courrier des statistiques</a><ul></ul></li><li><a class="deroulement" href="#"></a><a class="lien titre-categorie" href="/fr/information/2410988">Offre de données ouvertes</a><ul><li><a class="lien" href="/fr/information/8184173">Le catalogue des données de l'Insee</a></li><li><a class="lien" href="/fr/information/8184146">Le catalogue des API de l'Insee</a></li><li><a class="lien" href="/fr/information/8184150">L'offre de données au travers de nos produits de diffusion</a></li><li><a class="lien" href="/fr/information/2410909">Les formats de mise à disposition des données</a></li><li><a class="lien" href="/fr/information/8184148">Nos données disponibles sur d'autres plateformes</a></li></ul></li></ul></div></li><li><a class="deroulement" href="#"></a><a class="lien" href="/fr/information/1302181">Services</a><div class="menu-deroulant"><ul><li><a class="deroulement" href="#"></a><a class="lien titre-categorie" href="/fr/information/1302157">Réviser une pension, un loyer, bail ou contrat</a><ul><li><a class="lien" href="/fr/information/1300608">Réviser une pension alimentaire</a></li><li><a class="lien" href="/fr/information/1300612">Réviser un loyer d'habitation</a></li><li><a class="lien" href="/fr/information/1300602">Réviser un bail commercial ou professionnel</a></li><li><a class="lien" href="/fr/information/1300606">Indexer un contrat</a></li><li><a class="lien" href="/fr/information/2417794">Convertisseur franc-euro : pouvoir d'achat de l'euro et du franc</a></li></ul></li><li><a class="deroulement" href="#"></a><a class="lien titre-categorie" href="/fr/information/2411675">Consulter les indices et séries chronologiques</a><ul><li><a class="lien" href="/fr/information/2862832">Actualités des indices et séries chronologiques</a></li><li><a class="lien" href="/fr/information/2860802">Accès des séries et indices chronologiques par thème</a></li><li><a class="lien" href="/fr/information/3128533">Recherche par identifiant ou par mot-clé</a></li><li><a class="lien" href="/fr/information/2862759">Service web SDMX</a></li><li><a class="lien" href="/fr/information/2862863">Tables de passage</a></li></ul></li><li><a class="deroulement" href="#"></a><a class="lien titre-categorie" href="/fr/information/6675111">Sirene</a><ul><li><a class="lien" href="https://avis-situation-sirene.insee.fr/">Obtenir un avis de situation au répertoire Sirene</a></li><li><a class="lien" href="/fr/information/7456564">Demander la modification de son statut de diffusion</a></li><li><a class="lien" href="/fr/information/9167164">Code APE : vérifier, modifier, préparer le changement de 2027</a></li><li><a class="lien" href="/fr/information/1401387">Immatriculation, cessation ou modification des données au répertoire Sirene </a></li><li><a class="lien" href="/fr/information/1730869">Obtenir sa catégorie d'entreprise</a></li><li><a class="lien" href="/fr/information/3591226">Consulter et télécharger la base  Sirene</a></li><li><a class="lien" href="/fr/information/1730867">Identifiant unique des intervenants sur les marchés financiers (LEI)</a></li><li><a class="lien" href="/fr/information/6790269">Réponses à vos questions sur le répertoire Sirene</a></li></ul></li><li><a class="deroulement" href="#"></a><a class="lien titre-categorie" href="/fr/information/2021852">Découvrir, apprendre, enseigner</a><ul><li><a class="lien" href="/fr/information/7745315">Pour commencer...</a></li><li><a class="lien" href="/fr/information/7743494">Visualiser les données</a></li><li><a class="lien" href="/fr/information/4495976">La Compétition européenne de statistiques</a></li><li><a class="lien" href="/fr/information/7747175">Pour approfondir...</a></li></ul></li><li><a class="deroulement" href="#"></a><a class="lien titre-categorie" href="/fr/information/1302175">Répondre à une enquête de l'Insee</a><ul><li><a class="lien" href="/fr/information/2387311">Enquêtes auprès des particuliers</a></li><li><a class="lien" href="/fr/information/1401986">Enquêtes auprès des entreprises</a></li><li><a class="lien" href="/fr/information/2008477">Vrai ou faux enquêteur de l’Insee, fraude, malveillance : comment vérifier ?</a></li></ul></li><li><a class="deroulement" href="#"></a><a class="lien titre-categorie" href="/fr/information/1302152">S’informer sur l’actualité de notre diffusion</a><ul><li><a class="lien" href="/fr/information/1405540">Agenda de diffusion des indicateurs économiques </a></li><li><a class="lien" href="/fr/information/2416834">Dernières publications de l’Insee</a></li><li><a class="lien" href="/fr/information/7752988">Dernières publications des Services statistiques ministériels</a></li><li><a class="lien" href="/fr/information/2544197">Évènements annoncés à la Une du site</a></li><li><a class="lien" href="/fr/information/7702293">Thèmes d'actualité</a></li></ul></li><li><a class="deroulement" href="#"></a><a class="lien titre-categorie" href="/fr/information/1302179">Gérer les répertoires des personnes physiques</a><ul><li><a class="lien" href="/fr/information/1303477">Recueil des données d'état civil</a></li><li><a class="lien" href="/fr/information/3539086">Le Répertoire électoral unique</a></li><li><a class="lien" href="/fr/information/1303515">Dématérialisation des échanges de données</a></li><li><a class="lien" href="/fr/information/4470857">Nombre de décès quotidiens par département</a></li><li><a class="lien" href="/fr/information/4190491">Fichiers des personnes décédées depuis 1970</a></li></ul></li><li><a class="deroulement" href="#"></a><a class="lien titre-categorie" href="/fr/information/1302154">Bibliothèque de l’Insee Alain Desrosières</a><ul><li><a class="lien" href="/fr/information/1303573">Portail documentaire et catalogue</a></li><li><a class="lien" href="/fr/information/1303569">La Bibliothèque numérique de la statistique publique</a></li></ul></li><li><a class="deroulement" href="#"></a><a class="lien titre-categorie" href="/fr/information/1302171">Commander une prestation, acheter une publication</a><ul><li><a class="lien" href="/fr/information/1303438">Diffusion sur mesure</a></li><li><a class="lien" href="/fr/information/2537715">Acheter nos publications</a></li></ul></li><li><a class="deroulement" href="#"></a><a class="lien titre-categorie" href="/fr/information/1302177">Nous suivre</a><ul><li><a class="lien" href="/fr/information/1405553">Lettres d'information</a></li><li><a class="lien" href="/fr/information/1405555">Abonnements aux lettres d'information et aux avis de parution</a></li><li><a class="lien" href="/fr/information/2381941">Abonnement aux flux RSS</a></li><li><a class="lien" href="/fr/information/3127332">L'Insee sur les médias sociaux</a></li><li><a class="lien" href="/fr/information/5407494">Insee Mobile</a></li></ul></li><li><a class="deroulement" href="#"></a><a class="lien titre-categorie" href="/fr/information/2411108">Aide et contacts</a><ul><li><a class="lien" href="/fr/information/1302169">Réponses à vos questions</a></li><li><a class="lien" href="/fr/information/8390985">Obtenir des informations par téléphone</a></li></ul></li><li><a class="deroulement" href="#"></a><a class="lien titre-categorie" href="/fr/information/2008400">Espace presse</a><ul><li><a class="lien" href="/fr/information/5234985">Événements presse</a></li><li><a class="lien" href="/fr/information/5235017">Calendrier des publications</a></li><li><a class="lien" href="/fr/information/2117832?debut=0&amp;region=FRANCE1&amp;familleId=1010&amp;facetteReg=false">Communiqués de presse nationaux</a></li><li><a class="lien" href="/fr/information/2117832?debut=0&amp;region=REG84+REG27+REG53+REG24+REG94+REG44+REG01+REG32+REG11+REG03+REG76+REG52+REG75+REG93+REG06+REG28+REG02+REG04">Communiqués de presse régionaux</a></li><li><a class="lien" href="/fr/information/8618264">Nominations</a></li></ul></li></ul></div></li><li><a class="deroulement" href="#"></a><a class="lien" href="/fr/information/1302230">L'Insee et la statistique publique</a><div class="menu-deroulant"><ul><li><a class="deroulement" href="#"></a><a class="lien titre-categorie" href="/fr/information/1302198">L'Insee</a><ul><li><a class="lien" href="/fr/information/1300620">Connaître l'Insee</a></li><li><a class="lien" href="/fr/information/9010344">L’Insee en toute confiance</a></li><li><a class="lien" href="/fr/information/1300628">Travailler à l'Insee</a></li><li><a class="lien" href="/fr/information/1892983">Événements et colloques</a></li><li><a class="lien" href="/fr/information/1300622">Un peu d'histoire</a></li><li><a class="lien" href="/fr/information/4130132">Rapports d'activité</a></li></ul></li><li><a class="deroulement" href="#"></a><a class="lien titre-categorie" href="/fr/information/1302194">Les activités de l'Insee</a><ul><li><a class="lien" href="/fr/information/1303532">Suivre l’économie française</a></li><li><a class="lien" href="/fr/information/1303536">Connaître les entreprises</a></li><li><a class="lien" href="/fr/information/1303538">Observer l'évolution de la société</a></li><li><a class="lien" href="/fr/information/1303540">Réaliser le recensement de la population</a></li><li><a class="lien" href="/fr/information/1303542">Décrire et analyser les régions et les territoires</a></li><li><a class="lien" href="/fr/information/1303544">Gérer des grands répertoires</a></li><li><a class="lien" href="/fr/information/1303546">Diffuser et valoriser ses productions</a></li><li><a class="lien" href="/fr/information/1303548">Perfectionner ses méthodes et évaluer la qualité</a></li><li><a class="lien" href="/fr/information/4246608">Contribuer à la construction de la statistique européenne et internationale</a></li></ul></li><li><a class="deroulement" href="#"></a><a class="lien titre-categorie" href="/fr/information/1302208">La statistique publique</a><ul><li><a class="lien" href="/fr/information/1300616">Cadre juridique et institutionnel</a></li><li><a class="lien" href="/fr/information/1302192">Le service statistique public</a></li><li><a class="lien" href="/fr/information/1300624">Secret statistique</a></li><li><a class="lien" href="/fr/information/3719162">Protection des données personnelles</a></li><li><a class="lien" href="/fr/information/1300614">Règles de diffusion du SSP</a></li><li><a class="lien" href="/fr/information/5209792">Accès aux documents administratifs</a></li></ul></li><li><a class="deroulement" href="#"></a><a class="lien titre-categorie" href="/fr/information/1302196">La construction de la statistique européenne</a><ul><li><a class="lien" href="/fr/information/4246567">Les producteurs de statistiques européennes en France</a></li><li><a class="lien" href="/fr/information/2046339">Textes juridiques de la gouvernance statistique européenne</a></li><li><a class="lien" href="/fr/information/4246551">Les règlements cadres et sectoriels</a></li></ul></li><li><a class="deroulement" href="#"></a><a class="lien titre-categorie" href="/fr/information/4248413">Mesure de la qualité de service</a><ul><li><a class="lien" href="/fr/information/4248405">Les indicateurs de qualité du programme Transparence</a></li><li><a class="lien" href="/fr/information/2129030">Résultats des enquêtes de satisfaction</a></li></ul></li><li><a class="lien titre-categorie" href="/fr/information/5413276">Services Publics+ : un service public plus proche, plus simple, plus efficace</a><ul></ul></li></ul></div></li>
+		</ul>
+	</nav>
+</div>
+<div class="clear"></div>
+
+
+</header>
+
+<main id="contenu" class="main" role="main">
+
+
+<nav class="breadcrum">
+   <div class="container">
+      <ol class="fil-ariane">
+         <li><a data-i18n="breadcrum.accueil" href="/fr/accueil">Accueil</a></li>
+         <li><a data-i18n="breadcrum.statistiques" href="/fr/statistiques">Statistiques et études
+               </a></li>
+         <li>Emploi, chômage, revenus du travail</li>
+      </ol>
+   </div>
+</nav><section>
+   <div class="titre-page publication   ">
+      <div class="titre">
+         <h1 class="titre-principal                                  "><span class="titre-titre">Emploi, chômage, revenus du travail</span><span class="no-print">&nbsp;</span><span class="sous-titre div-in-h test">Édition 2026</span></h1>
+         <p class="auteurs hidden-template-impression"></p>
+         <div class="chapeau">
+            <p class="paragraphe-chapeau   ">L’Insee et la Dares présentent dans cet ouvrage un ensemble d’analyses et d’indicateurs
+               portant sur le marché du travail.</p>
+         </div>
+      </div>
+      <div class="details hidden-template-impression">
+         <div>
+            <div class="categorie"><span data-i18n="produit.bandeau-bleu.insee-references">Insee Références</span></div>
+            <div class="date-diffusion hidden-impression-information-rapide"><span id="libelle-details" class="hidden-template-impression"><span data-i18n="[html]produit.bandeau-bleu.paru-le">Paru le :</span></span><span id="libelle-details" class="impression-seulement hidden-impression-information-rapide"><span data-i18n="[html]produit.bandeau-bleu.paru-le-impression">Paru le</span></span>02/07/2026</div>
+            <div class="lien-details"><a data-i18n="produit.bandeau-bleu.decouvrir-collection" href="/fr/information/2410093">Découvrir la collection
+                  </a></div>
+         </div>
+         <div class="donnees-telechargeables"><a href="/fr/statistiques/fichier/8733125/ECRT2026.zip">
+               <div class="donnee-telechargeable">
+                  <div class="libelle-taille">
+                     <div class="libelle" data-i18n="produit.bandeau-bleu.version-imprimable">Version imprimable
+                        </div>
+                     <div class="taille">(zip, 6 Mo)</div>
+                  </div>
+                  <div class="bouton-telecharger bouton-telecharger-pdf bouton-telecharger-court"></div>
+               </div></a></div>
+      </div>
+      <div class="auteurs hidden-impression-information-rapide impression-seulement"></div>
+      <div class="date-diffusion hidden-impression-information-rapide impression-seulement">Emploi, chômage, revenus du travail<span>-
+            Juillet 2026</span></div>
+   </div>
+   <div class="contenu element-sommaire   ">
+      <div id="partage-reseaux-sociaux">
+         <div class="contenu-reseaux-sociaux"><a data-i18n="[title]reseaux-sociaux.publication.lien-bluesky" href="https://bsky.app/intent/compose?text=Salaires dans le secteur priv%C3%A9%C2%A0: caract%C3%A9ristiques des employeurs https://insee.fr/fr/statistiques/8733091?sommaire=8733125" title="Bluesky" target="_blank"><img class="cercle-bluesky" src="/static/img/logo-bluesky.svg" alt=""><span data-i18n="reseaux-sociaux.publication.lien-bluesky" class="hidden-accessibilite"></span></a><div class="cercle-linkedin"><a data-i18n="[title]reseaux-sociaux.publication.lien-linkedin" href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https://insee.fr/fr/statistiques/8733091?sommaire=8733125&amp;title=Salaires dans le secteur priv%C3%A9%C2%A0: caract%C3%A9ristiques des employeurs" class="btn btn-link" title="LinkedIn" target="_blank"><span class="icone-linkedin"><span data-i18n="reseaux-sociaux.publication.lien-linkedin" class="hidden-accessibilite"></span></span></a></div>
+            <div class="cercle-twitter"><a data-i18n="[title]reseaux-sociaux.publication.lien-twitter" href="https://x.com/intent/tweet?url=https://insee.fr/fr/statistiques/8733091?sommaire=8733125&amp;text=Salaires dans le secteur priv%C3%A9%C2%A0: caract%C3%A9ristiques des employeurs" title="X" target="_blank"><span class="icone-twitter"><span data-i18n="reseaux-sociaux.publication.lien-twitter" class="hidden-accessibilite"></span></span></a></div>
+         </div>
+      </div>
+      <ul class="onglets" role="tablist">
+         <li data-i18n="[title]produit.contenu.onglet-title" title="Afficher l’onglet" class="onglet onglet-v1 courant not-only" role="tab" aria-selected="true" aria-controls="consulter-sommaire"><strong><a href="#consulter-sommaire" data-i18n="produit.contenu.Présentation">Présentation</a></strong></li>
+      </ul>
+      <div class="onglets-clear"></div>
+      <div class="select-onglets">
+         <div data-i18n="produit.contenu.Consulter" class="option-unique">Consulter</div>
+      </div>
+      <div id="consulter-sommaire" class="panneau publication produit-sommaire clearfix courant" tabindex="0">
+         <section class="sommaire-gauche no-print">
+            <div class="container">
+               <div class="corps-publication"></div>
+               <div data-i18n="produit.sommaire.titre" class="titre-sommaire titre">Sommaire</div>
+               <nav class="sommaire-container" data-produit="8733091"><span id="isSommaireSeriePhare" class="hidden">false</span><ul class="sommaire">
+                     <li class="">
+                        <div class="titre-entree collapsed" tabindex="0">
+                           <h2>Vue d'ensemble</h2>
+                        </div>
+                        <ul class="sommaire">
+                           <li class="lien-produit picto-sommaire-container overlay-video " data-feuille="8733111"><a href="/fr/statistiques/8733111?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/picto_vue_ensemble.png" alt="">Le marché du travail en 2025&nbsp;: l’emploi marque le pas, le chômage augmente à nouveau</a></li>
+                        </ul>
+                     </li>
+                     <li class="">
+                        <div class="titre-entree collapsed" tabindex="0">
+                           <h2>Éclairages</h2>
+                        </div>
+                        <ul class="sommaire">
+                           <li class="lien-produit picto-sommaire-container overlay-video " data-feuille="8733113"><a href="/fr/statistiques/8733113?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/picto_dossier.png" alt="">La France dépense 2,5&nbsp;% de son PIB pour les politiques du marché du travail en 2023,
+                                 la part la plus élevée parmi les pays européens</a></li>
+                           <li class="lien-produit picto-sommaire-container overlay-video " data-feuille="8733115"><a href="/fr/statistiques/8733115?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/picto_dossier.png" alt="">Parentalité et emploi&nbsp;: des écarts de genre accrus dans les ménages les moins qualifiés</a></li>
+                           <li class="lien-produit picto-sommaire-container overlay-video " data-feuille="8733117"><a href="/fr/statistiques/8733117?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/picto_dossier.png" alt="">Entre 2019 et 2024, des évolutions salariales contrastées selon les métiers&nbsp;: qui
+                                 a gagné ou perdu et pourquoi&nbsp;?</a></li>
+                        </ul>
+                     </li>
+                     <li class="">
+                        <div class="titre-entree collapsed" tabindex="0">
+                           <h2>Dossiers</h2>
+                        </div>
+                        <ul class="sommaire">
+                           <li class="lien-produit picto-sommaire-container overlay-video " data-feuille="8733119"><a href="/fr/statistiques/8733119?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/picto_dossier.png" alt="">Le nombre de chômeurs au sens du BIT et des inscrits à France Travail en catégorie&nbsp;A&nbsp;:
+                                 l’écart s’est réduit entre 2021 et 2024 mais demeure élevé</a></li>
+                           <li class="lien-produit picto-sommaire-container overlay-video " data-feuille="8733121"><a href="/fr/statistiques/8733121?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/picto_dossier.png" alt="">Un peu plus de la moitié des personnes en emploi exercent un métier dont le lien avec
+                                 la spécialité de formation initiale est fort</a></li>
+                        </ul>
+                     </li>
+                     <li class="">
+                        <div class="titre-entree collapsed" tabindex="0">
+                           <h2>Fiches - Emploi</h2>
+                        </div>
+                        <ul class="sommaire">
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733039"><a href="/fr/statistiques/8733039?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/emploi.png" alt="">Évolution de l’emploi</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733041"><a href="/fr/statistiques/8733041?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/emploi.png" alt="">Caractéristiques des personnes en emploi</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733043"><a href="/fr/statistiques/8733043?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/emploi.png" alt="">Professions et secteurs d’activité</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733045"><a href="/fr/statistiques/8733045?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/emploi.png" alt="">Statuts d’emploi</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733047"><a href="/fr/statistiques/8733047?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/emploi.png" alt="">Emplois aidés</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733049"><a href="/fr/statistiques/8733049?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/fleche.png" alt="">Embauches et fins de contrat dans le secteur privé</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733051"><a href="/fr/statistiques/8733051?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/region.png" alt="">Emploi dans les régions</a></li>
+                        </ul>
+                     </li>
+                     <li class="">
+                        <div class="titre-entree collapsed" tabindex="0">
+                           <h2>Fiches - Chômage</h2>
+                        </div>
+                        <ul class="sommaire">
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733053"><a href="/fr/statistiques/8733053?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/chomage.png" alt="">Évolution du chômage</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733055"><a href="/fr/statistiques/8733055?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/chomage.png" alt="">Inégalités face au chômage</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733057"><a href="/fr/statistiques/8733057?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/chomage.png" alt="">Inscrits à France Travail</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733059"><a href="/fr/statistiques/8733059?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/chomage.png" alt="">Indemnisation du chômage</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733061"><a href="/fr/statistiques/8733061?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/region_chomage.png" alt="">Chômage dans les régions</a></li>
+                        </ul>
+                     </li>
+                     <li class="">
+                        <div class="titre-entree collapsed" tabindex="0">
+                           <h2>Fiches - Activité, inactivité</h2>
+                        </div>
+                        <ul class="sommaire">
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733063"><a href="/fr/statistiques/8733063?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/activite.png" alt="">Évolution de la population active</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733065"><a href="/fr/statistiques/8733065?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/activite.png" alt="">Transitions sur le marché du travail</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733067"><a href="/fr/statistiques/8733067?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/activite.png" alt="">Halo autour du chômage et sous-emploi</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733069"><a href="/fr/statistiques/8733069?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/activite.png" alt="">Situations contraintes sur le marché du travail</a></li>
+                        </ul>
+                     </li>
+                     <li class="">
+                        <div class="titre-entree collapsed" tabindex="0">
+                           <h2>Fiches - Temps et conditions de travail</h2>
+                        </div>
+                        <ul class="sommaire">
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733071"><a href="/fr/statistiques/8733071?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/temps.png" alt="">Durée du travail</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733073"><a href="/fr/statistiques/8733073?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/temps.png" alt="">Organisation du temps de travail</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733075"><a href="/fr/statistiques/8733075?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/temps.png" alt="">Temps partiel</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733077"><a href="/fr/statistiques/8733077?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/discussion.png" alt="">Pluriactivité</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733079"><a href="/fr/statistiques/8733079?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/discussion.png" alt="">Conditions de travail</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733081"><a href="/fr/statistiques/8733081?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/sante.png" alt="">Travail, santé et handicap</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733083"><a href="/fr/statistiques/8733083?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/discussion.png" alt="">Négociations et grèves dans les entreprises</a></li>
+                        </ul>
+                     </li>
+                     <li class="">
+                        <div class="titre-entree expanded" tabindex="0">
+                           <h2>Fiches - Revenus et coûts du travail</h2>
+                        </div>
+                        <ul class="sommaire">
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733085"><a href="/fr/statistiques/8733085?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/salaire.png" alt="">Évolutions conjoncturelles du coût du travail et des salaires</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733087"><a href="/fr/statistiques/8733087?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/salaire.png" alt="">Salaire minimum de croissance</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733089"><a href="/fr/statistiques/8733089?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/salaire.png" alt="">Salaires dans le secteur privé&nbsp;: caractéristiques des individus</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733091"><a href="/fr/statistiques/8733091?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/salaire.png" alt="">Salaires dans le secteur privé&nbsp;: caractéristiques des employeurs</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733093"><a href="/fr/statistiques/8733093?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/salaire.png" alt="">Salaires dans la fonction publique&nbsp;: caractéristiques des individus</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733095"><a href="/fr/statistiques/8733095?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/salaire.png" alt="">Salaires dans la fonction publique : caractéristiques des employeurs</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733097"><a href="/fr/statistiques/8733097?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/salaire.png" alt="">Revenu salarial</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733099"><a href="/fr/statistiques/8733099?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/salaire.png" alt="">Inégalités salariales</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733101"><a href="/fr/statistiques/8733101?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/salaire.png" alt="">Revenus d’activité des non-salariés</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733103"><a href="/fr/statistiques/8733103?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/region_salaire.png" alt="">Disparités territoriales de salaires et de revenus d'activité</a></li>
+                        </ul>
+                     </li>
+                     <li class="">
+                        <div class="titre-entree collapsed" tabindex="0">
+                           <h2>Fiches - Données internationales</h2>
+                        </div>
+                        <ul class="sommaire">
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733105"><a href="/fr/statistiques/8733105?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/emploi_euro.png" alt="">Emploi et chômage en Europe</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733107"><a href="/fr/statistiques/8733107?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/emploi_euro.png" alt="">Professions en Europe</a></li>
+                           <li class="lien-produit picto-sommaire-container  " data-feuille="8733109"><a href="/fr/statistiques/8733109?sommaire=8733125" class="lien-picto-sommaire" target="_self"><img class="picto-sommaire" src="/fr/statistiques/graphique/8733125/salaire_euro.png" alt="">Salaires et coût du travail en Europe</a></li>
+                        </ul>
+                     </li>
+                     <li class="">
+                        <div class="titre-entree collapsed" tabindex="0">
+                           <h2>Annexe</h2>
+                        </div>
+                        <ul class="sommaire">
+                           <li class="lien-produit   " data-feuille="9014559"><a href="/fr/statistiques/9014559?sommaire=8733125" target="_self" data-i18n="">Sources, méthodes et nomenclatures</a></li>
+                        </ul>
+                     </li>
+                  </ul>
+               </nav>
+            </div>
+         </section>
+         <div class="ouverture-sommaire hidden"><button data-i18n="produit.responsive.sommaire;[title]produit.responsive.sommaire-title" title="Passer à la vue sommaire et contenu">SOMMAIRE
+               </button></div>
+         <div class="fermeture">
+            <div class="fermeture-gauche"><button data-i18n="[title]produit.responsive.contenu-seul-title" class="icon-flecheArr" title="Passer à la vue du contenu seul"><span data-i18n="produit.responsive.contenu-seul-title" class="hidden-accessibilite"></span></button></div>
+            <div class="fermeture-droite"><button data-i18n="[title]produit.responsive.sommaire-seul-title" class="icon-flecheAv" title="Passer à la vue du sommaire seul"><span data-i18n="produit.responsive.sommaire-seul-title" class="hidden-accessibilite"></span></button></div>
+         </div>
+         <div class="ouverture-contenu hidden"><button data-i18n="produit.responsive.contenu;[title]produit.responsive.contenu-title" title="Passer à la vue sommaire et contenu">CONTENU
+               </button></div>
+         <section class="sommaire-droite">
+            <div class="container   ">
+               <div class="titre-sommaire publication   ">
+                  <div class="titre">
+                     <h1 class="titre-principal">Salaires dans le secteur privé&nbsp;: caractéristiques des employeurs</h1>
+                     <p class="auteurs"></p>
+                     <div class="chapeau"></div>
+                  </div>
+                  <div class="titre-sommaire publication">
+                     <div class="details clearfix">
+                        <div class="details-gauche contenu-mixte">
+                           <p class="categorie"><span data-i18n="produit.bandeau-bleu.insee-references">Insee Références
+                                 </span></p>
+                           <p class="date-diffusion"><span id="libelle-details"><span data-i18n="[html]produit.bandeau-bleu.paru-le">Paru le&nbsp;:</span></span>02/07/2026</p>
+                           <div class="lien-details"><a data-i18n="produit.bandeau-bleu.imprimer" href="#" class="bouton-imprimante">Imprimer
+                                 </a></div>
+                        </div>
+                        <div class="donnees-telechargeables contenu-mixte"><a href="/fr/statistiques/fichier/8733091/ECRT2026_F27.xlsx">
+                              <div class="donnee-telechargeable donnees-complementaires">
+                                 <div class="libelle-taille">
+                                    <div data-i18n="produit.bandeau-bleu.donnees-complementaires" class="libelle">Données
+                                       </div>
+                                    <div class="taille">(xlsx, 26 Ko)</div>
+                                 </div>
+                                 <div class="bouton-telecharger bouton-telecharger-default bouton-telecharger-court"></div>
+                              </div></a></div>
+                     </div>
+                  </div>
+               </div>
+               <div class="bloc avertissement"><img class="image-avertissement" src="/static/img/attention.svg" alt=""><div class="titre-avertissement titre">Avertissement</div>
+                  <div class="contenu-avertissement">
+                     <div class="bloc paragraphes ">
+                        <p class="paragraphe   ">Le champ des données de cette fiche s’est étendu dans cette édition 2026 de cet ouvrage,
+                           avec l’intégration de Mayotte d’une part, l’élargissement du champ aux apprentis et
+                           stagiaires rémunérés d’autre part. Les données ne sont pas comparables à celles de
+                           la fiche de l’édition 2025.</p>
+                     </div>
+                  </div>
+               </div>
+               <div class="contenu">
+                  <ul class="onglets" role="tablist">
+                     <li data-i18n="[title]produit.contenu.onglet-title" title="Afficher l’onglet" class="onglet onglet-v1 courant not-only" role="tab" aria-selected="true" aria-controls="consulter"><strong><a href="#consulter" data-i18n="produit.contenu.Consulter">Consulter</a></strong></li>
+                     <li data-i18n="[title]produit.contenu.onglet-title" title="Afficher l’onglet" class="onglet onglet-v1" role="tab" aria-selected="true" aria-controls="documentation"><a data-i18n="produit.contenu.Documentation" href="#documentation">Documentation
+                           </a></li>
+                  </ul>
+                  <div class="onglets-clear"></div>
+                  <div class="select-onglets"><label for="choix-onglet-publication"><span class="hidden-accessibilite" data-i18n="choix-onglet.publication">Consultation de la
+                           publication ou de la documentation qui lui est associée
+                           </span></label><select id="choix-onglet-publication" data-i18n="[title]choix-onglet.publication" title="Consultation de la publication ou de la documentation qui lui est associée">
+                        <option data-i18n="produit.contenu.Consulter" value="consulter" selected>Consulter</option>
+                        <option data-i18n="produit.contenu.Documentation" value="documentation">Documentation
+                           </option></select></div>
+                  <div id="consulter" class="panneau courant publication presence-onglet" tabindex="0">
+                     <div class="corps-publication">
+                        <div class="bloc paragraphes ">
+                           <p class="paragraphe   ">Le <span class="infobulle-accessible adhoc-definition" role="button" tabindex="0" aria-controls="accessible-definition-1" aria-label="salaire net (définition)" aria-expanded="false">salaire net</span>
+					<span class="infobulle-accessible adhoc-definition" role="button" tabindex="0" aria-controls="accessible-definition-2" aria-label="en équivalent temps plein (EQTP) (définition)" aria-expanded="false">en équivalent temps plein (EQTP)</span> augmente avec la taille de l’entreprise. En&nbsp;2024, dans le secteur privé, les salariés
+                              gagnent en moyenne 2&nbsp;190&nbsp;euros nets par mois dans les unités de moins de 10&nbsp;salariés
+                              (20,1&nbsp;% des effectifs en EQTP), contre 3&nbsp;260&nbsp;euros dans les sociétés de 5&nbsp;000&nbsp;salariés
+                              ou plus (10,1&nbsp;% des effectifs) (<a class="renvoi" href="#figure1">figure&nbsp;1</a>). La structure des emplois dans les entreprises explique près des deux tiers de cet
+                              écart&nbsp;: les catégories socioprofessionnelles les mieux rémunérées, cadres (4&nbsp;630&nbsp;euros
+                              en moyenne) et professions intermédiaires (2&nbsp;630&nbsp;euros), sont plus nombreuses dans
+                              les grandes entreprises. À&nbsp;cela s’ajoute le fait que, pour une même catégorie socioprofessionnelle,
+                              le salaire net moyen augmente aussi avec la taille de l’entreprise. Ainsi, les cadres
+                              gagnent en moyenne 34,0&nbsp;% de plus dans les sociétés de 5&nbsp;000&nbsp;salariés ou plus que
+                              dans les unités de moins de 10&nbsp;salariés. Cet écart est de 27,7&nbsp;% parmi les professions
+                              intermédiaires, de 22,9&nbsp;% parmi les ouvriers et de 14,0&nbsp;% parmi les employés.</p>
+                        </div>
+                        <div id="figure1" class="bloc figure" data-id-graph-parent="">
+                           <div class="onglets-clear"></div><span class="ancre sans-onglet" id="ancre-figure1"></span><div role="tabpanel" id="tableau-figure1" tabindex="0" class="panneau courant panneau-v2">
+                              <figure role="group" aria-labelledby="figcaption-tableau-figure1">
+                                 <h3 class="titre-figure titreGraphiqueImpression" id="titre-tableau-figure1"><span class="hidden">tableau</span>Figure 1 – Salaires mensuels nets moyens en EQTP par secteur d'activité et taille
+                                    d'entreprise</h3>
+                                 <div class="tableau premiere-colonne-figee" style="max-height:40em;">
+                                    <table id="produit-tableau-figure1" class="tableau-produit" style="">
+                                       <caption>Figure 1 – Salaires mensuels nets moyens en EQTP par secteur d'activité et taille
+                                          d'entreprise - Lecture : En 2024, le salaire mensuel net moyen en équivalent temps plein (EQTP)
+                                          est de 2&nbsp;190&nbsp;euros dans les entreprises de moins de 10&nbsp;salariés, soit une hausse de
+                                          0,6&nbsp;% par rapport à 2023 en euros constants.</caption>
+                                       <thead>
+                                          <tr class="">
+                                             <th class="" rowspan="2" scope="col">Caractéristiques</th>
+                                             <th class="" rowspan="2" scope="col">Salaires en&nbsp;2024 (en&nbsp;euros)</th>
+                                             <th class="" scope="col">Évolution 2024/2023</th>
+                                             <th class="" scope="col">Évolution annuelle moyenne 2024/2019</th>
+                                             <th class="" rowspan="2" scope="col">Structure&nbsp;des&nbsp;effectifs en&nbsp;EQTP&nbsp;en&nbsp;2024 (en&nbsp;%)</th>
+                                             <th class="" colspan="4" scope="col">Salaires en 2024 (en&nbsp;euros)</th>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="" colspan="2" scope="col">en euros constants (en&nbsp;%)</th>
+                                             <th class="" scope="col">Cadres¹</th>
+                                             <th class="" scope="col">Professions intermédiaires</th>
+                                             <th class="" scope="col">Employés</th>
+                                             <th class="" scope="col">Ouvriers</th>
+                                          </tr>
+                                       </thead>
+                                       <tbody>
+                                          <tr class="">
+                                             <th class="ligne total inferieure " scope="row">Taille&nbsp;de&nbsp;l'entreprise</th>
+                                             <td class="nombre total inferieure "></td>
+                                             <td class="nombre total inferieure "></td>
+                                             <td class="nombre total inferieure "></td>
+                                             <td class="nombre total inferieure "></td>
+                                             <td class="nombre total inferieure "></td>
+                                             <td class="nombre total inferieure "></td>
+                                             <td class="nombre total inferieure "></td>
+                                             <td class="nombre total inferieure "></td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">Moins de 10&nbsp;salariés</th>
+                                             <td class="nombre ">2&nbsp;190</td>
+                                             <td class="nombre ">0,6</td>
+                                             <td class="nombre ">-0,4</td>
+                                             <td class="nombre ">20,1</td>
+                                             <td class="nombre ">3&nbsp;610</td>
+                                             <td class="nombre ">2&nbsp;260</td>
+                                             <td class="nombre ">1&nbsp;820</td>
+                                             <td class="nombre ">1&nbsp;870</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">10 à 19&nbsp;salariés</th>
+                                             <td class="nombre ">2&nbsp;430</td>
+                                             <td class="nombre ">0,5</td>
+                                             <td class="nombre ">-0,4</td>
+                                             <td class="nombre ">9,2</td>
+                                             <td class="nombre ">4&nbsp;470</td>
+                                             <td class="nombre ">2&nbsp;470</td>
+                                             <td class="nombre ">1&nbsp;910</td>
+                                             <td class="nombre ">1&nbsp;990</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">20 à 49&nbsp;salariés</th>
+                                             <td class="nombre ">2&nbsp;590</td>
+                                             <td class="nombre ">0,3</td>
+                                             <td class="nombre ">-0,3</td>
+                                             <td class="nombre ">12,2</td>
+                                             <td class="nombre ">4&nbsp;650</td>
+                                             <td class="nombre ">2&nbsp;570</td>
+                                             <td class="nombre ">1&nbsp;940</td>
+                                             <td class="nombre ">2&nbsp;040</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">50 à 249&nbsp;salariés</th>
+                                             <td class="nombre ">2&nbsp;820</td>
+                                             <td class="nombre ">0,7</td>
+                                             <td class="nombre ">0,1</td>
+                                             <td class="nombre ">18,5</td>
+                                             <td class="nombre ">4&nbsp;830</td>
+                                             <td class="nombre ">2&nbsp;670</td>
+                                             <td class="nombre ">1&nbsp;990</td>
+                                             <td class="nombre ">2&nbsp;100</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">250 à 999&nbsp;salariés</th>
+                                             <td class="nombre ">3&nbsp;030</td>
+                                             <td class="nombre ">1,1</td>
+                                             <td class="nombre ">0,3</td>
+                                             <td class="nombre ">15,1</td>
+                                             <td class="nombre ">4&nbsp;950</td>
+                                             <td class="nombre ">2&nbsp;760</td>
+                                             <td class="nombre ">2&nbsp;010</td>
+                                             <td class="nombre ">2&nbsp;160</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">1&nbsp;000 à 4&nbsp;999&nbsp;salariés</th>
+                                             <td class="nombre ">2&nbsp;990</td>
+                                             <td class="nombre ">0,4</td>
+                                             <td class="nombre ">0,3</td>
+                                             <td class="nombre ">14,9</td>
+                                             <td class="nombre ">4&nbsp;780</td>
+                                             <td class="nombre ">2&nbsp;710</td>
+                                             <td class="nombre ">2&nbsp;020</td>
+                                             <td class="nombre ">2&nbsp;120</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">5&nbsp;000&nbsp;salariés ou plus</th>
+                                             <td class="nombre ">3&nbsp;260</td>
+                                             <td class="nombre ">1,2</td>
+                                             <td class="nombre ">0,1</td>
+                                             <td class="nombre ">10,1</td>
+                                             <td class="nombre ">4&nbsp;830</td>
+                                             <td class="nombre ">2&nbsp;880</td>
+                                             <td class="nombre ">2&nbsp;070</td>
+                                             <td class="nombre ">2&nbsp;300</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne total inferieure " scope="row">Secteur&nbsp;d'activité&nbsp;de&nbsp;l'établissement</th>
+                                             <td class="nombre total inferieure "></td>
+                                             <td class="nombre total inferieure "></td>
+                                             <td class="nombre total inferieure "></td>
+                                             <td class="nombre total inferieure "></td>
+                                             <td class="nombre total inferieure "></td>
+                                             <td class="nombre total inferieure "></td>
+                                             <td class="nombre total inferieure "></td>
+                                             <td class="nombre total inferieure "></td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">Industrie</th>
+                                             <td class="nombre ">3&nbsp;020</td>
+                                             <td class="nombre ">1,1</td>
+                                             <td class="nombre ">0,0</td>
+                                             <td class="nombre ">16,3</td>
+                                             <td class="nombre ">4&nbsp;940</td>
+                                             <td class="nombre ">2&nbsp;990</td>
+                                             <td class="nombre ">2&nbsp;050</td>
+                                             <td class="nombre ">2&nbsp;280</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">Construction</th>
+                                             <td class="nombre ">2&nbsp;410</td>
+                                             <td class="nombre ">0,4</td>
+                                             <td class="nombre ">-0,5</td>
+                                             <td class="nombre ">8,1</td>
+                                             <td class="nombre ">3&nbsp;940</td>
+                                             <td class="nombre ">2&nbsp;690</td>
+                                             <td class="nombre ">2&nbsp;100</td>
+                                             <td class="nombre ">2&nbsp;010</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">Commerce</th>
+                                             <td class="nombre ">2&nbsp;490</td>
+                                             <td class="nombre ">0,4</td>
+                                             <td class="nombre ">-0,2</td>
+                                             <td class="nombre ">16,5</td>
+                                             <td class="nombre ">4&nbsp;600</td>
+                                             <td class="nombre ">2&nbsp;600</td>
+                                             <td class="nombre ">1&nbsp;890</td>
+                                             <td class="nombre ">1&nbsp;980</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">Services, dont&nbsp;:</th>
+                                             <td class="nombre ">2&nbsp;760</td>
+                                             <td class="nombre ">0,8</td>
+                                             <td class="nombre ">0,0</td>
+                                             <td class="nombre ">59,2</td>
+                                             <td class="nombre ">4&nbsp;610</td>
+                                             <td class="nombre ">2&nbsp;530</td>
+                                             <td class="nombre ">1&nbsp;950</td>
+                                             <td class="nombre ">1&nbsp;960</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne ventilation retrait1" scope="row">Services aux entreprises</th>
+                                             <td class="nombre ventilation ">2&nbsp;810</td>
+                                             <td class="nombre ventilation ">1,3</td>
+                                             <td class="nombre ventilation ">0,1</td>
+                                             <td class="nombre ventilation ">19,2</td>
+                                             <td class="nombre ventilation ">4&nbsp;690</td>
+                                             <td class="nombre ventilation ">2&nbsp;510</td>
+                                             <td class="nombre ventilation ">2&nbsp;000</td>
+                                             <td class="nombre ventilation ">1&nbsp;880</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne ventilation retrait1" scope="row">Services aux particuliers</th>
+                                             <td class="nombre ventilation ">2&nbsp;130</td>
+                                             <td class="nombre ventilation ">0,5</td>
+                                             <td class="nombre ventilation ">-0,3</td>
+                                             <td class="nombre ventilation ">10,0</td>
+                                             <td class="nombre ventilation ">3&nbsp;490</td>
+                                             <td class="nombre ventilation ">2&nbsp;460</td>
+                                             <td class="nombre ventilation ">1&nbsp;780</td>
+                                             <td class="nombre ventilation ">1&nbsp;920</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne ventilation retrait1" scope="row">Services mixtes</th>
+                                             <td class="nombre ventilation ">3&nbsp;830</td>
+                                             <td class="nombre ventilation ">0,7</td>
+                                             <td class="nombre ventilation ">-0,1</td>
+                                             <td class="nombre ventilation ">11,0</td>
+                                             <td class="nombre ventilation ">4&nbsp;880</td>
+                                             <td class="nombre ventilation ">2&nbsp;620</td>
+                                             <td class="nombre ventilation ">2&nbsp;190</td>
+                                             <td class="nombre ventilation ">2&nbsp;140</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne ventilation retrait1" scope="row">Transports et entreposage</th>
+                                             <td class="nombre ventilation ">2&nbsp;680</td>
+                                             <td class="nombre ventilation ">2,3</td>
+                                             <td class="nombre ventilation ">0,3</td>
+                                             <td class="nombre ventilation ">7,3</td>
+                                             <td class="nombre ventilation ">4&nbsp;540</td>
+                                             <td class="nombre ventilation ">2&nbsp;850</td>
+                                             <td class="nombre ventilation ">2&nbsp;350</td>
+                                             <td class="nombre ventilation ">2&nbsp;240</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne total " scope="row">Ensemble</th>
+                                             <td class="nombre total ">2&nbsp;730</td>
+                                             <td class="nombre total ">0,8</td>
+                                             <td class="nombre total ">-0,1</td>
+                                             <td class="nombre total ">100,0</td>
+                                             <td class="nombre total ">4&nbsp;630</td>
+                                             <td class="nombre total ">2&nbsp;630</td>
+                                             <td class="nombre total ">1&nbsp;940</td>
+                                             <td class="nombre total ">2&nbsp;050</td>
+                                          </tr>
+                                       </tbody>
+                                    </table>
+                                 </div>
+                                 <figcaption id="figcaption-tableau-figure1">
+                                    <ul class="notes">
+                                       <li>1. Y compris chefs d'entreprise salariés.</li>
+                                       <li>Lecture : En 2024, le salaire mensuel net moyen en équivalent temps plein (EQTP) est
+                                          de 2&nbsp;190&nbsp;euros dans les entreprises de moins de 10&nbsp;salariés, soit une hausse de 0,6&nbsp;%
+                                          par rapport à 2023 en euros constants.</li>
+                                       <li>Champ : France, salariés du privé, y compris alternants, stagiaires et bénéficiaires
+                                          de contrats aidés&nbsp;; hors salariés de l’agriculture et des particuliers-employeurs.</li>
+                                       <li>Source : Insee, base Tous salariés 2024, séries longues sur les salaires.</li>
+                                    </ul>
+                                 </figcaption>
+                              </figure>
+                           </div>
+                        </div>
+                        <div class="bloc paragraphes ">
+                           <p class="paragraphe   ">Le salaire net est en moyenne plus élevé dans l’industrie (3&nbsp;020&nbsp;euros), où la main-d’œuvre
+                              est plus souvent qualifiée, et plus bas dans la construction (2&nbsp;410&nbsp;euros) et le commerce
+                              (2&nbsp;490&nbsp;euros), avec davantage de main-d’œuvre peu qualifiée, plus jeune et donc moins
+                              expérimentée. Dans les services, le salaire net, de 2&nbsp;760&nbsp;euros en moyenne, recouvre
+                              de fortes disparités selon l’activité&nbsp;: il atteint 3&nbsp;830&nbsp;euros dans les services mixtes,
+                              qui regroupent les services financiers et immobiliers et l’information-communication,
+                              contre 2&nbsp;130&nbsp;euros dans les services aux particuliers. En effet, les services mixtes
+                              emploient relativement plus de cadres, alors qu’une plus forte proportion d’employés
+                              travaille dans les services aux particuliers.</p>
+                           <p class="paragraphe   ">Dans un contexte de baisse marquée de l’inflation (+2,0&nbsp;% en 2024, après +4,9&nbsp;% en
+                              2023 et +5,2&nbsp;% en 2022), le salaire net moyen dans l’ensemble du secteur privé a augmenté
+                              de 0,8&nbsp;% en euros constants en 2024, après -1,3&nbsp;% en 2022 puis -1,0&nbsp;% en 2023. En
+                              2024, cette hausse en euros constants est plus prononcée dans l’industrie (+1,1&nbsp;%),
+                              et plus modérée dans la construction et le commerce (+0,4&nbsp;%). Dans les services, la
+                              hausse de 0,8&nbsp;% est principalement portée par le secteur des transports (+2,3&nbsp;%) et,
+                              dans une moindre mesure, par les services aux entreprises (+1,3&nbsp;%)&nbsp;; le salaire net
+                              moyen en euros constants a augmenté plus modérément dans les services mixtes (+0,7&nbsp;%)
+                              et les services aux particuliers (+0,5&nbsp;%).</p>
+                           <p class="paragraphe   ">Sur plus longue période, entre 1996 et 2024, le salaire net moyen en EQTP dans le
+                              secteur privé a augmenté de 0,5&nbsp;% par an en moyenne, en euros constants (<a class="renvoi" href="#figure2_radio1">figure&nbsp;2</a>). L’industrie est le secteur où il a le plus progressé&nbsp;: +0,7&nbsp;% par an en moyenne,
+                              contre +0,5&nbsp;% dans le commerce et +0,4&nbsp;% dans la construction et les services.</p>
+                        </div>
+                        <div class="div_radio_et_figure bloc">
+                           <div id="figure2_div_radio_graphique" class="div_radio_graphique " role="radiogroup"><span><input type="radio" id="radio_figure2_radio1" name="figure2_" value="radio1" checked><label for="radio_figure2_radio1">Selon le secteur d'activité</label></span><span><input type="radio" id="radio_figure2_radio2" name="figure2_" value="radio2"><label for="radio_figure2_radio2">Dans les services</label></span></div>
+                           <div id="figure2_radio1" class="bloc figure" data-id-graph-parent="">
+                              <ul class="onglets" role="tablist">
+                                 <li data-i18n="[title]produit.contenu.graphique-title" title="Afficher le graphique" class="onglet onglet-v2 courant" aria-label="Graphique - Figure 2a – Salaire mensuel net moyen en EQTP selon le secteur d'activité entre 1996 et 2024"><a data-i18n="produit.contenu.graphique" href="#graphique-figure2_radio1" aria-label="Graphique - Figure 2a – Salaire mensuel net moyen en EQTP selon le secteur d'activité entre 1996 et 2024" role="tab" aria-selected="true" aria-controls="graphique-figure2_radio1">Graphique
+                                       </a></li>
+                                 <li data-i18n="[title]produit.contenu.tableau-title" title="Afficher le tableau" class="onglet onglet-v2" aria-label="Tableau - Figure 2a – Salaire mensuel net moyen en EQTP selon le secteur d'activité entre 1996 et 2024"><a data-i18n="produit.contenu.tableau" href="#tableau-figure2_radio1" aria-label="Tableau - Figure 2a – Salaire mensuel net moyen en EQTP selon le secteur d'activité entre 1996 et 2024" role="tab" aria-selected="false" aria-controls="tableau-figure2_radio1">Tableau
+                                       </a></li>
+                              </ul>
+                              <div class="onglets-clear"></div>
+                              <div class="select-onglets" data-i18n="[title]choix-onglet.figure" title="Affichage de l’onglet contenant le tableau ou de l’onglet contenant le graphique" role="tablist"><label for="choix-onglet-figure-figure2_radio1"><span class="hidden-accessibilite" data-i18n="choix-onglet.figure">Affichage de l’onglet contenant le tableau ou de l’onglet contenant le graphique</span></label><select id="choix-onglet-figure-figure2_radio1">
+                                    <option data-i18n="produit.contenu.graphique" value="graphique-figure2_radio1" selected role="tab" aria-selected="true" aria-controls="graphique-figure2_radio1">Graphique -Figure 2a – Salaire mensuel net moyen en EQTP selon le secteur d'activité entre 1996
+                                       et 2024</option>
+                                    <option data-i18n="produit.contenu.tableau" value="tableau-figure2_radio1" role="tab" aria-selected="false" aria-controls="tableau-figure2_radio1">Tableau
+                                       -
+                                       Figure 2a – Salaire mensuel net moyen en EQTP selon le secteur d'activité entre 1996
+                                       et 2024</option></select></div><span class="ancre avec-onglet" id="ancre-figure2_radio1"></span><div role="tabpanel" id="tableau-figure2_radio1" tabindex="0" class="panneau panneau-v2">
+                                 <figure role="group" aria-labelledby="figcaption-tableau-figure2_radio1">
+                                    <h3 class="titre-figure titreGraphiqueImpression" id="titre-tableau-figure2_radio1"><span class="hidden">tableau</span>Figure 2a – Salaire mensuel net moyen en EQTP selon le secteur d'activité entre 1996
+                                       et 2024</h3>
+                                    <div class="tableau " style="max-height:40em;">
+                                       <div class="unite">en euros 2024</div>
+                                       <table id="produit-tableau-figure2_radio1" class="tableau-produit" style="">
+                                          <caption>Figure 2a – Salaire mensuel net moyen en EQTP selon le secteur d'activité entre 1996
+                                             et 2024 (en euros 2024) - Lecture : En corrigeant de l'inflation, c'est-à-dire exprimé en
+                                             euros 2024, le salaire net moyen en EQTP dans l'industrie est passé de 2&nbsp;466&nbsp;euros
+                                             à 3&nbsp;021&nbsp;euros entre 1996 et 2024, soit une augmentation de 0,7&nbsp;% par an en moyenne
+                                             en euros constants.</caption>
+                                          <thead>
+                                             <tr class="">
+                                                <th class="" scope="col">Année</th>
+                                                <th class="" scope="col">Ensemble</th>
+                                                <th class="" scope="col">Industrie</th>
+                                                <th class="" scope="col">Construction</th>
+                                                <th class="" scope="col">Commerce</th>
+                                                <th class="" scope="col">Services</th>
+                                             </tr>
+                                          </thead>
+                                          <tbody>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">1996</th>
+                                                <td class="nombre total ">2&nbsp;400</td>
+                                                <td class="nombre ">2&nbsp;466</td>
+                                                <td class="nombre ">2&nbsp;131</td>
+                                                <td class="nombre ">2&nbsp;176</td>
+                                                <td class="nombre ">2&nbsp;497</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">1997</th>
+                                                <td class="nombre total ">2&nbsp;415</td>
+                                                <td class="nombre ">2&nbsp;495</td>
+                                                <td class="nombre ">2&nbsp;134</td>
+                                                <td class="nombre ">2&nbsp;189</td>
+                                                <td class="nombre ">2&nbsp;507</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">1998</th>
+                                                <td class="nombre total ">2&nbsp;437</td>
+                                                <td class="nombre ">2&nbsp;531</td>
+                                                <td class="nombre ">2&nbsp;141</td>
+                                                <td class="nombre ">2&nbsp;213</td>
+                                                <td class="nombre ">2&nbsp;519</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">1999</th>
+                                                <td class="nombre total ">2&nbsp;475</td>
+                                                <td class="nombre ">2&nbsp;568</td>
+                                                <td class="nombre ">2&nbsp;163</td>
+                                                <td class="nombre ">2&nbsp;245</td>
+                                                <td class="nombre ">2&nbsp;563</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">2000</th>
+                                                <td class="nombre total ">2&nbsp;486</td>
+                                                <td class="nombre ">2&nbsp;576</td>
+                                                <td class="nombre ">2&nbsp;176</td>
+                                                <td class="nombre ">2&nbsp;252</td>
+                                                <td class="nombre ">2&nbsp;576</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">2001</th>
+                                                <td class="nombre total ">2&nbsp;503</td>
+                                                <td class="nombre ">2&nbsp;605</td>
+                                                <td class="nombre ">2&nbsp;195</td>
+                                                <td class="nombre ">2&nbsp;270</td>
+                                                <td class="nombre ">2&nbsp;603</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">2002</th>
+                                                <td class="nombre total ">2&nbsp;507</td>
+                                                <td class="nombre ">2&nbsp;610</td>
+                                                <td class="nombre ">2&nbsp;215</td>
+                                                <td class="nombre ">2&nbsp;245</td>
+                                                <td class="nombre ">2&nbsp;602</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">2003</th>
+                                                <td class="nombre total ">2&nbsp;508</td>
+                                                <td class="nombre ">2&nbsp;636</td>
+                                                <td class="nombre ">2&nbsp;202</td>
+                                                <td class="nombre ">2&nbsp;252</td>
+                                                <td class="nombre ">2&nbsp;592</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">2004</th>
+                                                <td class="nombre total ">2&nbsp;511</td>
+                                                <td class="nombre ">2&nbsp;654</td>
+                                                <td class="nombre ">2&nbsp;225</td>
+                                                <td class="nombre ">2&nbsp;257</td>
+                                                <td class="nombre ">2&nbsp;588</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">2005</th>
+                                                <td class="nombre total ">2&nbsp;536</td>
+                                                <td class="nombre ">2&nbsp;684</td>
+                                                <td class="nombre ">2&nbsp;237</td>
+                                                <td class="nombre ">2&nbsp;282</td>
+                                                <td class="nombre ">2&nbsp;615</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">2006</th>
+                                                <td class="nombre total ">2&nbsp;541</td>
+                                                <td class="nombre ">2&nbsp;704</td>
+                                                <td class="nombre ">2&nbsp;240</td>
+                                                <td class="nombre ">2&nbsp;288</td>
+                                                <td class="nombre ">2&nbsp;617</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">2007</th>
+                                                <td class="nombre total ">2&nbsp;583</td>
+                                                <td class="nombre ">2&nbsp;752</td>
+                                                <td class="nombre ">2&nbsp;295</td>
+                                                <td class="nombre ">2&nbsp;330</td>
+                                                <td class="nombre ">2&nbsp;655</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">2008</th>
+                                                <td class="nombre total ">2&nbsp;590</td>
+                                                <td class="nombre ">2&nbsp;757</td>
+                                                <td class="nombre ">2&nbsp;304</td>
+                                                <td class="nombre ">2&nbsp;323</td>
+                                                <td class="nombre ">2&nbsp;659</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">2009</th>
+                                                <td class="nombre total ">2&nbsp;622</td>
+                                                <td class="nombre ">2&nbsp;793</td>
+                                                <td class="nombre ">2&nbsp;352</td>
+                                                <td class="nombre ">2&nbsp;364</td>
+                                                <td class="nombre ">2&nbsp;687</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">2010</th>
+                                                <td class="nombre total ">2&nbsp;635</td>
+                                                <td class="nombre ">2&nbsp;817</td>
+                                                <td class="nombre ">2&nbsp;367</td>
+                                                <td class="nombre ">2&nbsp;392</td>
+                                                <td class="nombre ">2&nbsp;691</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">2011</th>
+                                                <td class="nombre total ">2&nbsp;644</td>
+                                                <td class="nombre ">2&nbsp;851</td>
+                                                <td class="nombre ">2&nbsp;367</td>
+                                                <td class="nombre ">2&nbsp;399</td>
+                                                <td class="nombre ">2&nbsp;694</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">2012</th>
+                                                <td class="nombre total ">2&nbsp;633</td>
+                                                <td class="nombre ">2&nbsp;852</td>
+                                                <td class="nombre ">2&nbsp;353</td>
+                                                <td class="nombre ">2&nbsp;390</td>
+                                                <td class="nombre ">2&nbsp;678</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">2013</th>
+                                                <td class="nombre total ">2&nbsp;627</td>
+                                                <td class="nombre ">2&nbsp;864</td>
+                                                <td class="nombre ">2&nbsp;366</td>
+                                                <td class="nombre ">2&nbsp;378</td>
+                                                <td class="nombre ">2&nbsp;663</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">2014</th>
+                                                <td class="nombre total ">2&nbsp;641</td>
+                                                <td class="nombre ">2&nbsp;892</td>
+                                                <td class="nombre ">2&nbsp;364</td>
+                                                <td class="nombre ">2&nbsp;404</td>
+                                                <td class="nombre ">2&nbsp;671</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">2015</th>
+                                                <td class="nombre total ">2&nbsp;670</td>
+                                                <td class="nombre ">2&nbsp;935</td>
+                                                <td class="nombre ">2&nbsp;396</td>
+                                                <td class="nombre ">2&nbsp;430</td>
+                                                <td class="nombre ">2&nbsp;696</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">2016</th>
+                                                <td class="nombre total ">2&nbsp;681</td>
+                                                <td class="nombre ">2&nbsp;963</td>
+                                                <td class="nombre ">2&nbsp;421</td>
+                                                <td class="nombre ">2&nbsp;453</td>
+                                                <td class="nombre ">2&nbsp;696</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">2017</th>
+                                                <td class="nombre total ">2&nbsp;705</td>
+                                                <td class="nombre ">2&nbsp;983</td>
+                                                <td class="nombre ">2&nbsp;441</td>
+                                                <td class="nombre ">2&nbsp;473</td>
+                                                <td class="nombre ">2&nbsp;725</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">2018</th>
+                                                <td class="nombre total ">2&nbsp;714</td>
+                                                <td class="nombre ">2&nbsp;996</td>
+                                                <td class="nombre ">2&nbsp;432</td>
+                                                <td class="nombre ">2&nbsp;490</td>
+                                                <td class="nombre ">2&nbsp;733</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">2019</th>
+                                                <td class="nombre total ">2&nbsp;743</td>
+                                                <td class="nombre ">3&nbsp;023</td>
+                                                <td class="nombre ">2&nbsp;472</td>
+                                                <td class="nombre ">2&nbsp;521</td>
+                                                <td class="nombre ">2&nbsp;761</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">2020</th>
+                                                <td class="nombre total ">2&nbsp;826</td>
+                                                <td class="nombre ">3&nbsp;090</td>
+                                                <td class="nombre ">2&nbsp;525</td>
+                                                <td class="nombre ">2&nbsp;590</td>
+                                                <td class="nombre ">2&nbsp;859</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">2021</th>
+                                                <td class="nombre total ">2&nbsp;774</td>
+                                                <td class="nombre ">3&nbsp;033</td>
+                                                <td class="nombre ">2&nbsp;470</td>
+                                                <td class="nombre ">2&nbsp;560</td>
+                                                <td class="nombre ">2&nbsp;805</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">2022</th>
+                                                <td class="nombre total ">2&nbsp;738</td>
+                                                <td class="nombre ">3&nbsp;013</td>
+                                                <td class="nombre ">2&nbsp;423</td>
+                                                <td class="nombre ">2&nbsp;519</td>
+                                                <td class="nombre ">2&nbsp;769</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">2023</th>
+                                                <td class="nombre total ">2&nbsp;712</td>
+                                                <td class="nombre ">2&nbsp;988</td>
+                                                <td class="nombre ">2&nbsp;402</td>
+                                                <td class="nombre ">2&nbsp;483</td>
+                                                <td class="nombre ">2&nbsp;742</td>
+                                             </tr>
+                                             <tr class="">
+                                                <th class="ligne " scope="row">2024</th>
+                                                <td class="nombre total ">2&nbsp;733</td>
+                                                <td class="nombre ">3&nbsp;021</td>
+                                                <td class="nombre ">2&nbsp;411</td>
+                                                <td class="nombre ">2&nbsp;491</td>
+                                                <td class="nombre ">2&nbsp;764</td>
+                                             </tr>
+                                          </tbody>
+                                       </table>
+                                    </div>
+                                    <figcaption id="figcaption-tableau-figure2_radio1">
+                                       <ul class="notes">
+                                          <li>Note : Séries rétropolées en NAF rév.2 avant 2008.</li>
+                                          <li>Lecture : En corrigeant de l'inflation, c'est-à-dire exprimé en euros 2024, le salaire
+                                             net moyen en EQTP dans l'industrie est passé de 2&nbsp;466&nbsp;euros à 3&nbsp;021&nbsp;euros entre 1996
+                                             et 2024, soit une augmentation de 0,7&nbsp;% par an en moyenne en euros constants.</li>
+                                          <li>Champ : France métropolitaine jusqu'en 1999, France depuis 2000, salariés du privé,
+                                             y&nbsp;compris alternants, stagiaires et bénéficiaires de contrats aidés&nbsp;; hors salariés
+                                             de l'agriculture et des particuliers-employeurs.</li>
+                                          <li>Source : Insee, base Tous salariés 2024, séries longues sur les salaires.</li>
+                                       </ul>
+                                    </figcaption>
+                                 </figure>
+                              </div>
+                              <div id="graphique-figure2_radio1" role="tabpanel" tabindex="0" class="graphique panneau courant panneau-v2">
+                                 <h3 class="titre-figure titreGraphiqueImpression" id="titre-graphique-figure2_radio1"><span class="hidden">graphique</span>Figure 2a – Salaire mensuel net moyen en EQTP selon le secteur d'activité entre 1996
+                                    et 2024</h3>
+                                 <figure role="group" aria-labelledby="figcaption-graphique-figure2_radio1">
+                                    <div class="graphique-container librairie bloc" id="highchart-figure2_radio1" data-graphique="/fr/graphique/xml/8733091/figure2_radio1" data-alt="altgraphique.tableau" data-desc="" data-librairie=""><img src="/static/img/preloader.gif" alt="" title="Chargement en cours"></div>
+                                    <figcaption id="figcaption-graphique-figure2_radio1">
+                                       <ul class="notes">
+                                          <li>Note : Séries rétropolées en NAF rév.2 avant 2008.</li>
+                                          <li>Lecture : En corrigeant de l'inflation, c'est-à-dire exprimé en euros 2024, le salaire
+                                             net moyen en EQTP dans l'industrie est passé de 2&nbsp;466&nbsp;euros à 3&nbsp;021&nbsp;euros entre 1996
+                                             et 2024, soit une augmentation de 0,7&nbsp;% par an en moyenne en euros constants.</li>
+                                          <li>Champ : France métropolitaine jusqu'en 1999, France depuis 2000, salariés du privé,
+                                             y&nbsp;compris alternants, stagiaires et bénéficiaires de contrats aidés&nbsp;; hors salariés
+                                             de l'agriculture et des particuliers-employeurs.</li>
+                                          <li>Source : Insee, base Tous salariés 2024, séries longues sur les salaires.</li>
+                                       </ul>
+                                    </figcaption>
+                                 </figure>
+                              </div>
+                           </div>
+                        </div>
+                        <div id="figure2_radio2" class="bloc figure hidden" data-id-graph-parent="">
+                           <ul class="onglets" role="tablist">
+                              <li data-i18n="[title]produit.contenu.graphique-title" title="Afficher le graphique" class="onglet onglet-v2 courant" aria-label="Graphique - Figure 2b – Salaire mensuel net moyen en EQTP dans les services entre 1996 et 2024"><a data-i18n="produit.contenu.graphique" href="#graphique-figure2_radio2" aria-label="Graphique - Figure 2b – Salaire mensuel net moyen en EQTP dans les services entre 1996 et 2024" role="tab" aria-selected="true" aria-controls="graphique-figure2_radio2">Graphique
+                                    </a></li>
+                              <li data-i18n="[title]produit.contenu.tableau-title" title="Afficher le tableau" class="onglet onglet-v2" aria-label="Tableau - Figure 2b – Salaire mensuel net moyen en EQTP dans les services entre 1996 et 2024"><a data-i18n="produit.contenu.tableau" href="#tableau-figure2_radio2" aria-label="Tableau - Figure 2b – Salaire mensuel net moyen en EQTP dans les services entre 1996 et 2024" role="tab" aria-selected="false" aria-controls="tableau-figure2_radio2">Tableau
+                                    </a></li>
+                           </ul>
+                           <div class="onglets-clear"></div>
+                           <div class="select-onglets" data-i18n="[title]choix-onglet.figure" title="Affichage de l’onglet contenant le tableau ou de l’onglet contenant le graphique" role="tablist"><label for="choix-onglet-figure-figure2_radio2"><span class="hidden-accessibilite" data-i18n="choix-onglet.figure">Affichage de l’onglet contenant le tableau ou de l’onglet contenant le graphique</span></label><select id="choix-onglet-figure-figure2_radio2">
+                                 <option data-i18n="produit.contenu.graphique" value="graphique-figure2_radio2" selected role="tab" aria-selected="true" aria-controls="graphique-figure2_radio2">Graphique -Figure 2b – Salaire mensuel net moyen en EQTP dans les services entre 1996 et 2024</option>
+                                 <option data-i18n="produit.contenu.tableau" value="tableau-figure2_radio2" role="tab" aria-selected="false" aria-controls="tableau-figure2_radio2">Tableau
+                                    -
+                                    Figure 2b – Salaire mensuel net moyen en EQTP dans les services entre 1996 et 2024</option></select></div><span class="ancre avec-onglet" id="ancre-figure2_radio2"></span><div role="tabpanel" id="tableau-figure2_radio2" tabindex="0" class="panneau panneau-v2">
+                              <figure role="group" aria-labelledby="figcaption-tableau-figure2_radio2">
+                                 <h3 class="titre-figure titreGraphiqueImpression" id="titre-tableau-figure2_radio2"><span class="hidden">tableau</span>Figure 2b – Salaire mensuel net moyen en EQTP dans les services entre 1996 et 2024</h3>
+                                 <div class="tableau " style="max-height:40em;">
+                                    <table id="produit-tableau-figure2_radio2" class="tableau-produit" style="">
+                                       <caption>Figure 2b – Salaire mensuel net moyen en EQTP dans les services entre 1996 et 2024 - Lecture : En corrigeant de l'inflation, c'est-à-dire exprimé en euros 2024, le
+                                          salaire net moyen en EQTP dans les services mixtes est passé de 3&nbsp;288 euros à 3&nbsp;832
+                                          euros entre 1996 et 2024, soit une augmentation de 0,5&nbsp;% par en moyenne en euros constants.</caption>
+                                       <thead>
+                                          <tr class="">
+                                             <th class="" scope="col">Année</th>
+                                             <th class="" scope="col">Ensemble des services</th>
+                                             <th class="" scope="col">Services aux entreprises</th>
+                                             <th class="" scope="col">Services aux particuliers</th>
+                                             <th class="" scope="col">Services mixtes</th>
+                                             <th class="" scope="col">Transports et entreposage</th>
+                                          </tr>
+                                       </thead>
+                                       <tbody>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">1996</th>
+                                             <td class="nombre total ">2&nbsp;497</td>
+                                             <td class="nombre ">2&nbsp;582</td>
+                                             <td class="nombre ">1&nbsp;893</td>
+                                             <td class="nombre ">3&nbsp;288</td>
+                                             <td class="nombre ">2&nbsp;438</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">1997</th>
+                                             <td class="nombre total ">2&nbsp;507</td>
+                                             <td class="nombre ">2&nbsp;562</td>
+                                             <td class="nombre ">1&nbsp;919</td>
+                                             <td class="nombre ">3&nbsp;305</td>
+                                             <td class="nombre ">2&nbsp;445</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">1998</th>
+                                             <td class="nombre total ">2&nbsp;519</td>
+                                             <td class="nombre ">2&nbsp;540</td>
+                                             <td class="nombre ">1&nbsp;948</td>
+                                             <td class="nombre ">3&nbsp;342</td>
+                                             <td class="nombre ">2&nbsp;452</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">1999</th>
+                                             <td class="nombre total ">2&nbsp;563</td>
+                                             <td class="nombre ">2&nbsp;596</td>
+                                             <td class="nombre ">1&nbsp;977</td>
+                                             <td class="nombre ">3&nbsp;432</td>
+                                             <td class="nombre ">2&nbsp;477</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">2000</th>
+                                             <td class="nombre total ">2&nbsp;576</td>
+                                             <td class="nombre ">2&nbsp;608</td>
+                                             <td class="nombre ">1&nbsp;984</td>
+                                             <td class="nombre ">3&nbsp;478</td>
+                                             <td class="nombre ">2&nbsp;493</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">2001</th>
+                                             <td class="nombre total ">2&nbsp;603</td>
+                                             <td class="nombre ">2&nbsp;629</td>
+                                             <td class="nombre ">2&nbsp;004</td>
+                                             <td class="nombre ">3&nbsp;530</td>
+                                             <td class="nombre ">2&nbsp;540</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">2002</th>
+                                             <td class="nombre total ">2&nbsp;602</td>
+                                             <td class="nombre ">2&nbsp;619</td>
+                                             <td class="nombre ">2&nbsp;006</td>
+                                             <td class="nombre ">3&nbsp;558</td>
+                                             <td class="nombre ">2&nbsp;540</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">2003</th>
+                                             <td class="nombre total ">2&nbsp;592</td>
+                                             <td class="nombre ">2&nbsp;602</td>
+                                             <td class="nombre ">2&nbsp;006</td>
+                                             <td class="nombre ">3&nbsp;526</td>
+                                             <td class="nombre ">2&nbsp;561</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">2004</th>
+                                             <td class="nombre total ">2&nbsp;588</td>
+                                             <td class="nombre ">2&nbsp;580</td>
+                                             <td class="nombre ">2&nbsp;004</td>
+                                             <td class="nombre ">3&nbsp;534</td>
+                                             <td class="nombre ">2&nbsp;537</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">2005</th>
+                                             <td class="nombre total ">2&nbsp;615</td>
+                                             <td class="nombre ">2&nbsp;608</td>
+                                             <td class="nombre ">2&nbsp;031</td>
+                                             <td class="nombre ">3&nbsp;575</td>
+                                             <td class="nombre ">2&nbsp;571</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">2006</th>
+                                             <td class="nombre total ">2&nbsp;617</td>
+                                             <td class="nombre ">2&nbsp;600</td>
+                                             <td class="nombre ">2&nbsp;046</td>
+                                             <td class="nombre ">3&nbsp;596</td>
+                                             <td class="nombre ">2&nbsp;570</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">2007</th>
+                                             <td class="nombre total ">2&nbsp;655</td>
+                                             <td class="nombre ">2&nbsp;621</td>
+                                             <td class="nombre ">2&nbsp;077</td>
+                                             <td class="nombre ">3&nbsp;696</td>
+                                             <td class="nombre ">2&nbsp;593</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">2008</th>
+                                             <td class="nombre total ">2&nbsp;659</td>
+                                             <td class="nombre ">2&nbsp;638</td>
+                                             <td class="nombre ">2&nbsp;073</td>
+                                             <td class="nombre ">3&nbsp;664</td>
+                                             <td class="nombre ">2&nbsp;549</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">2009</th>
+                                             <td class="nombre total ">2&nbsp;687</td>
+                                             <td class="nombre ">2&nbsp;723</td>
+                                             <td class="nombre ">2&nbsp;099</td>
+                                             <td class="nombre ">3&nbsp;650</td>
+                                             <td class="nombre ">2&nbsp;585</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">2010</th>
+                                             <td class="nombre total ">2&nbsp;691</td>
+                                             <td class="nombre ">2&nbsp;702</td>
+                                             <td class="nombre ">2&nbsp;107</td>
+                                             <td class="nombre ">3&nbsp;711</td>
+                                             <td class="nombre ">2&nbsp;607</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">2011</th>
+                                             <td class="nombre total ">2&nbsp;694</td>
+                                             <td class="nombre ">2&nbsp;690</td>
+                                             <td class="nombre ">2&nbsp;095</td>
+                                             <td class="nombre ">3&nbsp;732</td>
+                                             <td class="nombre ">2&nbsp;621</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">2012</th>
+                                             <td class="nombre total ">2&nbsp;678</td>
+                                             <td class="nombre ">2&nbsp;702</td>
+                                             <td class="nombre ">2&nbsp;084</td>
+                                             <td class="nombre ">3&nbsp;692</td>
+                                             <td class="nombre ">2&nbsp;588</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">2013</th>
+                                             <td class="nombre total ">2&nbsp;663</td>
+                                             <td class="nombre ">2&nbsp;688</td>
+                                             <td class="nombre ">2&nbsp;066</td>
+                                             <td class="nombre ">3&nbsp;686</td>
+                                             <td class="nombre ">2&nbsp;591</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">2014</th>
+                                             <td class="nombre total ">2&nbsp;671</td>
+                                             <td class="nombre ">2&nbsp;707</td>
+                                             <td class="nombre ">2&nbsp;068</td>
+                                             <td class="nombre ">3&nbsp;712</td>
+                                             <td class="nombre ">2&nbsp;598</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">2015</th>
+                                             <td class="nombre total ">2&nbsp;696</td>
+                                             <td class="nombre ">2&nbsp;735</td>
+                                             <td class="nombre ">2&nbsp;076</td>
+                                             <td class="nombre ">3&nbsp;760</td>
+                                             <td class="nombre ">2&nbsp;640</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">2016</th>
+                                             <td class="nombre total ">2&nbsp;696</td>
+                                             <td class="nombre ">2&nbsp;738</td>
+                                             <td class="nombre ">2&nbsp;077</td>
+                                             <td class="nombre ">3&nbsp;781</td>
+                                             <td class="nombre ">2&nbsp;620</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">2017</th>
+                                             <td class="nombre total ">2&nbsp;725</td>
+                                             <td class="nombre ">2&nbsp;755</td>
+                                             <td class="nombre ">2&nbsp;108</td>
+                                             <td class="nombre ">3&nbsp;828</td>
+                                             <td class="nombre ">2&nbsp;601</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">2018</th>
+                                             <td class="nombre total ">2&nbsp;733</td>
+                                             <td class="nombre ">2&nbsp;773</td>
+                                             <td class="nombre ">2&nbsp;111</td>
+                                             <td class="nombre ">3&nbsp;835</td>
+                                             <td class="nombre ">2&nbsp;595</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">2019</th>
+                                             <td class="nombre total ">2&nbsp;761</td>
+                                             <td class="nombre ">2&nbsp;801</td>
+                                             <td class="nombre ">2&nbsp;156</td>
+                                             <td class="nombre ">3&nbsp;848</td>
+                                             <td class="nombre ">2&nbsp;633</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">2020</th>
+                                             <td class="nombre total ">2&nbsp;859</td>
+                                             <td class="nombre ">2&nbsp;908</td>
+                                             <td class="nombre ">2&nbsp;205</td>
+                                             <td class="nombre ">3&nbsp;963</td>
+                                             <td class="nombre ">2&nbsp;635</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">2021</th>
+                                             <td class="nombre total ">2&nbsp;805</td>
+                                             <td class="nombre ">2&nbsp;831</td>
+                                             <td class="nombre ">2&nbsp;188</td>
+                                             <td class="nombre ">3&nbsp;887</td>
+                                             <td class="nombre ">2&nbsp;598</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">2022</th>
+                                             <td class="nombre total ">2&nbsp;769</td>
+                                             <td class="nombre ">2&nbsp;794</td>
+                                             <td class="nombre ">2&nbsp;148</td>
+                                             <td class="nombre ">3&nbsp;864</td>
+                                             <td class="nombre ">2&nbsp;615</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">2023</th>
+                                             <td class="nombre total ">2&nbsp;742</td>
+                                             <td class="nombre ">2&nbsp;772</td>
+                                             <td class="nombre ">2&nbsp;118</td>
+                                             <td class="nombre ">3&nbsp;805</td>
+                                             <td class="nombre ">2&nbsp;614</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">2024</th>
+                                             <td class="nombre total ">2&nbsp;764</td>
+                                             <td class="nombre ">2&nbsp;808</td>
+                                             <td class="nombre ">2&nbsp;129</td>
+                                             <td class="nombre ">3&nbsp;832</td>
+                                             <td class="nombre ">2&nbsp;675</td>
+                                          </tr>
+                                       </tbody>
+                                    </table>
+                                 </div>
+                                 <figcaption id="figcaption-tableau-figure2_radio2">
+                                    <ul class="notes">
+                                       <li>Note : Séries rétropolées en NAF rév.2 avant 2008.</li>
+                                       <li>Lecture : En corrigeant de l'inflation, c'est-à-dire exprimé en euros 2024, le salaire
+                                          net moyen en EQTP dans les services mixtes est passé de 3&nbsp;288 euros à 3&nbsp;832 euros
+                                          entre 1996 et 2024, soit une augmentation de 0,5&nbsp;% par en moyenne en euros constants.</li>
+                                       <li>Champ : France métropolitaine jusqu'en 1999, France depuis 2000, salariés du privé,
+                                          y&nbsp;compris alternants, stagiaires et bénéficiaires de contrats aidés&nbsp;; hors salariés
+                                          de l'agriculture et des particuliers-employeurs.</li>
+                                       <li>Source : Insee, base Tous salariés 2024, séries longues sur les salaires.</li>
+                                    </ul>
+                                 </figcaption>
+                              </figure>
+                           </div>
+                           <div id="graphique-figure2_radio2" role="tabpanel" tabindex="0" class="graphique panneau courant panneau-v2">
+                              <h3 class="titre-figure titreGraphiqueImpression" id="titre-graphique-figure2_radio2"><span class="hidden">graphique</span>Figure 2b – Salaire mensuel net moyen en EQTP dans les services entre 1996 et 2024</h3>
+                              <figure role="group" aria-labelledby="figcaption-graphique-figure2_radio2">
+                                 <div class="graphique-container librairie bloc" id="highchart-figure2_radio2" data-graphique="/fr/graphique/xml/8733091/figure2_radio2" data-alt="altgraphique.tableau" data-desc="" data-librairie=""><img src="/static/img/preloader.gif" alt="" title="Chargement en cours"></div>
+                                 <figcaption id="figcaption-graphique-figure2_radio2">
+                                    <ul class="notes">
+                                       <li>Note : Séries rétropolées en NAF rév.2 avant 2008.</li>
+                                       <li>Lecture : En corrigeant de l'inflation, c'est-à-dire exprimé en euros 2024, le salaire
+                                          net moyen en EQTP dans les services mixtes est passé de 3&nbsp;288 euros à 3&nbsp;832 euros
+                                          entre 1996 et 2024, soit une augmentation de 0,5&nbsp;% par en moyenne en euros constants.</li>
+                                       <li>Champ : France métropolitaine jusqu'en 1999, France depuis 2000, salariés du privé,
+                                          y&nbsp;compris alternants, stagiaires et bénéficiaires de contrats aidés&nbsp;; hors salariés
+                                          de l'agriculture et des particuliers-employeurs.</li>
+                                       <li>Source : Insee, base Tous salariés 2024, séries longues sur les salaires.</li>
+                                    </ul>
+                                 </figcaption>
+                              </figure>
+                           </div>
+                        </div>
+                        <div class="bloc paragraphes ">
+                           <p class="paragraphe   ">La dispersion des salaires nets en EQTP, mesurée par le <span class="infobulle-accessible adhoc-definition" role="button" tabindex="0" aria-controls="accessible-definition-3" aria-label="rapport interdécile (définition)" aria-expanded="false">rapport interdécile</span> (D9/D1), est plus importante dans l’industrie (3,0 en 2024) et les services (2,9)
+                              (<a class="renvoi" href="#figure3">figure&nbsp;3</a>). En particulier, elle est plus élevée dans les services mixtes (3,6), qui regroupent
+                              des activités très variées, et dans les services aux entreprises (3,0). Ainsi, 10&nbsp;%
+                              des salariés travaillant dans les services mixtes perçoivent moins de 1&nbsp;710&nbsp;euros
+                              nets par mois en EQTP (1<sup>er</sup>&nbsp;<span class="infobulle-accessible adhoc-definition" role="button" tabindex="0" aria-controls="accessible-definition-4" aria-label="décile (définition)" aria-expanded="false">décile</span> ou D1) et 10&nbsp;% gagnent plus de 6&nbsp;130&nbsp;euros (9<sup>e</sup>&nbsp;décile ou D9). Enfin, les salaires sont un peu moins dispersés dans le commerce (2,7)
+                              et dans la construction (2,6).</p>
+                        </div>
+                        <div id="figure3" class="bloc figure" data-id-graph-parent="">
+                           <ul class="onglets" role="tablist">
+                              <li data-i18n="[title]produit.contenu.graphique-title" title="Afficher le graphique" class="onglet onglet-v2 courant" aria-label="Graphique - Figure 3 – Dispersion des salaires nets mensuels en EQTP par secteur d'activité en 2024"><a data-i18n="produit.contenu.graphique" href="#graphique-figure3" aria-label="Graphique - Figure 3 – Dispersion des salaires nets mensuels en EQTP par secteur d'activité en 2024" role="tab" aria-selected="true" aria-controls="graphique-figure3">Graphique
+                                    </a></li>
+                              <li data-i18n="[title]produit.contenu.tableau-title" title="Afficher le tableau" class="onglet onglet-v2" aria-label="Tableau - Figure 3 – Dispersion des salaires nets mensuels en EQTP par secteur d'activité en 2024"><a data-i18n="produit.contenu.tableau" href="#tableau-figure3" aria-label="Tableau - Figure 3 – Dispersion des salaires nets mensuels en EQTP par secteur d'activité en 2024" role="tab" aria-selected="false" aria-controls="tableau-figure3">Tableau
+                                    </a></li>
+                           </ul>
+                           <div class="onglets-clear"></div>
+                           <div class="select-onglets" data-i18n="[title]choix-onglet.figure" title="Affichage de l’onglet contenant le tableau ou de l’onglet contenant le graphique" role="tablist"><label for="choix-onglet-figure-figure3"><span class="hidden-accessibilite" data-i18n="choix-onglet.figure">Affichage de l’onglet contenant le tableau ou de l’onglet contenant le graphique</span></label><select id="choix-onglet-figure-figure3">
+                                 <option data-i18n="produit.contenu.graphique" value="graphique-figure3" selected role="tab" aria-selected="true" aria-controls="graphique-figure3">Graphique -Figure 3 – Dispersion des salaires nets mensuels en EQTP par secteur d'activité en
+                                    2024</option>
+                                 <option data-i18n="produit.contenu.tableau" value="tableau-figure3" role="tab" aria-selected="false" aria-controls="tableau-figure3">Tableau
+                                    -
+                                    Figure 3 – Dispersion des salaires nets mensuels en EQTP par secteur d'activité en
+                                    2024</option></select></div><span class="ancre avec-onglet" id="ancre-figure3"></span><div role="tabpanel" id="tableau-figure3" tabindex="0" class="panneau panneau-v2">
+                              <figure role="group" aria-labelledby="figcaption-tableau-figure3">
+                                 <h3 class="titre-figure titreGraphiqueImpression" id="titre-tableau-figure3"><span class="hidden">tableau</span>Figure 3 – Dispersion des salaires nets mensuels en EQTP par secteur d'activité en
+                                    2024</h3>
+                                 <div class="tableau ">
+                                    <div class="unite">en euros</div>
+                                    <table id="produit-tableau-figure3" class="tableau-produit" style="">
+                                       <caption>Figure 3 – Dispersion des salaires nets mensuels en EQTP par secteur d'activité en
+                                          2024 (en euros) - Lecture : 10 % des salariés dans l'industrie gagnent moins de 1&nbsp;620&nbsp;euros
+                                          nets par mois en EQTP (1er&nbsp;décile de salaire).</caption>
+                                       <thead>
+                                          <tr class="">
+                                             <th class="" scope="col">Distribution</th>
+                                             <th class="" scope="col">Industrie</th>
+                                             <th class="" scope="col">Construction</th>
+                                             <th class="" scope="col">Commerce</th>
+                                             <th class="" scope="col">Services </th>
+                                             <th class="" scope="col">Services aux entreprises</th>
+                                             <th class="" scope="col">Services aux particuliers</th>
+                                             <th class="" scope="col">Services mixtes</th>
+                                             <th class="" scope="col">Transports et entreposage</th>
+                                             <th class="" scope="col">Ensemble</th>
+                                          </tr>
+                                       </thead>
+                                       <tbody>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">1<sup>er</sup> décile (D1)</th>
+                                             <td class="nombre ">1&nbsp;620</td>
+                                             <td class="nombre ">1&nbsp;400</td>
+                                             <td class="nombre ">1&nbsp;450</td>
+                                             <td class="nombre ">1&nbsp;490</td>
+                                             <td class="nombre ">1&nbsp;510</td>
+                                             <td class="nombre ">1&nbsp;410</td>
+                                             <td class="nombre ">1&nbsp;710</td>
+                                             <td class="nombre ">1&nbsp;620</td>
+                                             <td class="nombre total ">1&nbsp;490</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">1<sup>er</sup> quartile (Q1) </th>
+                                             <td class="nombre ">1&nbsp;970</td>
+                                             <td class="nombre ">1&nbsp;720</td>
+                                             <td class="nombre ">1&nbsp;670</td>
+                                             <td class="nombre ">1&nbsp;730</td>
+                                             <td class="nombre ">1&nbsp;720</td>
+                                             <td class="nombre ">1&nbsp;570</td>
+                                             <td class="nombre ">2&nbsp;240</td>
+                                             <td class="nombre ">1&nbsp;870</td>
+                                             <td class="nombre total ">1&nbsp;750</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne total " scope="row">Médiane </th>
+                                             <td class="nombre total ">2&nbsp;550</td>
+                                             <td class="nombre total ">2&nbsp;150</td>
+                                             <td class="nombre total ">2&nbsp;010</td>
+                                             <td class="nombre total ">2&nbsp;160</td>
+                                             <td class="nombre total ">2&nbsp;120</td>
+                                             <td class="nombre total ">1&nbsp;820</td>
+                                             <td class="nombre total ">3&nbsp;020</td>
+                                             <td class="nombre total ">2&nbsp;320</td>
+                                             <td class="nombre total ">2&nbsp;190</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">3<sup>e</sup> quartile (Q3) </th>
+                                             <td class="nombre ">3&nbsp;460</td>
+                                             <td class="nombre ">2&nbsp;730</td>
+                                             <td class="nombre ">2&nbsp;680</td>
+                                             <td class="nombre ">3&nbsp;000</td>
+                                             <td class="nombre ">3&nbsp;010</td>
+                                             <td class="nombre ">2&nbsp;250</td>
+                                             <td class="nombre ">4&nbsp;220</td>
+                                             <td class="nombre ">2&nbsp;990</td>
+                                             <td class="nombre total ">3&nbsp;010</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne " scope="row">9<sup>e</sup> décile (D9)</th>
+                                             <td class="nombre ">4&nbsp;790</td>
+                                             <td class="nombre ">3&nbsp;600</td>
+                                             <td class="nombre ">3&nbsp;950</td>
+                                             <td class="nombre ">4&nbsp;380</td>
+                                             <td class="nombre ">4&nbsp;510</td>
+                                             <td class="nombre ">3&nbsp;030</td>
+                                             <td class="nombre ">6&nbsp;130</td>
+                                             <td class="nombre ">3&nbsp;960</td>
+                                             <td class="nombre total ">4&nbsp;330</td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne total inferieure " scope="row">Rapport&nbsp;interdécile </th>
+                                             <td class="nombre total inferieure "></td>
+                                             <td class="nombre total inferieure "></td>
+                                             <td class="nombre total inferieure "></td>
+                                             <td class="nombre total inferieure "></td>
+                                             <td class="nombre total inferieure "></td>
+                                             <td class="nombre total inferieure "></td>
+                                             <td class="nombre total inferieure "></td>
+                                             <td class="nombre total inferieure "></td>
+                                             <td class="nombre total inferieure "></td>
+                                          </tr>
+                                          <tr class="">
+                                             <th class="ligne total " scope="row">D9 / D1 </th>
+                                             <td class="nombre total ">3,0</td>
+                                             <td class="nombre total ">2,6</td>
+                                             <td class="nombre total ">2,7</td>
+                                             <td class="nombre total ">2,9</td>
+                                             <td class="nombre total ">3,0</td>
+                                             <td class="nombre total ">2,1</td>
+                                             <td class="nombre total ">3,6</td>
+                                             <td class="nombre total ">2,4</td>
+                                             <td class="nombre total ">2,9</td>
+                                          </tr>
+                                       </tbody>
+                                    </table>
+                                 </div>
+                                 <figcaption id="figcaption-tableau-figure3">
+                                    <ul class="notes">
+                                       <li>Lecture : 10 % des salariés dans l'industrie gagnent moins de 1&nbsp;620&nbsp;euros nets par
+                                          mois en EQTP (1<sup>er</sup>&nbsp;décile de salaire).</li>
+                                       <li>Champ : France, salariés du privé, y compris alternants, stagiaires et bénéficiaires
+                                          de contrats aidés&nbsp;; hors salariés de l’agriculture et des particuliers-employeurs.</li>
+                                       <li>Source : Insee, base Tous salariés 2024.</li>
+                                    </ul>
+                                 </figcaption>
+                              </figure>
+                           </div>
+                           <div id="graphique-figure3" role="tabpanel" tabindex="0" class="graphique panneau courant panneau-v2">
+                              <h3 class="titre-figure titreGraphiqueImpression" id="titre-graphique-figure3"><span class="hidden">graphique</span>Figure 3 – Dispersion des salaires nets mensuels en EQTP par secteur d'activité en
+                                 2024</h3>
+                              <figure role="group" aria-labelledby="figcaption-graphique-figure3">
+                                 <div class="graphique-container librairie bloc" id="highchart-figure3" data-graphique="/fr/graphique/xml/8733091/figure3" data-alt="altgraphique.tableau" data-desc="" data-librairie=""><img src="/static/img/preloader.gif" alt="" title="Chargement en cours"></div>
+                                 <figcaption id="figcaption-graphique-figure3">
+                                    <ul class="notes">
+                                       <li>Lecture : 10 % des salariés dans l'industrie gagnent moins de 1&nbsp;620&nbsp;euros nets par
+                                          mois en EQTP (1<sup>er</sup>&nbsp;décile de salaire).</li>
+                                       <li>Champ : France, salariés du privé, y compris alternants, stagiaires et bénéficiaires
+                                          de contrats aidés&nbsp;; hors salariés de l’agriculture et des particuliers-employeurs.</li>
+                                       <li>Source : Insee, base Tous salariés 2024.</li>
+                                    </ul>
+                                 </figcaption>
+                              </figure>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div id="documentation" class="panneau publication ">
+                     <div class="documentation definitions no-impression">
+                        <h2 data-i18n="produit.documentation.definitions" id="definitions">Définitions</h2>
+                        <div class="definition" id="definition-1">
+                           <div class="bloc paragraphes definition-corps">
+                              <div class="bloc paragraphes ">
+                                 <p class="paragraphe   ">Le <strong>salaire net</strong> (de prélèvements sociaux) est le salaire que perçoit effectivement le salarié avant
+                                    prélèvement de l’impôt sur le revenu. Il s’obtient en retranchant du salaire brut
+                                    les cotisations sociales salariales, la contribution sociale généralisée (CSG) et
+                                    la contribution au remboursement de la dette sociale (CRDS). Il est calculé à partir
+                                    du salaire net fiscal disponible dans les déclarations des employeurs auprès des administrations
+                                    (DADS et DSN). Il ne comprend pas la participation et l’intéressement placés sur un
+                                    plan d’épargne entreprise.</p>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="definition" id="definition-2">
+                           <div class="bloc paragraphes definition-corps">
+                              <div class="bloc paragraphes ">
+                                 <p class="paragraphe   ">Le <strong>salaire en équivalent temps plein (EQTP)</strong> est un salaire converti à un temps plein pendant toute l’année, quel que soit le
+                                    volume de travail effectif. Par exemple, pour un agent ayant occupé un poste de travail
+                                    durant six mois à 80&nbsp;% et ayant perçu au total 10&nbsp;000&nbsp;euros, le salaire en EQTP est
+                                    de 10&nbsp;000/(0,5×0,8)=25&nbsp;000&nbsp;euros par&nbsp;an.</p>
+                                 <p class="paragraphe   ">Pour calculer le salaire moyen en EQTP ou sa distribution, tous les postes, y compris
+                                    les postes à temps partiel, sont pris en compte au prorata de leur volume de travail
+                                    effectif (soit 0,5×0,8=0,4&nbsp;EQTP dans l’exemple précédent).</p>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="definition" id="definition-3">
+                           <div class="bloc paragraphes definition-corps">
+                              <div class="bloc paragraphes ">
+                                 <p class="paragraphe   ">Le <strong>rapport interdécile</strong> est un indicateur de dispersion ou d’inégalité de distribution du critère. Ce rapport
+                                    entre le 9<sup>e</sup> et le 1<sup>er</sup>&nbsp;déciles (D9/D1) mesure les disparités entre le haut et le bas de la distribution
+                                    du critère dans la population.</p>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="definition" id="definition-4">
+                           <div class="bloc paragraphes definition-corps">
+                              <div class="bloc paragraphes ">
+                                 <p class="paragraphe   ">Les <strong>déciles</strong> partagent une population d’unités statistiques classée selon un critère donné, par
+                                    exemple le salaire (revenu salarial, revenu d’activité, etc.), en dix&nbsp;sous‑populations
+                                    de tailles égales. Le 1<sup>er</sup>&nbsp;décile (D1) (respectivement 9<sup>e</sup>&nbsp;décile, D9) est le seuil au‑dessous (respectivement au‑dessus) duquel se situent
+                                    les 10&nbsp;% des salaires les plus faibles (respectivement les plus élevés).</p>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="definition" id="definition-5">
+                           <div class="bloc paragraphes definition-corps">
+                              <div class="bloc paragraphes ">
+                                 <p class="paragraphe   ">La <strong>médiane</strong> correspond au 5<sup>e</sup>&nbsp;décile (D5)&nbsp;: 50&nbsp;% des salaires lui sont inférieurs et 50&nbsp;% lui sont supérieurs.</p>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="definition" id="definition-6">
+                           <div class="bloc paragraphes definition-corps">
+                              <div class="bloc paragraphes ">
+                                 <p class="paragraphe   ">Les <strong>quartiles</strong> (Q1, Q2, Q3, Q4) partagent, suivant le même principe, la population en quatre sous‑groupes
+                                    de tailles égales.</p>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="panneau publication" id="dictionnaire"></div>
+                  <div class="panneau publication presence-onglet" id="en-six-questions">
+                     <div id="en-six-questions-content"></div>
+                  </div>
+                  <div class="panneau publication presence-onglet insee-mesures" id="comment-insee-mesure">
+                     <div class="corps-publication"></div>
+                  </div>
+               </div>
+               <section>
+                  <div class="module-transverse pour-en-savoir-plus   ">
+                     <div class="module-transverse-container">
+                        <h2 class="module-transverse-titre" data-i18n="produit.pour-en-savoir-plus.titre">Pour en savoir plus</h2>
+                        <div class="module-transverse-contenu">
+                           <p class="paragraphe   ">
+			<a href="https://www.insee.fr/fr/outil-interactif/5369554" class="renvoi">Outil de datavisualisation sur les salaires</a>, Insee.</p>
+                           <p class="paragraphe   ">«&nbsp;<a href="https://dares.travail-emploi.gouv.fr/publication/evolution-des-salaires-de-base-dans-le-secteur-prive-resultats-definitifs-du-2025T3" target="_blank" class="renvoi lien-externe"><span class="screen-reader-text" data-i18n="produit.contenu.lien-externe-title">Ouvrir dans un nouvel onglet</span>Évolution des salaires de base dans le secteur privé&nbsp;: résultats définitifs du 3<sup>e</sup>&nbsp;trimestre 2025</a>&nbsp;», Dares Indicateurs n<sup>o</sup>&nbsp;62, décembre&nbsp;2025.</p>
+                           <p class="paragraphe   ">«&nbsp;<a href="https://www.insee.fr/fr/statistiques/8660243" class="renvoi">Séries longues sur les salaires dans le secteur privé et la fonction publique</a>&nbsp;», Insee&nbsp;Résultats, décembre&nbsp;2025.</p>
+                           <p class="paragraphe   ">«&nbsp;<a href="https://www.insee.fr/fr/statistiques/8657156" class="renvoi">Les salaires dans le secteur privé en&nbsp;2024&nbsp;– Avec le reflux de l’inflation, le pouvoir
+                                 d’achat des salaires progresse à nouveau</a>&nbsp;», Insee&nbsp;Première n<sup>o</sup>&nbsp;2079, octobre&nbsp;2025.</p>
+                        </div>
+                     </div>
+                  </div>
+               </section>
+            </div>
+         </section>
+      </div>
+      <div id="documentation-sommaire" class="panneau publication "></div>
+      <div class="panneau publication" id="dictionnaire-sommaire"></div>
+   </div>
+</section><section>
+   <div class="module-transverse pour-en-savoir-plus   ">
+      <div class="module-transverse-container">
+         <h2 class="module-transverse-titre" data-i18n="produit.pour-en-savoir-plus.titre">Pour en savoir plus</h2>
+         <div class="module-transverse-contenu">
+            <p class="paragraphe   ">
+	<a href="/fr/statistiques/fichier/8733125/Infographie_Insee_emploi_chomage_revenus_travail.pdf" class="renvoi">Livret des infographies résumant l'ouvrage</a>
+	</p>
+         </div>
+      </div>
+   </div>
+</section>
+
+</main>
+
+<footer role="contentinfo">
+
+
+
+
+
+
+
+<div class="footer-mobile">
+	<div class="liens-reseaux-sociaux-mobile">
+		<a href="https://bsky.app/profile/insee.fr" target="_blank" rel="noopener" data-i18n="[title]reseaux-sociaux.footer.lien-bluesky" title="Bluesky"><span class="icone-bluesky"><span data-i18n="reseaux-sociaux.footer.lien-bluesky" class="hidden-accessibilite"></span></span></a>
+		<a href="https://www.instagram.com/insee_fr/" target="_blank" rel="noopener" data-i18n="[title]reseaux-sociaux.footer.lien-instagram" title="Instagram"><span class="icone-instagram"><span data-i18n="reseaux-sociaux.footer.lien-instagram" class="hidden-accessibilite"></span></span></a>
+		<a href="https://www.linkedin.com/company/insee" target="_blank" rel="noopener" data-i18n="[title]reseaux-sociaux.footer.lien-linkedin" title="LinkedIn"><span class="icone-linkedin"><span data-i18n="reseaux-sociaux.footer.lien-linkedin" class="hidden-accessibilite"></span></span></a>
+
+
+
+				<a href="https://x.com/InseeFr" target="_blank" rel="noopener" data-i18n="[title]reseaux-sociaux.footer.lien-twitter" title="X"><span class="icone-twitter"><span data-i18n="reseaux-sociaux.footer.lien-twitter" class="hidden-accessibilite"></span></span></a>
+
+
+		<a href="https://www.youtube.com/@Insee_Fr" target="_blank" rel="noopener" data-i18n="[title]reseaux-sociaux.footer.lien-youtube" title="Youtube"><span class="icone-youtube"><span data-i18n="reseaux-sociaux.footer.lien-youtube" class="hidden-accessibilite"></span></span></a>
+		<a href="https://blog.insee.fr/" target="_blank" rel="noopener" data-i18n="[title]reseaux-sociaux.footer.lien-blog" title="Blog"><span class="icone-blog"><span data-i18n="reseaux-sociaux.footer.lien-blog" class="hidden-accessibilite"></span></span></a>
+		<a href="
+
+
+/fr/information/2381941
+" data-i18n="[title]reseaux-sociaux.footer.lien-rss" title="Rss"><span class="icone-rss"><span data-i18n="reseaux-sociaux.footer.lien-rss" class="hidden-accessibilite"></span></span></a>
+	</div>
+	<div class="liens-partenaires-mobile">
+		<ul class="menu-liens-partenaires-mobile" role="menu">
+
+
+
+					<li class="lien"><span data-i18n="footer.menu-footer.partenaires">Nos sites partenaires</span></li>
+					<ul class="menu-deroulant-partenaires-mobile" role="menu">
+						<li role="menuitem">
+							<a class="lien" href="http://ec.europa.eu/eurostat/web/european-statistical-system/overview?locale=fr" target="_blank" data-i18n="[title]footer.images.sse">Système Statistique Européen</a>
+						</li>
+						<li role="menuitem">
+							<a class="lien" href="http://www.reseau-quetelet.cnrs.fr/spip/" target="_blank" data-i18n="[title]footer.images.quetelet">Réseau Quetelet</a>
+						</li>
+						<li role="menuitem">
+							<a class="lien" href="https://casd.eu/" target="_blank" data-i18n="[title]footer.images.casd">Centre d'Accès Sécurisé Distant aux données (CASD)</a>
+						</li>
+						<li role="menuitem">
+							<a class="lien" href="http://www.data.gouv.fr/fr/" target="_blank" data-i18n="[title]footer.images.data">site data.gouv</a>
+						</li>
+						<li role="menuitem">
+							<a class="lien" href="https://www.plus.transformation.gouv.fr/" target="_blank" data-i18n="[title]footer.images.services">Services Publics +</a>
+						</li>
+
+
+			</ul>
+		</ul>
+	</div>
+</div>
+<div class="footer">
+	<div class="container-bloc-1">
+		<nav class="bloc-1" aria-label="bloc-1">
+			<div class="abonnement">
+				<h2 class="titre-footer" data-i18n="footer.abonnez-vous">Abonnez-vous</h2>
+				<div class="contenu-abonnement">
+					<div class="lettre"></div>
+					<a href="
+
+
+/fr/information/1405555
+" class="lien-footer avis-parution" data-i18n="footer.avis-parution">Avis de parution</a>
+				</div>
+			</div>
+			<div class="reseaux-sociaux">
+				<h2 class="titre-footer" data-i18n="footer.reseaux-sociaux">Nous suivre</h2>
+				<div class="contenu-reseaux-sociaux">
+					<a href="https://bsky.app/profile/insee.fr" target="_blank" rel="noopener" data-i18n="[title]reseaux-sociaux.footer.lien-bluesky" title="Bluesky"><img class="cercle-bluesky" alt="" src="
+
+
+/static/img/logo-bluesky.svg
+"/><span data-i18n="reseaux-sociaux.footer.lien-bluesky" class="hidden-accessibilite"></span></a>
+					<a href="https://www.instagram.com/insee_fr/" target="_blank" rel="noopener" data-i18n="[title]reseaux-sociaux.footer.lien-instagram" title="Instagram"><img class="cercle-instagram" alt="" src="
+
+
+/static/img/logo-instagram-small.png
+"/><span data-i18n="reseaux-sociaux.footer.lien-instagram" class="hidden-accessibilite"></span></a>
+					<div class="cercle-linkedin">
+						<a href="https://www.linkedin.com/company/insee" target="_blank" rel="noopener" data-i18n="[title]reseaux-sociaux.footer.lien-linkedin" title="LinkedIn"><span class="icone-linkedin"><span data-i18n="reseaux-sociaux.footer.lien-linkedin" class="hidden-accessibilite"></span></span></a>
+					</div>
+					<div class="cercle-twitter">
+
+
+
+								<a href="https://x.com/InseeFr" target="_blank" rel="noopener" data-i18n="[title]reseaux-sociaux.footer.lien-twitter" title="X"><span class="icone-twitter"><span data-i18n="reseaux-sociaux.footer.lien-twitter" class="hidden-accessibilite"></span></span></a>
+
+
+					</div>
+					<div class="cercle-youtube">
+						<a href="https://www.youtube.com/@Insee_Fr" target="_blank" rel="noopener" data-i18n="[title]reseaux-sociaux.footer.lien-youtube" title="Youtube"><span class="icone-youtube"><span data-i18n="reseaux-sociaux.footer.lien-youtube" class="hidden-accessibilite"></span></span></a>
+					</div>
+					<div class="cercle-blog">
+						<a href="https://blog.insee.fr/" target="_blank" rel="noopener" data-i18n="[title]reseaux-sociaux.footer.lien-blog" title="Blog"><span class="icone-blog"><span data-i18n="reseaux-sociaux.footer.lien-blog" class="hidden-accessibilite"></span></span></a>
+					</div>
+					<div class="cercle-rss">
+						<a href="
+
+
+/fr/information/2381941
+" data-i18n="[title]reseaux-sociaux.footer.lien-rss" title="Rss"><span class="icone-rss"><span data-i18n="reseaux-sociaux.footer.lien-rss" class="hidden-accessibilite"></span></span></a>
+					</div>
+				</div>
+			</div>
+			<div class="contact-aide">
+				<h2 class="titre-footer" data-i18n="footer.contact">Contact</h2>
+				<div class="contenu-contact-aide">
+					<a href="
+
+
+/fr/information/2411108
+" class="lien-footer" data-i18n="footer.aide">Aide et contact</a>
+				</div>
+			</div>
+
+		</nav>
+	</div>
+	<div class="container-bloc-2">
+		<div class="bloc-2"><ul>
+   <div class="colonne-1">
+      <li class="liste-niveau-1">
+         <div class="titre-liste-niveau-1"><a class="lien" href="/fr/statistiques" data-i18n="menu.statistiques.titre">Statistiques et études</a></div>
+      </li>
+      <li class="liste-niveau-1">
+         <div class="titre-liste-niveau-1"><a class="lien" href="/fr/information/2016815">Définitions, méthodes et qualité</a></div>
+         <ul>
+            <li class="liste-niveau-2">
+               <div class="titre-liste-niveau-2"><a class="lien titre-categorie" href="/fr/metadonnees/definitions">Définitions</a></div>
+            </li>
+            <li class="liste-niveau-2">
+               <div class="titre-liste-niveau-2"><a class="lien titre-categorie" href="/fr/information/2407637">Sources statistiques et indicateurs</a></div>
+            </li>
+            <li class="liste-niveau-2">
+               <div class="titre-liste-niveau-2"><a class="lien titre-categorie" href="/fr/information/4138839">La qualité dans le Service statistique public (SSP)</a></div>
+            </li>
+            <li class="liste-niveau-2">
+               <div class="titre-liste-niveau-2"><a class="lien titre-categorie" href="/fr/information/2016811">Nomenclatures</a></div>
+            </li>
+            <li class="liste-niveau-2">
+               <div class="titre-liste-niveau-2"><a class="lien titre-categorie" href="/fr/information/8391822">Géographie administrative et d'étude</a></div>
+            </li>
+            <li class="liste-niveau-2">
+               <div class="titre-liste-niveau-2"><a class="lien titre-categorie" href="/fr/information/2022002">Modèles, méthodes et outils statistiques</a></div>
+            </li>
+            <li class="liste-niveau-2">
+               <div class="titre-liste-niveau-2"><a class="lien titre-categorie" href="/fr/information/3622502">Courrier des statistiques</a></div>
+            </li>
+            <li class="liste-niveau-2">
+               <div class="titre-liste-niveau-2"><a class="lien titre-categorie" href="/fr/information/2410988">Offre de données ouvertes</a></div>
+            </li>
+         </ul>
+      </li>
+   </div>
+   <div class="colonne-2">
+      <li class="liste-niveau-1">
+         <div class="titre-liste-niveau-1"><a class="lien" href="/fr/information/1302181">Services</a></div>
+         <ul>
+            <li class="liste-niveau-2">
+               <div class="titre-liste-niveau-2"><a class="lien titre-categorie" href="/fr/information/1302157">Réviser une pension, un loyer, bail ou contrat</a></div>
+            </li>
+            <li class="liste-niveau-2">
+               <div class="titre-liste-niveau-2"><a class="lien titre-categorie" href="/fr/information/2411675">Consulter les indices et séries chronologiques</a></div>
+            </li>
+            <li class="liste-niveau-2">
+               <div class="titre-liste-niveau-2"><a class="lien titre-categorie" href="/fr/information/6675111">Sirene</a></div>
+            </li>
+            <li class="liste-niveau-2">
+               <div class="titre-liste-niveau-2"><a class="lien titre-categorie" href="/fr/information/2021852">Découvrir, apprendre, enseigner</a></div>
+            </li>
+            <li class="liste-niveau-2">
+               <div class="titre-liste-niveau-2"><a class="lien titre-categorie" href="/fr/information/1302175">Répondre à une enquête de l'Insee</a></div>
+            </li>
+            <li class="liste-niveau-2">
+               <div class="titre-liste-niveau-2"><a class="lien titre-categorie" href="/fr/information/1302152">S’informer sur l’actualité de notre diffusion</a></div>
+            </li>
+            <li class="liste-niveau-2">
+               <div class="titre-liste-niveau-2"><a class="lien titre-categorie" href="/fr/information/1302179">Gérer les répertoires des personnes physiques</a></div>
+            </li>
+            <li class="liste-niveau-2">
+               <div class="titre-liste-niveau-2"><a class="lien titre-categorie" href="/fr/information/1302154">Bibliothèque de l’Insee Alain Desrosières</a></div>
+            </li>
+            <li class="liste-niveau-2">
+               <div class="titre-liste-niveau-2"><a class="lien titre-categorie" href="/fr/information/1302171">Commander une prestation, acheter une publication</a></div>
+            </li>
+            <li class="liste-niveau-2">
+               <div class="titre-liste-niveau-2"><a class="lien titre-categorie" href="/fr/information/1302177">Nous suivre</a></div>
+            </li>
+            <li class="liste-niveau-2">
+               <div class="titre-liste-niveau-2"><a class="lien titre-categorie" href="/fr/information/2411108">Aide et contacts</a></div>
+            </li>
+            <li class="liste-niveau-2">
+               <div class="titre-liste-niveau-2"><a class="lien titre-categorie" href="/fr/information/2008400">Espace presse</a></div>
+            </li>
+         </ul>
+      </li>
+      <li class="liste-niveau-1">
+         <div class="titre-liste-niveau-1"><a class="lien" href="/fr/information/1302230">L'Insee et la statistique publique</a></div>
+         <ul>
+            <li class="liste-niveau-2">
+               <div class="titre-liste-niveau-2"><a class="lien titre-categorie" href="/fr/information/1302198">L'Insee</a></div>
+            </li>
+            <li class="liste-niveau-2">
+               <div class="titre-liste-niveau-2"><a class="lien titre-categorie" href="/fr/information/1302194">Les activités de l'Insee</a></div>
+            </li>
+            <li class="liste-niveau-2">
+               <div class="titre-liste-niveau-2"><a class="lien titre-categorie" href="/fr/information/1302208">La statistique publique</a></div>
+            </li>
+            <li class="liste-niveau-2">
+               <div class="titre-liste-niveau-2"><a class="lien titre-categorie" href="/fr/information/1302196">La construction de la statistique européenne</a></div>
+            </li>
+            <li class="liste-niveau-2">
+               <div class="titre-liste-niveau-2"><a class="lien titre-categorie" href="/fr/information/4248413">Mesure de la qualité de service</a></div>
+            </li>
+            <li class="liste-niveau-2">
+               <div class="titre-liste-niveau-2"><a class="lien titre-categorie" href="/fr/information/5413276">Services Publics+ : un service public plus proche, plus simple, plus efficace</a></div>
+            </li>
+         </ul>
+      </li>
+   </div>
+</ul></div>
+	</div>
+	<nav class="container-bloc-3" aria-label="container-bloc-3">
+		<div class="bloc-3">
+			<ul class="images-footer">
+
+
+
+						<li class="image-footer">
+							<a class="lien-footer-image" href="http://ec.europa.eu/eurostat/web/european-statistical-system/overview?locale=fr" target="_blank" data-i18n="[title]footer.images.sse">
+								<img src="
+
+
+/static/img/footer/sse.png
+" alt="Système Statistique Européen" title="Système Statistique Européen" />
+							</a>
+						</li>
+						<li class="image-footer">
+							<a class="lien-footer-image" href="http://www.reseau-quetelet.cnrs.fr/spip/" target="_blank" data-i18n="[title]footer.images.quetelet">
+								<img src="
+
+
+/static/img/footer/Reseau_quetelet.png
+" alt="Réseau Quetelet" title="Réseau Quetelet" />
+							</a>
+						</li>
+						<li class="image-footer">
+							<a class="lien-footer-image" href="https://casd.eu/" target="_blank" data-i18n="[title]footer.images.casd">
+								<img src="
+
+
+/static/img/footer/CASD.png
+" alt="Centre d'Accès Sécurisé Distant aux données (CASD)" title="Centre d'Accès Sécurisé Distant aux données (CASD)" />
+							</a>
+						</li>
+						<li class="image-footer">
+							<a class="lien-footer-image" href="http://www.data.gouv.fr/fr/" target="_blank" data-i18n="[title]footer.images.data">
+								<img src="
+
+
+/static/img/footer/data.gouv.png
+" alt="site data.gouv" title="site data.gouv" />
+							</a>
+						</li>
+						<li class="image-footer">
+							<a class="lien-footer-image" href="https://www.plus.transformation.gouv.fr/" target="_blank" data-i18n="[title]footer.images.services">
+								<img src="
+
+
+/static/img/footer/Service_public.png
+" alt="Services Publics +" title="Services Publics +" />
+							</a>
+						</li>
+
+
+			</ul>
+		</div>
+	</nav>
+	<nav class="container-bloc-4" aria-label="container-bloc-4">
+		<div class="bloc-4">
+			<ul class="liens-footer">
+
+
+
+						<li class="lien-footer">
+							<a href="
+
+
+/fr/information/2008466
+" data-i18n="footer.liens.mentions">Mentions légales et crédits</a>
+						</li>
+						<li class="lien-footer">
+							<a href="
+
+
+/fr/information/2386135
+" data-i18n="footer.liens.accessibilite">Accessibilité : partiellement conforme</a>
+						</li>
+						<li class="lien-footer ">
+							<a href="
+
+
+/fr/information/5894637
+">Accès sourds et malentendants</a>
+						</li>
+						<li class="lien-footer">
+							<a href="
+
+
+/fr/information/2381939
+" data-i18n="footer.liens.securite">Sécurité</a>
+						</li>
+						<li class="lien-footer">
+							<a href="
+
+
+/fr/plan-du-site
+" data-i18n="footer.liens.plan">Plan du site</a>
+						</li>
+
+
+			</ul>
+		</div>
+	</nav>
+</div>
+
+
+
+</footer>
+
+<a href="#" class="sticky-top"><span data-i18n="footer.sticky-top.texte" class="sticky-text">Haut de page</span></a>
+
+
+<script>
+    window.addEventListener("load", async function () {
+        const isFrench = document.documentElement.lang !== "en";
+        Highcharts.setOptions({
+            lang: {
+                thousandsSep: "\u00A0",
+                numericSymbols: undefined, // disable 100k, 1M, etc
+                decimalPoint: isFrench ? "," : ".",
+            },
+        });
+
+        const bimester = isFrench
+            ? { label: "bimestre", abbr: "bim." }
+            : { label: "bimester", abbr: "bim." };
+        const quarter = isFrench
+            ? { label: "trimestre", abbr: "trim." }
+            : { label: "quarter", abbr: "qtr." };
+
+        const getBimester = (date) => {
+            return Math.floor(date.getUTCMonth() / 2) + 1;
+        };
+        const getQuarter = (date) => {
+            return Math.floor(date.getUTCMonth() / 3) + 1;
+        };
+
+        const addSuffix = function (pos) {
+            switch (pos) {
+                case 1:
+                    return pos + (isFrench ? "er " : "st ");
+                case 2:
+                    return pos + (isFrench ? "e " : "nd ");
+                case 3:
+                    return pos + (isFrench ? "e " : "rd ");
+                default:
+                    return pos + (isFrench ? "e " : "th ");
+            }
+        };
+
+        Highcharts.dateFormats.clib = function (timestamp) {
+            const date = new Date(timestamp);
+            return addSuffix(getBimester(date)) + bimester.abbr;
+        };
+        Highcharts.dateFormats.Clib = function (timestamp) {
+            const date = new Date(timestamp);
+            return addSuffix(getBimester(date)) + bimester.label;
+        };
+        Highcharts.dateFormats.t = function (timestamp) {
+            const date = new Date(timestamp);
+            return getQuarter(date) + "";
+        };
+        Highcharts.dateFormats.qlib = function (timestamp) {
+            const date = new Date(timestamp);
+            return addSuffix(getQuarter(date)) + quarter.abbr;
+        };
+        Highcharts.dateFormats.Qlib = function (timestamp) {
+            const date = new Date(timestamp);
+            return addSuffix(getQuarter(date)) + quarter.label;
+        };
+
+        const graphs = document.querySelectorAll("[id^='highchart']");
+        for (const graph of graphs) {
+            const response = await fetch(graph.getAttribute("data-graphique"));
+            const xml = await response.text();
+            const options = await generateChartOptions(xml);
+
+            if (options?.chart.type === 'map') {
+                Highcharts.mapChart(graph.getAttribute("id"), options);
+            } else {
+                Highcharts.chart(graph.getAttribute("id"), options);
+            }
+        }
+    });
+</script>
+
+</body>
+</html>

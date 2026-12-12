@@ -376,6 +376,22 @@
     "statut": "ok"
   },
   {
+    "source": "sources/france/donnees-et-guides/ag2r-ipsos-bva-resultats-sante-mentale-tpe-pme-2026.pdf",
+    "markdown": "markdown/france/donnees-et-guides/ag2r-ipsos-bva-resultats-sante-mentale-tpe-pme-2026.md",
+    "conversion": "pypdf",
+    "pages": 32,
+    "caracteres": 25878,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/donnees-et-guides/ag2r-ipsos-bva-sante-mentale-tpe-pme-2026.html",
+    "markdown": "markdown/france/donnees-et-guides/ag2r-ipsos-bva-sante-mentale-tpe-pme-2026.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 13326,
+    "statut": "ok"
+  },
+  {
     "source": "sources/france/donnees-et-guides/amf-pea-pme-eti.html",
     "markdown": "markdown/france/donnees-et-guides/amf-pea-pme-eti.md",
     "conversion": "html-parser",
@@ -389,6 +405,14 @@
     "conversion": "html-parser",
     "pages": null,
     "caracteres": 6463,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/donnees-et-guides/bpifrance-barometre-tpe-pme-t4-2026.md",
+    "markdown": "markdown/france/donnees-et-guides/bpifrance-barometre-tpe-pme-t4-2026.md",
+    "conversion": "copie-markdown",
+    "pages": null,
+    "caracteres": 2957,
     "statut": "ok"
   },
   {
@@ -408,6 +432,14 @@
     "statut": "ok"
   },
   {
+    "source": "sources/france/donnees-et-guides/cereq-bref-476-formation-tpe-2025.pdf",
+    "markdown": "markdown/france/donnees-et-guides/cereq-bref-476-formation-tpe-2025.md",
+    "conversion": "pypdf",
+    "pages": 4,
+    "caracteres": 22491,
+    "statut": "ok"
+  },
+  {
     "source": "sources/france/donnees-et-guides/commission-rapport-pays-france-2024.pdf",
     "markdown": "markdown/france/donnees-et-guides/commission-rapport-pays-france-2024.md",
     "conversion": "pypdf",
@@ -424,11 +456,27 @@
     "statut": "ok"
   },
   {
+    "source": "sources/france/donnees-et-guides/dares-emploi-tpe-2022.md",
+    "markdown": "markdown/france/donnees-et-guides/dares-emploi-tpe-2022.md",
+    "conversion": "copie-markdown",
+    "pages": null,
+    "caracteres": 2649,
+    "statut": "ok"
+  },
+  {
     "source": "sources/france/donnees-et-guides/insee-charge-reponse-2023.html",
     "markdown": "markdown/france/donnees-et-guides/insee-charge-reponse-2023.md",
     "conversion": "html-parser",
     "pages": null,
     "caracteres": 21720,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/donnees-et-guides/insee-salaires-taille-entreprise-2024.html",
+    "markdown": "markdown/france/donnees-et-guides/insee-salaires-taille-entreprise-2024.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 24698,
     "statut": "ok"
   },
   {
