@@ -544,6 +544,14 @@
     "statut": "ok"
   },
   {
+    "source": "sources/france/fiscalite/mon-entreprise-api.md",
+    "markdown": "markdown/france/fiscalite/mon-entreprise-api.md",
+    "conversion": "copie-markdown",
+    "pages": null,
+    "caracteres": 3269,
+    "statut": "ok"
+  },
+  {
     "source": "sources/france/fiscalite/service-public-cfe.html",
     "markdown": "markdown/france/fiscalite/service-public-cfe.md",
     "conversion": "html-parser",
@@ -552,11 +560,27 @@
     "statut": "ok"
   },
   {
+    "source": "sources/france/fiscalite/service-public-cotisations-salariales.html",
+    "markdown": "markdown/france/fiscalite/service-public-cotisations-salariales.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 9379,
+    "statut": "ok"
+  },
+  {
     "source": "sources/france/fiscalite/service-public-cvae.html",
     "markdown": "markdown/france/fiscalite/service-public-cvae.md",
     "conversion": "html-parser",
     "pages": null,
     "caracteres": 27887,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/fiscalite/service-public-dirigeant-sasu.html",
+    "markdown": "markdown/france/fiscalite/service-public-dirigeant-sasu.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 20505,
     "statut": "ok"
   },
   {
@@ -581,6 +605,14 @@
     "conversion": "html-parser",
     "pages": null,
     "caracteres": 25840,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/fiscalite/urssaf-simulation-gestion-copropriete-2026.md",
+    "markdown": "markdown/france/fiscalite/urssaf-simulation-gestion-copropriete-2026.md",
+    "conversion": "copie-markdown",
+    "pages": null,
+    "caracteres": 4603,
     "statut": "ok"
   },
   {
