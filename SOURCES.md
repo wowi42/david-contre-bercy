@@ -4,22 +4,22 @@ Corpus constitué et consulté le **11 décembre 2026**.
 
 Les liens « copie locale » désignent les fichiers versionnés dans ce dépôt. Les liens « source » renvoient à l’éditeur ou à l’institution d’origine. Une source marquée **en ligne seulement** n’a pas été archivée dans le dépôt.
 
-## 1. États-Unis — textes fondateurs et législation
+## 1. États-Unis  :  textes fondateurs et législation
 
 | Document | Millésime et portée | Copies et sources |
 | --- | --- | --- |
 | Small Business Act de 1953, titre II de la Public Law 83-163 | 30 juillet 1953, 67 Stat. 230 ; texte ayant notamment créé la SBA | [Copie locale](sources/etats-unis/histoire/1953-pl-83-163-small-business-act-67-stat-230.pdf) · [Statutes at Large, GPO](https://www.govinfo.gov/content/pkg/STATUTE-67/pdf/STATUTE-67-Pg230.pdf) · [Dossier H.R. 5141](https://www.congress.gov/bill/83rd-congress/house-bill/5141) |
 | Small Business Act, Public Law 85-536 | 18 juillet 1958, 72 Stat. 384 ; refonte du texte de 1953 sous la forme autonome actuelle | [Copie locale](sources/etats-unis/histoire/1958-pl-85-536-small-business-act-72-stat-384.pdf) · [Statutes at Large, Congrès](https://www.congress.gov/85/statute/STATUTE-72/STATUTE-72-Pg384.pdf) · [Dossier H.R. 7963](https://www.congress.gov/bill/85th-congress/house-bill/7963) |
 | Small Business Act consolidé | Compilation GPO COMPS-1834, modifications incorporées jusqu’à la Public Law 119-83 du 13 avril 2026 | [Copie locale](sources/etats-unis/legislation/small-business-act-consolide-2026.pdf) · [Notice GPO](https://www.govinfo.gov/app/details/COMPS-1834) · [PDF GPO](https://www.govinfo.gov/content/pkg/COMPS-1834/pdf/COMPS-1834.pdf) |
-| United States Code, titre 15, chapitre 14A — Aid to Small Business | Édition 2024 ; §§ 631 à 657u, dont définitions, SBA, prêts, marchés publics, SBIR/STTR et programmes territoriaux | [Copie locale HTML](sources/etats-unis/legislation/uscode-2024-titre15-chapitre14a.html) · [HTML GPO](https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap14A.htm) · [Version courante OLRC](https://uscode.house.gov/us/usc/t15/chapter14A-front.html) |
-| United States Code, titre 5, chapitre 6 — Regulatory Flexibility Act | Édition 2024 ; analyse des effets des règles fédérales sur les petites entités | [Copie locale HTML](sources/etats-unis/legislation/uscode-2024-titre5-chapitre6-regulatory-flexibility-act.html) · [HTML GPO](https://www.govinfo.gov/content/pkg/USCODE-2024-title5/html/USCODE-2024-title5-partI-chap6.htm) |
+| United States Code, titre 15, chapitre 14A  :  Aid to Small Business | Édition 2024 ; §§ 631 à 657u, dont définitions, SBA, prêts, marchés publics, SBIR/STTR et programmes territoriaux | [Copie locale HTML](sources/etats-unis/legislation/uscode-2024-titre15-chapitre14a.html) · [HTML GPO](https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap14A.htm) · [Version courante OLRC](https://uscode.house.gov/us/usc/t15/chapter14A-front.html) |
+| United States Code, titre 5, chapitre 6  :  Regulatory Flexibility Act | Édition 2024 ; analyse des effets des règles fédérales sur les petites entités | [Copie locale HTML](sources/etats-unis/legislation/uscode-2024-titre5-chapitre6-regulatory-flexibility-act.html) · [HTML GPO](https://www.govinfo.gov/content/pkg/USCODE-2024-title5/html/USCODE-2024-title5-partI-chap6.htm) |
 | Small Business Investment Act de 1958 | Compilation GPO COMPS-1835, modifications incorporées jusqu’à la Public Law 119-92 du 19 mai 2026 ; capital-investissement et crédit de long terme | [Copie locale](sources/etats-unis/legislation/small-business-investment-act-consolide-2026.pdf) · [Notice GPO](https://www.govinfo.gov/app/details/COMPS-1835/) · [PDF GPO](https://www.govinfo.gov/content/pkg/COMPS-1835/pdf/COMPS-1835.pdf) |
 | Public Law 119-83, Small Business Innovation and Economic Security Act | 13 avril 2026 ; prolonge notamment SBIR et STTR jusqu’au 30 septembre 2031 | [HTML local](sources/etats-unis/legislation/2026-pl-119-83-small-business-innovation-economic-security-act.html) · [PDF local](sources/etats-unis/legislation/2026-pl-119-83-small-business-innovation-economic-security-act.pdf) · [HTML GPO](https://www.govinfo.gov/content/pkg/PLAW-119publ83/html/PLAW-119publ83.htm) · [PDF du Congrès](https://www.congress.gov/119/plaws/publ83/PLAW-119publ83.pdf) |
 | Prompt Payment Act, titre 31, chapitre 39 de l’United States Code | Édition 2024 ; délais et pénalités d’intérêt applicables aux paiements fédéraux | [Copie locale HTML](sources/etats-unis/legislation/uscode-2024-titre31-chapitre39-prompt-payment-act.html) · [HTML GPO](https://www.govinfo.gov/content/pkg/USCODE-2024-title31/html/USCODE-2024-title31-subtitleIII-chap39.htm) |
 
 Les compilations COMPS sont publiées par le GPO avec les bureaux juridiques du Congrès. Elles facilitent la lecture des amendements mais ne remplacent pas l’analyse des lois modificatives ni la vérification de l’état du droit à une date donnée.
 
-## 2. États-Unis — règlements d’application
+## 2. États-Unis  :  règlements d’application
 
 ### 2.1. Titre 13 du Code of Federal Regulations
 
@@ -37,8 +37,8 @@ Les sept fichiers XML sont des instantanés de l’eCFR à la date de publicatio
 
 ### 2.2. Federal Acquisition Regulation
 
-- **Partie 19 — Small Business Programs** : règles de taille, objectifs, « Rule of Two », marchés réservés, sous-traitance, certificats de compétence et programmes socio-économiques. [Copie locale](sources/etats-unis/reglementation/far/far-partie-19-small-business-programs.html) · [Acquisition.gov](https://www.acquisition.gov/far/part-19).
-- **Sous-partie 32.9 — Prompt Payment** : mise en œuvre des délais de paiement et des pénalités, FAC 2026-01 lors de la collecte. [Copie locale](sources/etats-unis/reglementation/far/far-sous-partie-32.9-prompt-payment.html) · [Acquisition.gov](https://www.acquisition.gov/far/subpart-32.9).
+- **Partie 19  :  Small Business Programs** : règles de taille, objectifs, « Rule of Two », marchés réservés, sous-traitance, certificats de compétence et programmes socio-économiques. [Copie locale](sources/etats-unis/reglementation/far/far-partie-19-small-business-programs.html) · [Acquisition.gov](https://www.acquisition.gov/far/part-19).
+- **Sous-partie 32.9  :  Prompt Payment** : mise en œuvre des délais de paiement et des pénalités, FAC 2026-01 lors de la collecte. [Copie locale](sources/etats-unis/reglementation/far/far-sous-partie-32.9-prompt-payment.html) · [Acquisition.gov](https://www.acquisition.gov/far/subpart-32.9).
 - **Clauses de la série 52.219**, archivées individuellement depuis `https://www.acquisition.gov/far/<numéro>` :
 
 | Clause | Copie locale | Clause | Copie locale |
@@ -52,7 +52,7 @@ Les sept fichiers XML sont des instantanés de l’eCFR à la date de publicatio
 
 Ces fichiers représentent les pages du FAR consultées à la date de collecte. Une étude opérationnelle devra également vérifier les *Federal Acquisition Circulars*, les seuils actualisés et les déviations applicables à chaque agence.
 
-## 3. États-Unis — analyses et contrôle
+## 3. États-Unis  :  analyses et contrôle
 
 Les documents de cette section ne sont pas des normes.
 
@@ -62,11 +62,11 @@ Les documents de cette section ne sont pas des normes.
 | CRS IF12852, *Federal Contract Set-Asides for Small Businesses*, version 6 | 8 septembre 2026 ; marchés réservés et « Rule of Two » | [PDF local](sources/etats-unis/analyses/crs-if12852-version6-2026-09-08-federal-contract-set-asides.pdf) · [PDF officiel](https://www.congress.gov/crs_external_products/IF/PDF/IF12852/IF12852.6.pdf) · [Notice et historique](https://www.congress.gov/crs-product/IF12852) |
 | CRS IF12853, *Sole-Source Contracts for Small Businesses*, version 9 | 8 septembre 2026 ; conditions des attributions sans mise en concurrence | [PDF local](sources/etats-unis/analyses/crs-if12853-version9-2026-09-08-sole-source-contracts.pdf) · [PDF officiel](https://www.congress.gov/crs_external_products/IF/PDF/IF12853/IF12853.9.pdf) · [Notice et historique](https://www.congress.gov/crs-product/IF12853) |
 | CRS IF13046, *The Rule of Two in Federal Procurement*, version 2 | 26 juin 2025 ; portée juridique et contentieux de la règle des deux | [PDF local](sources/etats-unis/analyses/crs-if13046-2025-06-26-rule-of-two.pdf) · [PDF officiel](https://www.congress.gov/crs_external_products/IF/PDF/IF13046/IF13046.2.pdf) |
-| FAR Overhaul — partie 19 | Modèle de texte et guide de déviation ; ne constitue pas une règle uniformément applicable | [HTML local](sources/etats-unis/analyses/far-overhaul-partie-19-guide-deviation.html) · [Acquisition.gov](https://www.acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-19) |
+| FAR Overhaul  :  partie 19 | Modèle de texte et guide de déviation ; ne constitue pas une règle uniformément applicable | [HTML local](sources/etats-unis/analyses/far-overhaul-partie-19-guide-deviation.html) · [Acquisition.gov](https://www.acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-19) |
 | GAO-24-106225, *Small Business Subcontracting* | 9 novembre 2023 ; évaluation des efforts de bonne foi et des données de sous-traitance | **En ligne seulement** · [Notice et synthèse GAO](https://www.gao.gov/products/gao-24-106225) |
-| GAO-25-106820, *Small Business Contracting — NNSA* | 13 mars 2025 ; erreurs de déclaration, contrôle et risques de fraude | **En ligne seulement** · [Notice et synthèse GAO](https://www.gao.gov/products/gao-25-106820) |
+| GAO-25-106820, *Small Business Contracting  :  NNSA* | 13 mars 2025 ; erreurs de déclaration, contrôle et risques de fraude | **En ligne seulement** · [Notice et synthèse GAO](https://www.gao.gov/products/gao-25-106820) |
 
-## 4. France — droit, données et pratiques
+## 4. France  :  droit, données et pratiques
 
 | Document | Statut et portée | Copie ou source |
 | --- | --- | --- |
@@ -110,12 +110,12 @@ Les documents de cette section ne sont pas des normes.
 
 Ces ressources dynamiques sont référencées mais non archivées :
 
-- [SBA — tableau des seuils de taille](https://www.sba.gov/document/support-table-size-standards), à lire avec 13 CFR 121.
-- [SBA — Small Business Procurement Scorecards](https://www.sba.gov/document/support-small-business-procurement-scorecard-overview), résultats annuels par agence.
-- [GSA — Small Business Reports](https://www.gsa.gov/policy-regulations/policy/acquisition-policy/small-business-reports), données annuelles de marchés fédéraux.
+- [SBA  :  tableau des seuils de taille](https://www.sba.gov/document/support-table-size-standards), à lire avec 13 CFR 121.
+- [SBA  :  Small Business Procurement Scorecards](https://www.sba.gov/document/support-small-business-procurement-scorecard-overview), résultats annuels par agence.
+- [GSA  :  Small Business Reports](https://www.gsa.gov/policy-regulations/policy/acquisition-policy/small-business-reports), données annuelles de marchés fédéraux.
 - [SAM.gov](https://sam.gov/), enregistrement des entreprises et avis de marchés fédéraux.
-- [Bureau of the Census — NAICS](https://www.census.gov/naics/), nomenclature sectorielle utilisée pour les seuils de taille.
-- [Acquisition.gov — FAR Overhaul](https://www.acquisition.gov/far-overhaul), guides et déviations publiés par les agences.
+- [Bureau of the Census  :  NAICS](https://www.census.gov/naics/), nomenclature sectorielle utilisée pour les seuils de taille.
+- [Acquisition.gov  :  FAR Overhaul](https://www.acquisition.gov/far-overhaul), guides et déviations publiés par les agences.
 
 ## 7. Limites de l’archivage
 

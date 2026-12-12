@@ -99,7 +99,7 @@ Ces chiffres viennent de la même enquête Bpifrance que ceux sur la complexité
 
 Le rapport pays France 2024 de la Commission européenne indique que **49 % des entreprises** considèrent la complexité des procédures administratives comme un problème très sérieux, contre **33 % dans l’Union**. Il mentionne une estimation française d’un coût d’au moins **3 % du PIB par an** lié au nombre excessif de règles.
 
-Source : [Commission européenne, *2024 Country Report — France*](../markdown/france/donnees-et-guides/commission-rapport-pays-france-2024.md), section sur l’environnement favorable aux entreprises.
+Source : [Commission européenne, *2024 Country Report  :  France*](../markdown/france/donnees-et-guides/commission-rapport-pays-france-2024.md), section sur l’environnement favorable aux entreprises.
 
 Ces éléments donnent un contexte macroéconomique, mais ne fournissent pas une mesure propre aux TPE/PME. L’estimation de 3 % du PIB ne doit pas être utilisée comme un calcul causal du coût de la complexité pour chaque entreprise.
 

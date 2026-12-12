@@ -42,14 +42,14 @@ Quatre documents structurent le travail :
 
 La proposition comprend notamment un Small Business Act français, une règle des deux capacitaires dans la commande publique, le « test entreprises », le rescrit, le parcours pour le premier salarié, la simplification du travail, le paiement à 30 jours, l’innovation et l’évaluation publique.
 
-## Ce que le projet défend — et ne défend pas
+## Ce que le projet défend  :  et ne défend pas
 
 Le projet défend :
 
 - des règles proportionnées aux capacités, sans créer un régime inférieur de protection pour les salariés de TPE ;
 - une administration numérique qui réutilise les données déjà fournies, tout en maintenant une alternative humaine ;
 - une commande publique accessible par l’allotissement, la proportionnalité et la transparence, sans quota obligatoire de 23 % ;
-- l’usage des institutions existantes — Bpifrance, DAE, OECP, CCI/CMA, Conseil de la simplification — plutôt qu’une nouvelle agence par réflexe ;
+- l’usage des institutions existantes  :  Bpifrance, DAE, OECP, CCI/CMA, Conseil de la simplification  :  plutôt qu’une nouvelle agence par réflexe ;
 - des expérimentations évaluées avant d’être généralisées, notamment les lots réservés aux jeunes entreprises innovantes.
 
 Le projet ne propose pas :
@@ -106,4 +106,4 @@ Le répertoire `.venv/` est ignoré par Git. Les conversions sont des aides à l
 - consulter entreprises, salariés, acheteurs, syndicats, CCI/CMA et collectivités ;
 - définir les expérimentations, leurs indicateurs de départ et leurs conditions d’arrêt.
 
-Le projet vise ainsi à passer d’une intuition politique — **une France qui redonne de la place aux TPE/PME** — à un programme démontrable, mesurable et compatible avec les droits de chacun.
+Le projet vise ainsi à passer d’une intuition politique  :  **une France qui redonne de la place aux TPE/PME**  :  à un programme démontrable, mesurable et compatible avec les droits de chacun.

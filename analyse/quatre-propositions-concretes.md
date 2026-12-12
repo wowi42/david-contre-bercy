@@ -6,7 +6,7 @@ Version de travail : 12 décembre 2026.
 
 Les quatre idées ont un objectif politique clair : faire travailler l’épargne, la commande publique et l’administration au service des entreprises françaises. Elles peuvent être conservées, mais pas sous une forme qui créerait une discrimination par nationalité, une promesse financière risquée ou une amnistie incontrôlée.
 
-La ligne directrice retenue est la suivante : **la souveraineté doit produire des capacités en France — activité, emplois, données, innovation et finance — sans exclure systématiquement les autres acteurs européens.**
+La ligne directrice retenue est la suivante : **la souveraineté doit produire des capacités en France  :  activité, emplois, données, innovation et finance  :  sans exclure systématiquement les autres acteurs européens.**
 
 | Proposition initiale | Point fort | Correction nécessaire | Formulation retenue |
 | --- | --- | --- | --- |
@@ -189,7 +189,7 @@ L’article 9 d’ESSOC et l’article L. 8291-3 du Code du travail offrent des 
 
 ## 6. Calendrier de mise en œuvre sur douze mois
 
-### 0–3 mois
+### 0-3 mois
 
 - publier l’état initial OECP, paiement, cyber et produits PEA-PME ;
 - intégrer la règle des deux capacitaires dans les doctrines d’achat ;
@@ -197,7 +197,7 @@ L’article 9 d’ESSOC et l’article L. 8291-3 du Code du travail offrent des 
 - recenser les véhicules éligibles au PEA-PME et au label Relance ;
 - lancer les premiers rescrits et le suivi public des délais.
 
-### 3–6 mois
+### 3-6 mois
 
 - expérimenter le Bouclier Cyber dans plusieurs secteurs et territoires ;
 - sélectionner le véhicule PEA-PME industriel avec sa documentation de risques ;
@@ -205,7 +205,7 @@ L’article 9 d’ESSOC et l’article L. 8291-3 du Code du travail offrent des 
 - généraliser le calcul automatique des intérêts de retard ;
 - tester le parcours de correction de bonne foi avec URSSAF et DGFiP.
 
-### 6–12 mois
+### 6-12 mois
 
 - évaluer concurrence, prix, qualité, emploi et coût du risque ;
 - corriger les dispositifs qui produisent de simples effets d’aubaine ;

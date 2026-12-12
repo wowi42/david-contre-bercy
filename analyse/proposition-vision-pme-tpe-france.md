@@ -106,7 +106,7 @@ Pour chaque projet de loi, d’ordonnance, de règlement ou de transposition eur
 
 L’objectif n’est pas de créer un droit inférieur pour les salariés de TPE. Il est de conserver un socle commun et de proportionner les modalités : calendrier, preuve, formulaires, fréquence, accompagnement, sanctions et revue.
 
-Les protections fondamentales — salaire minimum, congés payés, repos, non-discrimination, santé et sécurité, rémunération des heures supplémentaires, motif réel et sérieux du licenciement et libertés collectives — ne sont pas des variables d’ajustement de la simplification.
+Les protections fondamentales  :  salaire minimum, congés payés, repos, non-discrimination, santé et sécurité, rémunération des heures supplémentaires, motif réel et sérieux du licenciement et libertés collectives  :  ne sont pas des variables d’ajustement de la simplification.
 
 ### 4.3. Une revue rétrospective
 
