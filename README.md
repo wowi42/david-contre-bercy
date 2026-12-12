@@ -6,7 +6,7 @@
 
 Il part d’un constat simple : les petites structures ne sont pas des grandes entreprises en miniature. Elles disposent de moins de temps, de trésorerie et de compétences administratives. Une règle qui est gérable pour un groupe disposant de juristes et de comptables peut devenir, pour elles, un obstacle à la création, à l’embauche ou à l’investissement.
 
-Le projet cherche donc une voie précise : **rendre la règle publique plus simple sans affaiblir les salariés, la concurrence, la santé et la sécurité, ni les finances publiques.**
+Le projet cherche donc une voie précise : **rendre la règle publique plus simple sans réduire le système social, sans affaiblir les salariés, la concurrence, la santé et la sécurité, ni les finances publiques.** Les droits sociaux et le financement de la protection sociale ne sont pas des variables d’ajustement. Les tricheurs doivent restituer ce qu’ils ont indûment obtenu et être sanctionnés sur la base de preuves, avec une procédure contradictoire et un recours.
 
 ## Une vision en quatre transformations
 

@@ -10,6 +10,8 @@ Document de travail du 12 décembre 2026. La grille propose une réforme. Elle n
 
 Le principe ne crée pas un droit à ne jamais payer. Les salaires, cotisations, impôts, remboursements, intérêts, indemnisations et mesures de sécurité restent dus selon les règles applicables.
 
+**Le système social n'est pas une variable d'ajustement de la simplification.** Ce projet ne propose de réduire ni les droits sociaux ni le financement de la protection sociale. Il distingue les formalités inutiles des obligations de solidarité. Les contrôles visent la triche établie, sans présomption générale contre les petites entreprises : dissimulation intentionnelle, faux documents, emplois fictifs, fausses factures ou détournement d'aides. La sanction des tricheurs repose sur des preuves, la défense et un recours effectif.
+
 Il ne crée pas non plus un blanc-seing pour une première atteinte grave. Une personne blessée, un salarié discriminé, un fournisseur impayé ou une donnée détruite ne retrouve pas ses droits parce que l'entreprise affirme avoir agi sans mauvaise intention.
 
 La réforme vise donc deux défauts symétriques :

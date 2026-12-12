@@ -8,7 +8,9 @@ Document de travail, non associé à un candidat ou à un parti. Version du 12 d
 
 **Une petite entreprise n’est pas une grande entreprise inachevée. C’est une organisation productive dont les contraintes de temps, de trésorerie et de compétences sont différentes.** La politique publique doit cesser de lui appliquer, avec les mêmes formulaires et la même complexité, des règles conçues pour des organisations disposant de juristes, de comptables et de services administratifs.
 
-Le projet repose sur une promesse simple : **rendre possible, pour chaque entrepreneur, la création, le premier recrutement, le premier marché, le premier investissement et la transmission**, sans sacrifier les droits des salariés, la sécurité au travail, la concurrence ou les deniers publics.
+Le projet repose sur une promesse simple : **rendre possible, pour chaque entrepreneur, la création, le premier recrutement, le premier marché, le premier investissement et la transmission**, sans réduire le système social, sans sacrifier les droits des salariés, la sécurité au travail, la concurrence ou les deniers publics.
+
+La simplification porte sur les démarches, les délais et les règles inutilement complexes. Elle ne réduit ni les droits sociaux ni le financement de la protection sociale. Les cotisations et contributions ne sont pas des formalités à supprimer. Le travail dissimulé, les faux documents, les emplois fictifs et le détournement des aides doivent conduire à la restitution des sommes et à des sanctions dissuasives, prononcées sur preuves dans le respect de la défense et des recours.
 
 Il s’articule autour de quatre transformations :
 
