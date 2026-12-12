@@ -21,7 +21,7 @@ Le Small Business Act américain sert de point de comparaison, mais **il n’est
 
 ### 1. Rassembler les lois et les éléments de preuve
 
-Le dépôt rassemble **84 sources** : textes américains, droit français de la commande publique et du travail, CRPA, directives européennes, Accord sur les marchés publics de l’OMC, règles sur les aides d’État, rapports officiels, données Insee/OECP et droit fédéral émirati du travail.
+Le dépôt rassemble **90 sources** : textes américains, droit français de la commande publique et du travail, CRPA, directives européennes, Accord sur les marchés publics de l’OMC, règles sur les aides d’État, rapports officiels, données Insee/OECP et droit fédéral émirati du travail.
 
 Les principales sources sont référencées dans [SOURCES.md](SOURCES.md), avec leur provenance, leur millésime et les documents restant seulement en ligne.
 
@@ -43,7 +43,7 @@ Neuf documents structurent le travail :
 - [Comparaison du Code du travail France - Émirats arabes unis](analyse/comparaison-code-travail-emirats.md) : contrats, probation, horaires, congés, rupture, discipline et sanctions, sans copie mécanique du modèle émirati.
 - [L'erreur doit se corriger, la violation doit se payer](analyse/grille-erreur-vs-regle.md) : critères de bonne foi, gravité, répétition, réparation et sanction, avec procédure écrite et recours.
 - [Fiscalité des PME avec 300 000 € de CA](analyse/fiscalite-pme-exemple-300k-ca.md) : carte des prélèvements nationaux et locaux, exemple calculé, variantes et limites avant toute baisse d'impôts.
-- [Simulation d'une société de gestion de copropriété](analyse/simulation-gestion-copropriete.md) : coût employeur de six personnes, loyer et CFE à Nancy, CA HT nécessaire pour 10 % de bénéfice après IS, calculé avec l'API publique de l'Urssaf.
+- [Simulation d'une société de gestion de copropriété](analyse/simulation-gestion-copropriete.md) : fiche de paie détaillée, coût employeur de six personnes, CPF, CSE, assurance chômage et réduction générale, loyer et CFE à Nancy, CA HT nécessaire pour 10 % de bénéfice après IS, calculé avec l'API publique de l'Urssaf.
 
 La proposition comprend notamment un Small Business Act français, une règle des deux capacitaires dans la commande publique, le « test entreprises », le rescrit, le parcours pour le premier salarié, la simplification du travail, le paiement à 30 jours, l’innovation et l’évaluation publique.
 
@@ -75,7 +75,7 @@ sources/
     france/fiscalite/      Fiscalité nationale et locale des entreprises
   emirats/                 Loi, amendements et règlement du travail
   cadre-international/     Directives, PME, aides d’État et OMC
-markdown/                  Conversion des 84 sources en Markdown
+markdown/                  Conversion des 90 sources en Markdown
 analyse/
   matrice-transposition.md
   proposition-vision-pme-tpe-france.md
@@ -90,7 +90,7 @@ tools/
 SOURCES.md                 Bibliographie détaillée
 ```
 
-La collecte initiale et la consultation des sources datent du **11 décembre 2026**. Les ajouts émiratis et la page Urssaf sur le droit à l’erreur datent du **12 décembre 2026**.
+La collecte initiale date du **11 décembre 2026**. Les sources émiraties, fiscales et sociales, ainsi que les données sur les dirigeants, les salariés et la simulation de Nancy, ont été ajoutées ou vérifiées le **12 décembre 2026**.
 
 ## Régénérer les fichiers Markdown
 
