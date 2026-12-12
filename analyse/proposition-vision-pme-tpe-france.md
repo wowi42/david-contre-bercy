@@ -371,6 +371,7 @@ Les données seront publiées avec leur méthodologie, leurs limites et les effe
 
 - [Insee, *Le tissu productif français par catégorie d’entreprises en 2023*](../markdown/france/donnees-et-guides/insee-tissu-productif-2023.md), Insee Focus n° 372, décembre 2025 : entreprises, emploi, valeur ajoutée, secteurs et exportations.
 - [Chiffres sur les dirigeants de TPE/PME](chiffres-dirigeants-tpe-pme.md) : temps déclaré par enquête, complexité ressentie, coût externe, retards de paiement, isolement et limites méthodologiques.
+- [Quatre propositions concrètes](quatre-propositions-concretes.md) : Small Business Act, Bouclier Cyber, PEA-PME industriel, paiement à 30 jours et correction de bonne foi.
 - [OECP, *2024, les chiffres des marchés publics*](https://www.economie.gouv.fr/files/files/directions_services/daj/media-document/Recensement2024-0326DEF.pdf), mars 2026 : 223 383 marchés, 233,3 milliards d’euros, 60 % des marchés TPE/PME en nombre et 25 % en montant. Les changements de couverture et l’intégration de la défense interdisent une lecture causale simple des séries.
 
 ### Droit du travail et administration
@@ -391,7 +392,18 @@ Les données seront publiées avec leur méthodologie, leurs limites et les effe
 - [TFUE, article 107](../sources/cadre-international/tfue-article-107-aides-etat-fr.html) et [règlement de minimis](../sources/cadre-international/reglement-2023-2831-de-minimis-fr.html).
 - [Bpifrance, Avance+](https://www.bpifrance.fr/catalogue-offres/avance-prefinancement-de-marches-pour-les-tpe-et-pme), préfinancement des marchés publics et privés.
 
-## 14. Conclusion : une majorité silencieuse, pas un privilège corporatiste
+## 14. Quatre propositions renforcées pour compléter le programme
+
+Quatre instruments concrets complètent le projet, après vérification de leurs contraintes juridiques et financières :
+
+1. **Un objectif indicatif de plus de 30 % du montant des marchés attribués aux PME**, sans réserver cette part aux entreprises françaises et sans exclure les autres candidats. L’OECP indique 25 % en 2024 : l’objectif porte donc sur la valeur, pas sur un quota obligatoire ou une préférence nationale. La règle des deux capacitaires et les procédures simples sous 100 000 € restent ouvertes.
+2. **Un Bouclier Cyber PME** fondé sur diagnostic, équipement, formation et extension de 17Cyber, déjà disponible gratuitement 24 h/24 et 7 j/7. Aucune solution nationale imposée : les critères sont l’efficacité, l’interopérabilité, l’hébergement maîtrisé, la réversibilité et l’accompagnement. Le baromètre retient 16 % d’entreprises ayant subi un incident et 44 % se jugeant fortement exposées, et non « une cyberattaque sur deux ».
+3. **Un véhicule PEA-PME « Industrie Souveraine »**, plutôt qu’un Livret A : véhicule collectif réglementé investi dans des PME et ETI industrielles françaises éligibles au PEA-PME, avec risques, frais, liquidité et durée de sortie explicites. Le plafond existant est de 225 000 € de versements et l’exonération des gains intervient après cinq ans sous conditions, mais le capital n’est pas garanti.
+4. **Le paiement à 30 jours rendu effectif et le droit à la correction de bonne foi** : intérêts automatiques dès le 31e jour, délais publics, rescrit sous trois mois et sanctions proportionnées. Il ne s’agit pas d’une amnistie pour fraude, répétition ou atteinte aux droits des tiers.
+
+Les modalités et les indicateurs sont détaillés dans [Quatre propositions concrètes](quatre-propositions-concretes.md).
+
+## 15. Conclusion : une majorité silencieuse, pas un privilège corporatiste
 
 Le projet ne propose pas de choisir entre les grandes entreprises et les petites, ni entre les employeurs et les salariés. Il propose de faire fonctionner l’économie réelle : des entreprises capables de produire, d’apprendre, de payer leurs fournisseurs, de tenir leurs engagements et de laisser des droits clairs à ceux qui travaillent.
 

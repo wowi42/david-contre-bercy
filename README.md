@@ -21,7 +21,7 @@ Le Small Business Act américain sert de point de comparaison, mais **il n’est
 
 ### 1. Rassembler les lois et les éléments de preuve
 
-Le dépôt rassemble **53 sources** : textes américains, droit français de la commande publique et du travail, CRPA, directives européennes, Accord sur les marchés publics de l’OMC, règles sur les aides d’État, rapports officiels et données Insee/OECP.
+Le dépôt rassemble **58 sources** : textes américains, droit français de la commande publique et du travail, CRPA, directives européennes, Accord sur les marchés publics de l’OMC, règles sur les aides d’État, rapports officiels et données Insee/OECP.
 
 Les principales sources sont référencées dans [SOURCES.md](SOURCES.md), avec leur provenance, leur millésime et les documents restant seulement en ligne.
 
@@ -33,11 +33,12 @@ Le sommaire se trouve dans [markdown/README.md](markdown/README.md). Le manifest
 
 ### 3. Produire une proposition politique
 
-Trois documents structurent le travail :
+Quatre documents structurent le travail :
 
 - [Matrice de transposition du Small Business Act](analyse/matrice-transposition.md) : 23 mécanismes américains comparés aux règles françaises, européennes et OMC, avec les options possibles et les points à vérifier.
 - [La France où il est simple d’entreprendre, d’embaucher et de grandir](analyse/proposition-vision-pme-tpe-france.md) : proposition complète pour 2027, avec mesures, calendrier, gouvernance, discipline budgétaire et indicateurs.
 - [Chiffres sur les dirigeants de TPE/PME](analyse/chiffres-dirigeants-tpe-pme.md) : temps déclaré, complexité ressentie, trésorerie et isolement, avec échantillons et limites d’interprétation.
+- [Quatre propositions concrètes](analyse/quatre-propositions-concretes.md) : Small Business Act, Bouclier Cyber, PEA-PME industriel, paiement à 30 jours et correction de bonne foi.
 
 La proposition comprend notamment un Small Business Act français, une règle des deux capacitaires dans la commande publique, le « test entreprises », le rescrit, le parcours pour le premier salarié, la simplification du travail, le paiement à 30 jours, l’innovation et l’évaluation publique.
 
@@ -65,7 +66,7 @@ sources/
   etats-unis/              Textes, règlements et analyses américains
   france/                  Commande publique, travail, simplification, données
   cadre-international/     Directives, PME, aides d’État et OMC
-markdown/                  Conversion des 53 sources en Markdown
+markdown/                  Conversion des 58 sources en Markdown
 analyse/
   matrice-transposition.md
   proposition-vision-pme-tpe-france.md
