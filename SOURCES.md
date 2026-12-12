@@ -114,6 +114,15 @@ Les documents de cette section ne sont pas des normes.
 | Service-public, taxe sur les salaires | Champ limité à certains employeurs non soumis ou partiellement soumis à la TVA ; assiette, taux et exonérations. Ne pas confondre avec les cotisations sociales | [HTML local](sources/france/fiscalite/service-public-taxe-salaires.html) · [Service-public](https://entreprendre.service-public.fr/vosdroits/F22576) |
 | Service-public, fiscalité de la micro-entreprise | Seuils 2026 du régime micro-fiscal de 203 100 € et 83 600 € selon l'activité, IR, abattements, TVA, CFE et taxes consulaires | [HTML local](sources/france/fiscalite/service-public-micro-fiscalite.html) · [Service-public](https://entreprendre.service-public.fr/vosdroits/F36244) |
 
+### 4.2. Simulation Urssaf pour une société de gestion de copropriété
+
+| Document | Statut et portée | Copie ou source |
+| --- | --- | --- |
+| Mon entreprise, API REST de simulation | Notice issue de la documentation officielle : endpoints `modele-social` et `modele-as`, paramètres et limites. Le HTML dynamique vide n'a pas été conservé | [Notice locale](sources/france/fiscalite/mon-entreprise-api.md) · [Documentation API](https://mon-entreprise.urssaf.fr/d%C3%A9veloppeur/api) · [Spécification OpenAPI](https://mon-entreprise.urssaf.fr/api/v1/openapi.json) |
+| Urssaf, simulation pour la gestion de copropriété | Paramètres et résultats calculés par appels à l'API le 12 décembre 2026 : quatre employées, une directrice et un gérant assimilé salarié. Estimations à remplacer par les décomptes réels, pas décomptes officiels de l'Urssaf | [Paramètres et résultats locaux](sources/france/fiscalite/urssaf-simulation-gestion-copropriete-2026.md) · [Simulateur salarié](https://mon-entreprise.urssaf.fr/simulateurs/salaire-brut-net) · [Simulateur SAS(U)](https://mon-entreprise.urssaf.fr/simulateurs/sasu) |
+| Service-public, cotisations salariales du secteur privé | Vérifié en janvier 2026 : cotisations salariales par type et assiette, distinctes des cotisations patronales | [HTML local](sources/france/fiscalite/service-public-cotisations-salariales.html) · [Service-public](https://www.service-public.fr/particuliers/vosdroits/F2302) |
+| Service-public, SASU et statut du dirigeant | Statut d'assimilé salarié du président rémunéré, et distinction avec les situations de travailleur non salarié | [HTML local](sources/france/fiscalite/service-public-dirigeant-sasu.html) · [Service-public](https://entreprendre.service-public.fr/vosdroits/F37383) |
+
 ## 5. Émirats arabes unis : droit fédéral du travail
 
 | Document | Statut et portée | Copie ou source |
@@ -164,7 +173,8 @@ Ces ressources dynamiques sont référencées mais non archivées :
 - [Chiffres sur les dirigeants de TPE/PME](analyse/chiffres-dirigeants-tpe-pme.md) : temps déclaré, complexité ressentie, coûts financiers et isolement, avec échantillons et limites d’interprétation.
 - [Ce qui pèse sur les dirigeants et les salariés de PME](analyse/poids-dirigeants-salaries-pme.md) : demande, trésorerie, complexité, rémunération, charge, santé, parole et formation, avec bases de répondants et limites propres à chaque enquête.
 - [Fiscalité des PME avec 300 000 € de CA](analyse/fiscalite-pme-exemple-300k-ca.md) : IS, IR, TVA, CFE, CVAE, taxe sur les salaires et cotisations, calcul détaillé, variantes et données nécessaires à une simulation réelle.
+- [Simulation d'une société de gestion de copropriété](analyse/simulation-gestion-copropriete.md) : paramètres Urssaf, coûts salariaux et patronaux, seuils de CA HT pour 10 % de bénéfice après IS et sensibilité aux autres frais.
 - [Quatre propositions concrètes](analyse/quatre-propositions-concretes.md) : Small Business Act, Bouclier Cyber, PEA-PME industriel, paiement à 30 jours et correction de bonne foi, avec contraintes et indicateurs.
 - [Comparaison du Code du travail France - Émirats arabes unis](analyse/comparaison-code-travail-emirats.md) : contrats, probation, horaires, congés, rupture, discipline et sanctions, avec six mécanismes proposés et les droits à préserver.
 - [L'erreur doit se corriger, la violation doit se payer](analyse/grille-erreur-vs-regle.md) : six critères de décision, réponse graduée, rescrit, cas concrets, fermeté contre la fraude et indicateurs de preuve.
-- [Corpus converti en Markdown](markdown/README.md) : 77 documents convertis avec `tools/convertir_sources.py`, sans remplacer les originaux. Les PDF sont convertis par page avec `pypdf` ; les HTML et XML par des analyseurs Python. Les conversions sont des aides à la recherche, et le texte d’origine fait foi en cas d’écart.
+- [Corpus converti en Markdown](markdown/README.md) : 81 documents convertis avec `tools/convertir_sources.py`, sans remplacer les originaux. Les PDF sont convertis par page avec `pypdf` ; les HTML et XML par des analyseurs Python. Les conversions sont des aides à la recherche, et le texte d’origine fait foi en cas d’écart.

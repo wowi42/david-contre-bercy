@@ -291,6 +291,12 @@ La TVA doit être lue séparément : dans le même exemple, **48 000 €** sont 
 
 Toute proposition de réduction devra partir d'une simulation par situation, intégrant forme juridique, bénéfice, salaires, commune, TVA, capital et foyer fiscal. Elle devra chiffrer son coût et ses bénéficiaires, sans promettre une suppression de CVAE déjà nulle à ce niveau ni une baisse générale non financée. Le calendrier légal retient la suppression de la CVAE en 2030, non en 2027. Le calcul et ses variantes figurent dans [Fiscalité des PME avec 300 000 € de CA](fiscalite-pme-exemple-300k-ca.md).
 
+### 9.6. Un exemple de simulation par coût réel d'équipe
+
+Une société de gestion de copropriété composée de quatre employées à 2 000 € net par mois, d'une directrice à 3 000 € et d'un gérant assimilé salarié à 4 000 € représente un coût annuel estimé à **323 284 €** avec l'outil public de l'Urssaf. Le seuil théorique pour obtenir 10 % de bénéfice après IS est de **366 481 € de CA HT** hors tout autre frais. Avec la CFE illustrative et 40 000 € de frais généraux, il passe à **415 070 € HT par an**.
+
+Cet exemple montre pourquoi une baisse d'impôt ne suffit pas à créer une embauche : il faut d'abord connaître le coût du travail, les charges et le chiffre d'affaires réalisable. Les cotisations financent la protection sociale et ne sont pas confondues avec un pourcentage d'impôt sur le CA. Le scénario, ses hypothèses de statut, ses formules et ses limites sont détaillés dans [Simulation d'une société de gestion de copropriété](simulation-gestion-copropriete.md).
+
 ## 10. Une France des territoires et des réseaux
 
 La simplification nationale doit être accessible hors des métropoles :
