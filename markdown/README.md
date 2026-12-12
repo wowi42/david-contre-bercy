@@ -4,7 +4,7 @@ Les originaux sont conservés dans `sources/`. Les fichiers convertis reproduise
 Chaque conversion indique le fichier d’origine et, pour les PDF, les numéros de page.
 Les conversions automatiques sont des aides à la recherche et à la rédaction : le document d’origine fait foi en cas d’écart.
 
-**67 documents convertis.**
+**77 documents convertis.**
 
 | Document Markdown | Origine | Caractères | Statut |
 | --- | --- | ---: | --- |
@@ -71,6 +71,16 @@ Les conversions automatiques sont des aides à la recherche et à la rédaction 
 | [markdown/france/donnees-et-guides/insee-tissu-productif-2023.md](france/donnees-et-guides/insee-tissu-productif-2023.md) | `sources/france/donnees-et-guides/insee-tissu-productif-2023.html` | 46094 | ok |
 | [markdown/france/donnees-et-guides/observatoire-delais-paiement-2024.md](france/donnees-et-guides/observatoire-delais-paiement-2024.md) | `sources/france/donnees-et-guides/observatoire-delais-paiement-2024.pdf` | 183241 | ok |
 | [markdown/france/donnees-et-guides/service-public-pea-pme-eti.md](france/donnees-et-guides/service-public-pea-pme-eti.md) | `sources/france/donnees-et-guides/service-public-pea-pme-eti.html` | 48270 | ok |
+| [markdown/france/fiscalite/bofip-cvae-taux-2026.md](france/fiscalite/bofip-cvae-taux-2026.md) | `sources/france/fiscalite/bofip-cvae-taux-2026.html` | 45902 | ok |
+| [markdown/france/fiscalite/bofip-tva-taux-normal.md](france/fiscalite/bofip-tva-taux-normal.md) | `sources/france/fiscalite/bofip-tva-taux-normal.html` | 35427 | ok |
+| [markdown/france/fiscalite/impots-cvae-notice-1329-def-2026.md](france/fiscalite/impots-cvae-notice-1329-def-2026.md) | `sources/france/fiscalite/impots-cvae-notice-1329-def-2026.pdf` | 51832 | ok |
+| [markdown/france/fiscalite/impots-is-notice-2572-2026.md](france/fiscalite/impots-is-notice-2572-2026.md) | `sources/france/fiscalite/impots-is-notice-2572-2026.pdf` | 32558 | ok |
+| [markdown/france/fiscalite/impots-taux-is.md](france/fiscalite/impots-taux-is.md) | `sources/france/fiscalite/impots-taux-is.html` | 8234 | ok |
+| [markdown/france/fiscalite/service-public-cfe.md](france/fiscalite/service-public-cfe.md) | `sources/france/fiscalite/service-public-cfe.html` | 59973 | ok |
+| [markdown/france/fiscalite/service-public-cvae.md](france/fiscalite/service-public-cvae.md) | `sources/france/fiscalite/service-public-cvae.html` | 27887 | ok |
+| [markdown/france/fiscalite/service-public-micro-fiscalite.md](france/fiscalite/service-public-micro-fiscalite.md) | `sources/france/fiscalite/service-public-micro-fiscalite.html` | 60309 | ok |
+| [markdown/france/fiscalite/service-public-taxe-salaires.md](france/fiscalite/service-public-taxe-salaires.md) | `sources/france/fiscalite/service-public-taxe-salaires.html` | 21216 | ok |
+| [markdown/france/fiscalite/service-public-tva-regimes.md](france/fiscalite/service-public-tva-regimes.md) | `sources/france/fiscalite/service-public-tva-regimes.html` | 25840 | ok |
 | [markdown/france/legislation/code-commande-publique-edition-2026-12-04-miroir-droit-org.md](france/legislation/code-commande-publique-edition-2026-12-04-miroir-droit-org.md) | `sources/france/legislation/code-commande-publique-edition-2026-12-04-miroir-droit-org.pdf` | 1490444 | ok |
 | [markdown/france/simplification-administrative/crpa-edition-2026-11-23-miroir-droit-org.md](france/simplification-administrative/crpa-edition-2026-11-23-miroir-droit-org.md) | `sources/france/simplification-administrative/crpa-edition-2026-11-23-miroir-droit-org.pdf` | 476125 | ok |
 | [markdown/france/simplification-administrative/loi-2018-727-article-9.md](france/simplification-administrative/loi-2018-727-article-9.md) | `sources/france/simplification-administrative/loi-2018-727-article-9.md` | 14569 | ok |

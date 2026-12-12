@@ -504,6 +504,86 @@
     "statut": "ok"
   },
   {
+    "source": "sources/france/fiscalite/bofip-cvae-taux-2026.html",
+    "markdown": "markdown/france/fiscalite/bofip-cvae-taux-2026.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 45902,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/fiscalite/bofip-tva-taux-normal.html",
+    "markdown": "markdown/france/fiscalite/bofip-tva-taux-normal.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 35427,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/fiscalite/impots-cvae-notice-1329-def-2026.pdf",
+    "markdown": "markdown/france/fiscalite/impots-cvae-notice-1329-def-2026.md",
+    "conversion": "pypdf",
+    "pages": 12,
+    "caracteres": 51832,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/fiscalite/impots-is-notice-2572-2026.pdf",
+    "markdown": "markdown/france/fiscalite/impots-is-notice-2572-2026.md",
+    "conversion": "pypdf",
+    "pages": 6,
+    "caracteres": 32558,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/fiscalite/impots-taux-is.html",
+    "markdown": "markdown/france/fiscalite/impots-taux-is.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 8234,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/fiscalite/service-public-cfe.html",
+    "markdown": "markdown/france/fiscalite/service-public-cfe.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 59973,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/fiscalite/service-public-cvae.html",
+    "markdown": "markdown/france/fiscalite/service-public-cvae.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 27887,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/fiscalite/service-public-micro-fiscalite.html",
+    "markdown": "markdown/france/fiscalite/service-public-micro-fiscalite.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 60309,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/fiscalite/service-public-taxe-salaires.html",
+    "markdown": "markdown/france/fiscalite/service-public-taxe-salaires.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 21216,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/fiscalite/service-public-tva-regimes.html",
+    "markdown": "markdown/france/fiscalite/service-public-tva-regimes.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 25840,
+    "statut": "ok"
+  },
+  {
     "source": "sources/france/legislation/code-commande-publique-edition-2026-12-04-miroir-droit-org.pdf",
     "markdown": "markdown/france/legislation/code-commande-publique-edition-2026-12-04-miroir-droit-org.md",
     "conversion": "pypdf",
