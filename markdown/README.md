@@ -4,7 +4,7 @@ Les originaux sont conservés dans `sources/`. Les fichiers convertis reproduise
 Chaque conversion indique le fichier d’origine et, pour les PDF, les numéros de page.
 Les conversions automatiques sont des aides à la recherche et à la rédaction : le document d’origine fait foi en cas d’écart.
 
-**81 documents convertis.**
+**84 documents convertis.**
 
 | Document Markdown | Origine | Caractères | Statut |
 | --- | --- | ---: | --- |
@@ -77,6 +77,8 @@ Les conversions automatiques sont des aides à la recherche et à la rédaction 
 | [markdown/france/fiscalite/impots-is-notice-2572-2026.md](france/fiscalite/impots-is-notice-2572-2026.md) | `sources/france/fiscalite/impots-is-notice-2572-2026.pdf` | 32558 | ok |
 | [markdown/france/fiscalite/impots-taux-is.md](france/fiscalite/impots-taux-is.md) | `sources/france/fiscalite/impots-taux-is.html` | 8234 | ok |
 | [markdown/france/fiscalite/mon-entreprise-api.md](france/fiscalite/mon-entreprise-api.md) | `sources/france/fiscalite/mon-entreprise-api.md` | 3269 | ok |
+| [markdown/france/fiscalite/nancy-bureau-60m2-logic-immo.md](france/fiscalite/nancy-bureau-60m2-logic-immo.md) | `sources/france/fiscalite/nancy-bureau-60m2-logic-immo.md` | 1224 | ok |
+| [markdown/france/fiscalite/nancy-bureau-65m2-leboncoin.md](france/fiscalite/nancy-bureau-65m2-leboncoin.md) | `sources/france/fiscalite/nancy-bureau-65m2-leboncoin.md` | 1037 | ok |
 | [markdown/france/fiscalite/service-public-cfe.md](france/fiscalite/service-public-cfe.md) | `sources/france/fiscalite/service-public-cfe.html` | 59973 | ok |
 | [markdown/france/fiscalite/service-public-cotisations-salariales.md](france/fiscalite/service-public-cotisations-salariales.md) | `sources/france/fiscalite/service-public-cotisations-salariales.html` | 9379 | ok |
 | [markdown/france/fiscalite/service-public-cvae.md](france/fiscalite/service-public-cvae.md) | `sources/france/fiscalite/service-public-cvae.html` | 27887 | ok |
@@ -84,7 +86,8 @@ Les conversions automatiques sont des aides à la recherche et à la rédaction 
 | [markdown/france/fiscalite/service-public-micro-fiscalite.md](france/fiscalite/service-public-micro-fiscalite.md) | `sources/france/fiscalite/service-public-micro-fiscalite.html` | 60309 | ok |
 | [markdown/france/fiscalite/service-public-taxe-salaires.md](france/fiscalite/service-public-taxe-salaires.md) | `sources/france/fiscalite/service-public-taxe-salaires.html` | 21216 | ok |
 | [markdown/france/fiscalite/service-public-tva-regimes.md](france/fiscalite/service-public-tva-regimes.md) | `sources/france/fiscalite/service-public-tva-regimes.html` | 25840 | ok |
-| [markdown/france/fiscalite/urssaf-simulation-gestion-copropriete-2026.md](france/fiscalite/urssaf-simulation-gestion-copropriete-2026.md) | `sources/france/fiscalite/urssaf-simulation-gestion-copropriete-2026.md` | 4603 | ok |
+| [markdown/france/fiscalite/taux-cfe-grand-nancy-2026.md](france/fiscalite/taux-cfe-grand-nancy-2026.md) | `sources/france/fiscalite/taux-cfe-grand-nancy-2026.md` | 2014 | ok |
+| [markdown/france/fiscalite/urssaf-simulation-gestion-copropriete-2026.md](france/fiscalite/urssaf-simulation-gestion-copropriete-2026.md) | `sources/france/fiscalite/urssaf-simulation-gestion-copropriete-2026.md` | 6232 | ok |
 | [markdown/france/legislation/code-commande-publique-edition-2026-12-04-miroir-droit-org.md](france/legislation/code-commande-publique-edition-2026-12-04-miroir-droit-org.md) | `sources/france/legislation/code-commande-publique-edition-2026-12-04-miroir-droit-org.pdf` | 1490444 | ok |
 | [markdown/france/simplification-administrative/crpa-edition-2026-11-23-miroir-droit-org.md](france/simplification-administrative/crpa-edition-2026-11-23-miroir-droit-org.md) | `sources/france/simplification-administrative/crpa-edition-2026-11-23-miroir-droit-org.pdf` | 476125 | ok |
 | [markdown/france/simplification-administrative/loi-2018-727-article-9.md](france/simplification-administrative/loi-2018-727-article-9.md) | `sources/france/simplification-administrative/loi-2018-727-article-9.md` | 14569 | ok |

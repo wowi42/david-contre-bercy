@@ -552,6 +552,22 @@
     "statut": "ok"
   },
   {
+    "source": "sources/france/fiscalite/nancy-bureau-60m2-logic-immo.md",
+    "markdown": "markdown/france/fiscalite/nancy-bureau-60m2-logic-immo.md",
+    "conversion": "copie-markdown",
+    "pages": null,
+    "caracteres": 1224,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/fiscalite/nancy-bureau-65m2-leboncoin.md",
+    "markdown": "markdown/france/fiscalite/nancy-bureau-65m2-leboncoin.md",
+    "conversion": "copie-markdown",
+    "pages": null,
+    "caracteres": 1037,
+    "statut": "ok"
+  },
+  {
     "source": "sources/france/fiscalite/service-public-cfe.html",
     "markdown": "markdown/france/fiscalite/service-public-cfe.md",
     "conversion": "html-parser",
@@ -608,11 +624,19 @@
     "statut": "ok"
   },
   {
+    "source": "sources/france/fiscalite/taux-cfe-grand-nancy-2026.md",
+    "markdown": "markdown/france/fiscalite/taux-cfe-grand-nancy-2026.md",
+    "conversion": "copie-markdown",
+    "pages": null,
+    "caracteres": 2014,
+    "statut": "ok"
+  },
+  {
     "source": "sources/france/fiscalite/urssaf-simulation-gestion-copropriete-2026.md",
     "markdown": "markdown/france/fiscalite/urssaf-simulation-gestion-copropriete-2026.md",
     "conversion": "copie-markdown",
     "pages": null,
-    "caracteres": 4603,
+    "caracteres": 6232,
     "statut": "ok"
   },
   {

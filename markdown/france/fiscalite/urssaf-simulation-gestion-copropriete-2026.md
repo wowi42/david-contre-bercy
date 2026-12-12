@@ -65,3 +65,20 @@ Les calculs de seuil sont réalisés localement à partir du résultat Urssaf et
 | CFE illustrative + 100 000 € de frais généraux | 425 393,59 € | 484 300,30 € | 40 358,36 € | 48 430,03 € |
 
 Le bénéfice après IS est égal à 10 % du CA HT à chaque ligne. Le premier scénario exclut volontairement les autres charges et ne constitue donc pas un budget complet. Les frais généraux des trois derniers scénarios sont des hypothèses de sensibilité, pas des données sectorielles moyennes.
+
+## Addendum pour Nancy : loyer et taux local de CFE
+
+Le [taux officiel 2026 de la Métropole du Grand Nancy](taux-cfe-grand-nancy-2026.md) est de **29,65 %** pour la CFE en fiscalité professionnelle unique. En reprenant la base illustrative de 8 000 €, la CFE est de 2 372 €, la taxe additionnelle de 89,60 € et les frais de gestion de 24,62 €, soit **2 486 € arrondis**.
+
+Les loyers sont comparés à une [annonce de 60 m² à 650 € par mois](nancy-bureau-60m2-logic-immo.md) et à une [annonce de 65 m² à 1 315 € par mois charges comprises](nancy-bureau-65m2-leboncoin.md). Ces annonces ne sont pas des moyennes de marché. Le scénario de 900 € par mois est une hypothèse prudente de travail pour 60 m², non un tarif local garanti.
+
+Les autres hypothèses sont inchangées : coût annuel de l'équipe de 323 283,59 € et 40 000 € de frais généraux. Les coûts incluent loyer et CFE illustrative.
+
+| Loyer mensuel de 60 m² | Coût annuel total | CA HT nécessaire | CA HT mensuel | Bénéfice après IS |
+| --- | ---: | ---: | ---: | ---: |
+| 650 € | 373 569,59 € | **424 503,37 €** | 35 375,28 € | **42 450,34 €** |
+| 900 € | 376 569,59 € | **427 964,91 €** | 35 663,74 € | **42 796,49 €** |
+| 1 200 € | 380 169,59 € | **432 118,76 €** | 36 009,90 € | **43 211,88 €** |
+| 1 214 € | 380 337,59 € | **432 312,60 €** | 36 026,05 € | **43 231,26 €** |
+
+Le scénario de 900 € par mois correspond à 513 557,89 € TTC avec TVA à 20 %. Le scénario de 1 214 € correspond au prix mensuel de l'annonce de 65 m² ramené à 60 m², sans prétendre que les biens sont équivalents. Les honoraires de bail, dépôts de garantie, travaux et meubles ne sont pas inclus.
