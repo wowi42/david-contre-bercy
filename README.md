@@ -21,7 +21,7 @@ Le Small Business Act américain sert de point de comparaison, mais **il n’est
 
 ### 1. Rassembler les lois et les éléments de preuve
 
-Le dépôt rassemble **58 sources** : textes américains, droit français de la commande publique et du travail, CRPA, directives européennes, Accord sur les marchés publics de l’OMC, règles sur les aides d’État, rapports officiels et données Insee/OECP.
+Le dépôt rassemble **61 sources** : textes américains, droit français de la commande publique et du travail, CRPA, directives européennes, Accord sur les marchés publics de l’OMC, règles sur les aides d’État, rapports officiels, données Insee/OECP et droit fédéral émirati du travail.
 
 Les principales sources sont référencées dans [SOURCES.md](SOURCES.md), avec leur provenance, leur millésime et les documents restant seulement en ligne.
 
@@ -33,12 +33,14 @@ Le sommaire se trouve dans [markdown/README.md](markdown/README.md). Le manifest
 
 ### 3. Produire une proposition politique
 
-Quatre documents structurent le travail :
+Six documents structurent le travail :
 
 - [Matrice de transposition du Small Business Act](analyse/matrice-transposition.md) : 23 mécanismes américains comparés aux règles françaises, européennes et OMC, avec les options possibles et les points à vérifier.
 - [La France où il est simple d’entreprendre, d’embaucher et de grandir](analyse/proposition-vision-pme-tpe-france.md) : proposition complète pour 2027, avec mesures, calendrier, gouvernance, discipline budgétaire et indicateurs.
 - [Chiffres sur les dirigeants de TPE/PME](analyse/chiffres-dirigeants-tpe-pme.md) : temps déclaré, complexité ressentie, trésorerie et isolement, avec échantillons et limites d’interprétation.
 - [Quatre propositions concrètes](analyse/quatre-propositions-concretes.md) : Small Business Act, Bouclier Cyber, PEA-PME industriel, paiement à 30 jours et correction de bonne foi.
+- [Comparaison du Code du travail France - Émirats arabes unis](analyse/comparaison-code-travail-emirats.md) : contrats, probation, horaires, congés, rupture, discipline et sanctions, sans copie mécanique du modèle émirati.
+- [L'erreur doit se corriger, la violation doit se payer](analyse/grille-erreur-vs-regle.md) : critères de bonne foi, gravité, répétition, réparation et sanction, avec procédure écrite et recours.
 
 La proposition comprend notamment un Small Business Act français, une règle des deux capacitaires dans la commande publique, le « test entreprises », le rescrit, le parcours pour le premier salarié, la simplification du travail, le paiement à 30 jours, l’innovation et l’évaluation publique.
 
@@ -57,6 +59,8 @@ Le projet ne propose pas :
 - de supprimer les protections fondamentales : salaire minimum, congés payés, repos, non-discrimination, santé et sécurité, rémunération des heures supplémentaires ou motif réel et sérieux du licenciement ;
 - de généraliser les marchés réservés, les attributions directes ou les préférences territoriales et de prix ;
 - de promettre des baisses d’impôts ou des exonérations non financées ;
+- de promettre une amnistie générale pour fraude, répétition ou atteinte aux droits des tiers : la correction de bonne foi ne supprime jamais l’obligation de réparer ;
+- de copier les contrats à durée déterminée généralisés, les plafonds d’indemnisation ou les sanctions pécuniaires disciplinaires du droit émirati ;
 - de mesurer le succès uniquement par la valeur des marchés attribués aux PME ou par le nombre d’immatriculations.
 
 ## Organisation du dépôt
@@ -65,18 +69,21 @@ Le projet ne propose pas :
 sources/
   etats-unis/              Textes, règlements et analyses américains
   france/                  Commande publique, travail, simplification, données
+  emirats/                 Loi, amendements et règlement du travail
   cadre-international/     Directives, PME, aides d’État et OMC
-markdown/                  Conversion des 58 sources en Markdown
+markdown/                  Conversion des 61 sources en Markdown
 analyse/
   matrice-transposition.md
   proposition-vision-pme-tpe-france.md
+  comparaison-code-travail-emirats.md
+  grille-erreur-vs-regle.md
 tools/
   convertir_sources.py
   requirements.txt
 SOURCES.md                 Bibliographie détaillée
 ```
 
-La collecte et la consultation des sources datent du **11 décembre 2026**.
+La collecte initiale et la consultation des sources datent du **11 décembre 2026**. Les ajouts émiratis et la page Urssaf sur le droit à l’erreur datent du **12 décembre 2026**.
 
 ## Régénérer les fichiers Markdown
 
@@ -93,6 +100,7 @@ Le répertoire `.venv/` est ignoré par Git. Les conversions sont des aides à l
 ## Précautions juridiques et documentaires
 
 - Les fichiers sont des instantanés et ne se mettent pas à jour automatiquement.
+- Les fichiers émiratis en Markdown sont des extraits choisis, non des textes intégraux. Le PDF de la loi initiale comporte une traduction anglaise déclarée non officielle et un ancien plafond de durée du contrat modifié depuis. La version arabe prévaut ; la reproduction secondaire de l’amendement de 2024 est distinguée de la version active primaire.
 - Les miroirs droit.org sont explicitement identifiés et datés ; les versions courantes de Légifrance restent à contrôler pour le droit en vigueur.
 - Les rapports CRS et GAO sont des analyses, non des normes. Le guide « FAR Overhaul » ne remplace pas le FAR ni les déviations propres à chaque agence.
 - Le taux américain de 23 % et les 25 % en montant observés pour les TPE/PME françaises dans le recensement 2024 ne sont pas directement comparables : définitions et périmètres diffèrent.

@@ -1,6 +1,6 @@
 # Index des sources
 
-Corpus constitué et consulté le **11 décembre 2026**.
+Corpus initial constitué et consulté le **11 décembre 2026**. Les sources émiraties et la page Urssaf sur le droit à l'erreur ont été consultées le **12 décembre 2026**.
 
 Les liens « copie locale » désignent les fichiers versionnés dans ce dépôt. Les liens « source » renvoient à l’éditeur ou à l’institution d’origine. Une source marquée **en ligne seulement** n’a pas été archivée dans le dépôt.
 
@@ -91,8 +91,19 @@ Les documents de cette section ne sont pas des normes.
 | OECP, *2024, les chiffres des marchés publics* | Publié en mars 2026 ; 223 383 marchés et 233,3 milliards d’euros recensés. Le rapport indique que les TPE/PME concluent 60 % des marchés en nombre et 25 % en montant | **En ligne seulement** · [PDF du ministère](https://www.economie.gouv.fr/files/files/directions_services/daj/media-document/Recensement2024-0326DEF.pdf) · [Présentation du recensement](https://www.economie.gouv.fr/daj/commande-publique/conseil-national-de-la-commande-publique/le-recensement-economique-de-la-commande-publique) |
 | OECP, part des PME dans la commande publique | Chiffres annuels et guide d’accès des TPE/PME | **En ligne seulement** · [Page OECP](https://www.economie.gouv.fr/daj/commande-publique/observatoire-economique-de-la-commande-publique-oecp/oecp-part-des-pme-dans) · [Guide pratique PDF](https://www.economie.gouv.fr/files/files/directions_services/daj/guide_de_bonnes_pratiques.pdf) |
 | Direction des achats de l’État, accès des PME | Principes d’action, sourçage, groupements et outils de dématérialisation | **En ligne seulement** · [Ministère de l’Économie](https://www.economie.gouv.fr/dae/la-politique-des-achats-de-letat/lacces-des-pme-la-commande-publique) |
+| Urssaf, droit à l'erreur | Page mise à jour le 23 octobre 2024 : bonne foi, première erreur, correction, exclusions et conditions propres aux exemples. Les cotisations restent dues. Cette présentation ne vaut pas suppression générale des sanctions | **En ligne seulement** · [Urssaf](https://www.urssaf.fr/accueil/droit-a-erreur.html) |
 
-## 5. Cadre européen et international
+## 5. Émirats arabes unis : droit fédéral du travail
+
+| Document | Statut et portée | Copie ou source |
+| --- | --- | --- |
+| Décret-loi fédéral n° 33 de 2021 sur les relations de travail | Version initiale de 36 pages, publiée sur le portail officiel u.ae, avec traduction anglaise déclarée non officielle. Elle contient notamment l'ancien plafond de trois ans du contrat, qui n'est plus le texte actif de l'article 8 | [PDF local](sources/emirats/decret-loi-33-2021-relations-travail-en.pdf) · [PDF officiel u.ae](https://assets.u.ae/api/public/content/eb65a60bbff949fa912eddd566613014?v=7174ed78) |
+| Décret-loi n° 33 de 2021 : notice active et amendements | Notice officielle active, mise à jour au 29 juillet 2024, extraits choisis de la version active, article 8 modifié, articles 54 et 60 amendés en 2024. Le fichier n'est pas un texte intégral et distingue explicitement la reproduction secondaire de l'amendement n° 9 de 2024 | [Extraits Markdown](sources/emirats/decret-loi-33-2021-version-active-et-amendements.md) · [UAE Legislation](https://uaelegislation.gov.ae/en/legislations/1541) · [Texte anglais officiel](https://uaelegislation.gov.ae/en/legislations/1541/download) · [Amendement n° 14 de 2022, notice](https://uaelegislation.gov.ae/en/legislations/1637) |
+| Résolution du Cabinet n° 1 de 2022 | Règlement d'application : extraits choisis sur modèles de travail, contrats, salaires, congés, sécurité et sanctions disciplinaires. Ce n'est pas un texte intégral | [Extraits Markdown](sources/emirats/resolution-1-2022-reglement-application-extraits-en.md) · [UAE Legislation](https://uaelegislation.gov.ae/en/legislations/1547) · [Texte anglais officiel](https://uaelegislation.gov.ae/en/legislations/1547/download) |
+
+La version arabe prévaut. Le champ étudié est le secteur privé couvert par la loi fédérale ; les catégories exclues, zones franches financières et régimes particuliers ne sont pas couverts par la comparaison. Les extraits accessibles ne permettent pas de revendiquer une lecture intégrale de la version active ni une histoire exhaustive des amendements. La reproduction secondaire de l'amendement n° 9 de 2024 est [publiée par Legal Advice Middle East](https://legaladviceme.com/legislation/171/uae-federal-decree-law-9-2024-amending-some-provisions-federal-decree-law) et recoupée avec la version active primaire sur ses principaux montants et délais.
+
+## 6. Cadre européen et international
 
 | Document | Portée | Copie et source |
 | --- | --- | --- |
@@ -106,7 +117,7 @@ Les documents de cette section ne sont pas des normes.
 | TFUE, article 107 | Règles de compatibilité des aides d’État avec le marché intérieur | [XHTML local en français](sources/cadre-international/tfue-article-107-aides-etat-fr.html) · [Cellar](https://publications.europa.eu/resource/celex/12012E107) · [EUR-Lex](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12012E107) |
 | Règlement (UE) 2023/2831 de minimis | Plafond général de 300 000 € sur trois ans, conditions, calcul d’équivalent-subvention, exclusions et registre des aides | [XHTML local en français](sources/cadre-international/reglement-2023-2831-de-minimis-fr.html) · [Cellar](https://publications.europa.eu/resource/celex/32023R2831) · [EUR-Lex](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32023R2831) |
 
-## 6. Données et outils à utiliser dans la prochaine étape
+## 7. Données et outils à utiliser dans la prochaine étape
 
 Ces ressources dynamiques sont référencées mais non archivées :
 
@@ -117,17 +128,19 @@ Ces ressources dynamiques sont référencées mais non archivées :
 - [Bureau of the Census  :  NAICS](https://www.census.gov/naics/), nomenclature sectorielle utilisée pour les seuils de taille.
 - [Acquisition.gov  :  FAR Overhaul](https://www.acquisition.gov/far-overhaul), guides et déviations publiés par les agences.
 
-## 7. Limites de l’archivage
+## 8. Limites de l’archivage
 
 - Le téléchargement direct de certains PDF courants de Légifrance a été refusé par le serveur. Les codes conservés sont donc des miroirs datés et explicitement identifiés ; les liens Légifrance demeurent la référence à contrôler. Les dates affichées dans les PDF ont été vérifiées après extraction, car le miroir est actualisé régulièrement.
 - Les serveurs du ministère français de l’Économie et du GAO ont également refusé certains téléchargements directs de PDF. Les pages et rapports concernés sont référencés **en ligne seulement**, sans présenter une page d’erreur ou une extraction partielle comme une copie intégrale.
 - Les documents européens en XHTML proviennent du référentiel officiel Cellar. La recommandation 2003/361/CE est une extraction textuelle intégrale en Markdown, son format d’origine n’étant pas accessible par le même mécanisme.
 - Aucune couverture exhaustive des amendements, du contentieux, des déviations du FAR ou des listes nationales de l’OMC n’est revendiquée à ce stade.
 
-## 8. Analyse et conversions produites à partir du corpus
+## 9. Analyse et conversions produites à partir du corpus
 
 - [Matrice de transposition du Small Business Act américain en France](analyse/matrice-transposition.md) : 23 mécanismes comparés, trois niveaux d’action, règles de conception, feuille de route et indicateurs d’évaluation. Le document distingue les constats juridiques des options proposées et des vérifications encore nécessaires.
 - [Proposition politique TPE/PME pour 2027](analyse/proposition-vision-pme-tpe-france.md) : vision, mesures, calendrier, discipline budgétaire et contrat d’évaluation.
 - [Chiffres sur les dirigeants de TPE/PME](analyse/chiffres-dirigeants-tpe-pme.md) : temps déclaré, complexité ressentie, coûts financiers et isolement, avec échantillons et limites d’interprétation.
 - [Quatre propositions concrètes](analyse/quatre-propositions-concretes.md) : Small Business Act, Bouclier Cyber, PEA-PME industriel, paiement à 30 jours et correction de bonne foi, avec contraintes et indicateurs.
-- [Corpus converti en Markdown](markdown/README.md) : 58 documents convertis avec `tools/convertir_sources.py`, sans remplacer les originaux. Les PDF sont convertis par page avec `pypdf` ; les HTML et XML par des analyseurs Python. Les conversions sont des aides à la recherche, et le texte d’origine fait foi en cas d’écart.
+- [Comparaison du Code du travail France - Émirats arabes unis](analyse/comparaison-code-travail-emirats.md) : contrats, probation, horaires, congés, rupture, discipline et sanctions, avec six mécanismes proposés et les droits à préserver.
+- [L'erreur doit se corriger, la violation doit se payer](analyse/grille-erreur-vs-regle.md) : six critères de décision, réponse graduée, rescrit, cas concrets, fermeté contre la fraude et indicateurs de preuve.
+- [Corpus converti en Markdown](markdown/README.md) : 61 documents convertis avec `tools/convertir_sources.py`, sans remplacer les originaux. Les PDF sont convertis par page avec `pypdf` ; les HTML et XML par des analyseurs Python. Les conversions sont des aides à la recherche, et le texte d’origine fait foi en cas d’écart.

@@ -179,6 +179,8 @@ Le droit à l’erreur ne doit pas devenir une immunité pour fraude, négligenc
 
 L’article 9 d’ESSOC et l’article L. 8291-3 du Code du travail offrent des précédents de prise de position formelle et opposable. Le rescrit protège la confiance légitime du demandeur sans immunité rétroactive pour une situation déjà irrégulière.
 
+La doctrine détaillée figure dans [L'erreur doit se corriger, la violation doit se payer](grille-erreur-vs-regle.md). Elle distingue réparation, sanction, erreur de bonne foi, négligence, répétition et fraude. Elle s'appuie sur le [droit à l'erreur déjà présenté par l'Urssaf](https://www.urssaf.fr/accueil/droit-a-erreur.html), dont les conditions et exclusions ne sont pas généralisées.
+
 ### Indicateurs
 
 - délai médian et dernier décile de paiement ;

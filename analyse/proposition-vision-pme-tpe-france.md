@@ -2,7 +2,7 @@
 
 ## Projet pour l’élection présidentielle de 2027
 
-Document de travail, non associé à un candidat ou à un parti. Version du 11 décembre 2026.
+Document de travail, non associé à un candidat ou à un parti. Version du 12 décembre 2026.
 
 ## 1. Le projet en une page
 
@@ -381,6 +381,8 @@ Les données seront publiées avec leur méthodologie, leurs limites et les effe
 - [Article 9 de la loi ESSOC](../sources/france/simplification-administrative/loi-2018-727-article-9.md), précédent de rescrit dans plusieurs codes.
 - [Loi n° 2026-403 de simplification de la vie économique](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000054131304/) et [présentation ministérielle](https://www.economie.gouv.fr/actualites/loi-de-simplification-de-la-vie-economique-ce-qui-change-pour-les-entreprises) : Conseil de la simplification, test entreprises, plateforme et lots JEI.
 - [Directive 2003/88/CE sur le temps de travail](https://eur-lex.europa.eu/legal-content/FR/ALL/?uri=CELEX:32003L0088), référence européenne pour les aménagements envisagés.
+- [Comparaison du Code du travail avec les Émirats arabes unis](comparaison-code-travail-emirats.md), contrats, probation, horaires, congés, rupture, discipline et sanctions, avec leurs limites documentaires.
+- [L'erreur doit se corriger, la violation doit se payer](grille-erreur-vs-regle.md), doctrine proposée pour la correction, la proportionnalité et la lutte contre la fraude.
 
 ### Small Business Act et commande publique
 
@@ -403,7 +405,21 @@ Quatre instruments concrets complètent le projet, après vérification de leurs
 
 Les modalités et les indicateurs sont détaillés dans [Quatre propositions concrètes](quatre-propositions-concretes.md).
 
-## 15. Conclusion : une majorité silencieuse, pas un privilège corporatiste
+## 15. Leçons du droit émirati : des parcours simples et des sanctions distinguées
+
+La [comparaison du Code du travail avec les Émirats arabes unis](comparaison-code-travail-emirats.md) conduit à retenir des mécanismes, pas un modèle social. Le droit fédéral émirati comporte des contrats types, des repos et congés, une procédure disciplinaire écrite et des sanctions précises. Il ne constitue pas une absence de régulation.
+
+Trois orientations complètent la simplification française :
+
+1. **Des modèles complets par situation** : contrat, déclarations, rémunération, repos, congés, prévention et rupture sont présentés ensemble, avec les droits acquis et les minima impératifs. Le CDI reste la forme de référence, le repos quotidien de onze heures et les contreparties des heures supplémentaires ne sont pas affaiblis.
+2. **Une procédure et une proportionnalité explicites** : intention, gravité, dommages, répétition, information, formation, coopération et correction sont examinés avant la sanction. La défense écrite, la motivation, les délais et le recours sont systématiques dans les domaines réformés.
+3. **Une correction de bonne foi sans amnistie** : l'erreur spontanément déclarée et effectivement corrigée peut conduire à une remise en conformité sans sanction additionnelle lorsque le droit le permet. Le salaire, la cotisation, la restitution et la sécurité restent dus. La fraude, la dissimulation, la répétition et le danger justifient une réponse ferme.
+
+La grille [L'erreur doit se corriger, la violation doit se payer](grille-erreur-vs-regle.md) distingue erreur matérielle, négligence, répétition, violation délibérée et atteinte grave. Elle n'autorise aucune dérogation aux sanctions obligatoires sans texte et aucune renonciation aux poursuites pénales par simple instruction.
+
+La proposition ne reprend ni la généralisation du contrat à durée déterminée, ni un plafond général de trois mois pour la réparation d'un licenciement, ni une décision ministérielle remplaçant le juge. Elle conserve les droits français et européens tout en rendant leur application plus lisible.
+
+## 16. Conclusion : une majorité silencieuse, pas un privilège corporatiste
 
 Le projet ne propose pas de choisir entre les grandes entreprises et les petites, ni entre les employeurs et les salariés. Il propose de faire fonctionner l’économie réelle : des entreprises capables de produire, d’apprendre, de payer leurs fournisseurs, de tenir leurs engagements et de laisser des droits clairs à ceux qui travaillent.
 
