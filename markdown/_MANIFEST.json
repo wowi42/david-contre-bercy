@@ -344,6 +344,30 @@
     "statut": "ok"
   },
   {
+    "source": "sources/france/donnees-et-guides/17cyber-assistance-24-7.html",
+    "markdown": "markdown/france/donnees-et-guides/17cyber-assistance-24-7.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 4597,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/donnees-et-guides/amf-pea-pme-eti.html",
+    "markdown": "markdown/france/donnees-et-guides/amf-pea-pme-eti.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 26849,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/donnees-et-guides/banque-france-epargne-reglementee-2025.html",
+    "markdown": "markdown/france/donnees-et-guides/banque-france-epargne-reglementee-2025.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 6463,
+    "statut": "ok"
+  },
+  {
     "source": "sources/france/donnees-et-guides/bpifrance-le-lab-complexite-tpe-pme-fevrier-2025.md",
     "markdown": "markdown/france/donnees-et-guides/bpifrance-le-lab-complexite-tpe-pme-fevrier-2025.md",
     "conversion": "copie-markdown",
@@ -368,6 +392,14 @@
     "statut": "ok"
   },
   {
+    "source": "sources/france/donnees-et-guides/cybermalveillance-tpe-pme-2025.pdf",
+    "markdown": "markdown/france/donnees-et-guides/cybermalveillance-tpe-pme-2025.md",
+    "conversion": "pypdf",
+    "pages": 37,
+    "caracteres": 39521,
+    "statut": "ok"
+  },
+  {
     "source": "sources/france/donnees-et-guides/insee-charge-reponse-2023.html",
     "markdown": "markdown/france/donnees-et-guides/insee-charge-reponse-2023.md",
     "conversion": "html-parser",
@@ -389,6 +421,14 @@
     "conversion": "pypdf",
     "pages": 70,
     "caracteres": 183241,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/donnees-et-guides/service-public-pea-pme-eti.html",
+    "markdown": "markdown/france/donnees-et-guides/service-public-pea-pme-eti.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 48270,
     "statut": "ok"
   },
   {

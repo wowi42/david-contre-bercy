@@ -4,7 +4,7 @@ Les originaux sont conservés dans `sources/`. Les fichiers convertis reproduise
 Chaque conversion indique le fichier d’origine et, pour les PDF, les numéros de page.
 Les conversions automatiques sont des aides à la recherche et à la rédaction : le document d’origine fait foi en cas d’écart.
 
-**53 documents convertis.**
+**58 documents convertis.**
 
 | Document Markdown | Origine | Caractères | Statut |
 | --- | --- | ---: | --- |
@@ -51,12 +51,17 @@ Les conversions automatiques sont des aides à la recherche et à la rédaction 
 | [markdown/etats-unis/reglementation/far/far-52.219-9.md](etats-unis/reglementation/far/far-52.219-9.md) | `sources/etats-unis/reglementation/far/far-52.219-9.html` | 63325 | ok |
 | [markdown/etats-unis/reglementation/far/far-partie-19-small-business-programs.md](etats-unis/reglementation/far/far-partie-19-small-business-programs.md) | `sources/etats-unis/reglementation/far/far-partie-19-small-business-programs.html` | 306457 | ok |
 | [markdown/etats-unis/reglementation/far/far-sous-partie-32.9-prompt-payment.md](etats-unis/reglementation/far/far-sous-partie-32.9-prompt-payment.md) | `sources/etats-unis/reglementation/far/far-sous-partie-32.9-prompt-payment.html` | 36692 | ok |
+| [markdown/france/donnees-et-guides/17cyber-assistance-24-7.md](france/donnees-et-guides/17cyber-assistance-24-7.md) | `sources/france/donnees-et-guides/17cyber-assistance-24-7.html` | 4597 | ok |
+| [markdown/france/donnees-et-guides/amf-pea-pme-eti.md](france/donnees-et-guides/amf-pea-pme-eti.md) | `sources/france/donnees-et-guides/amf-pea-pme-eti.html` | 26849 | ok |
+| [markdown/france/donnees-et-guides/banque-france-epargne-reglementee-2025.md](france/donnees-et-guides/banque-france-epargne-reglementee-2025.md) | `sources/france/donnees-et-guides/banque-france-epargne-reglementee-2025.html` | 6463 | ok |
 | [markdown/france/donnees-et-guides/bpifrance-le-lab-complexite-tpe-pme-fevrier-2025.md](france/donnees-et-guides/bpifrance-le-lab-complexite-tpe-pme-fevrier-2025.md) | `sources/france/donnees-et-guides/bpifrance-le-lab-complexite-tpe-pme-fevrier-2025.md` | 3489 | ok |
 | [markdown/france/donnees-et-guides/bpifrance-solitude-dirigeants-pme-2026.md](france/donnees-et-guides/bpifrance-solitude-dirigeants-pme-2026.md) | `sources/france/donnees-et-guides/bpifrance-solitude-dirigeants-pme-2026.md` | 2826 | ok |
 | [markdown/france/donnees-et-guides/commission-rapport-pays-france-2024.md](france/donnees-et-guides/commission-rapport-pays-france-2024.md) | `sources/france/donnees-et-guides/commission-rapport-pays-france-2024.pdf` | 288543 | ok |
+| [markdown/france/donnees-et-guides/cybermalveillance-tpe-pme-2025.md](france/donnees-et-guides/cybermalveillance-tpe-pme-2025.md) | `sources/france/donnees-et-guides/cybermalveillance-tpe-pme-2025.pdf` | 39521 | ok |
 | [markdown/france/donnees-et-guides/insee-charge-reponse-2023.md](france/donnees-et-guides/insee-charge-reponse-2023.md) | `sources/france/donnees-et-guides/insee-charge-reponse-2023.html` | 21720 | ok |
 | [markdown/france/donnees-et-guides/insee-tissu-productif-2023.md](france/donnees-et-guides/insee-tissu-productif-2023.md) | `sources/france/donnees-et-guides/insee-tissu-productif-2023.html` | 46094 | ok |
 | [markdown/france/donnees-et-guides/observatoire-delais-paiement-2024.md](france/donnees-et-guides/observatoire-delais-paiement-2024.md) | `sources/france/donnees-et-guides/observatoire-delais-paiement-2024.pdf` | 183241 | ok |
+| [markdown/france/donnees-et-guides/service-public-pea-pme-eti.md](france/donnees-et-guides/service-public-pea-pme-eti.md) | `sources/france/donnees-et-guides/service-public-pea-pme-eti.html` | 48270 | ok |
 | [markdown/france/legislation/code-commande-publique-edition-2026-12-04-miroir-droit-org.md](france/legislation/code-commande-publique-edition-2026-12-04-miroir-droit-org.md) | `sources/france/legislation/code-commande-publique-edition-2026-12-04-miroir-droit-org.pdf` | 1490444 | ok |
 | [markdown/france/simplification-administrative/crpa-edition-2026-11-23-miroir-droit-org.md](france/simplification-administrative/crpa-edition-2026-11-23-miroir-droit-org.md) | `sources/france/simplification-administrative/crpa-edition-2026-11-23-miroir-droit-org.pdf` | 476125 | ok |
 | [markdown/france/simplification-administrative/loi-2018-727-article-9.md](france/simplification-administrative/loi-2018-727-article-9.md) | `sources/france/simplification-administrative/loi-2018-727-article-9.md` | 14569 | ok |
