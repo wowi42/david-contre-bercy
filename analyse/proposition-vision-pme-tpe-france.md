@@ -297,6 +297,8 @@ Une société de gestion de copropriété composée de quatre employées à 2 00
 
 Cet exemple montre pourquoi une baisse d'impôt ne suffit pas à créer une embauche : il faut d'abord connaître le coût du travail, les charges et le chiffre d'affaires réalisable. Les cotisations financent la protection sociale et ne sont pas confondues avec un pourcentage d'impôt sur le CA. Le scénario, ses hypothèses de statut, ses formules et ses limites sont détaillés dans [Simulation d'une société de gestion de copropriété](simulation-gestion-copropriete.md).
 
+**Variante locale à Nancy** : avec 60 m² de bureaux à 900 € par mois, une CFE illustrative calculée au taux officiel de 29,65 % dans la Métropole du Grand Nancy et 40 000 € d'autres frais, le seuil devient **427 965 € de CA HT par an**. Avec l'annonce de 60 m² à 650 € par mois, il ressort à 424 503 € HT. Les annonces ne sont pas des moyennes de marché et la base locative reste à vérifier.
+
 ## 10. Une France des territoires et des réseaux
 
 La simplification nationale doit être accessible hors des métropoles :

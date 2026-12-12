@@ -10,6 +10,10 @@ Simulation réalisée le 12 décembre 2026 avec l'API publique Mon entreprise de
 
 Le bénéfice calculé est celui de la société après impôt sur les sociétés. Il ne s'agit pas du revenu net du dirigeant ni d'un résultat après distribution ou impôt sur le revenu du foyer.
 
+### 1.1. Variante locale à Nancy
+
+Pour un bureau de 60 m² à Nancy, le scénario central retient **900 € par mois**, une **CFE illustrative de 2 486 €** au taux officiel de 29,65 % dans la Métropole du Grand Nancy et les mêmes 40 000 € de frais généraux. Le CA cible devient **427 965 € HT par an**, contre 424 503 € HT avec l'exemple d'annonce à 650 € par mois. Le détail du loyer, des autres frais et des sources figure à la [section 10](#10-version-locale--bureau-de-60-m²-à-nancy).
+
 ## 2. Hypothèses retenues
 
 La demande ne précise pas les statuts. La simulation principale choisit explicitement :
@@ -156,3 +160,92 @@ Honoraires HT par lot et par mois = CA HT annuel nécessaire / nombre de lots g�
 ```
 
 Le nombre de lots, le montant des honoraires et les prestations réellement facturées doivent ensuite permettre de vérifier la cohérence commerciale du projet.
+
+## 10. Version locale : bureau de 60 m² à Nancy
+
+Cette section ajoute un scénario local au modèle précédent. Elle conserve les mêmes salaires et le même taux réduit d'IS. Elle remplace la CFE générique par le taux officiel de la Métropole du Grand Nancy et ajoute un loyer estimé à partir d'annonces, sans les transformer en moyenne de marché.
+
+### 10.1. Estimation du loyer
+
+Deux exemples publics permettent de borner la réflexion :
+
+| Exemple | Prix mensuel | Prix annuel | Prix par m² et par an | Limite |
+| --- | ---: | ---: | ---: | --- |
+| [Bureau de 60 m² à Nancy](../sources/france/fiscalite/nancy-bureau-60m2-logic-immo.md) | 650 € charges comprises hors taxes, dont 600 € de loyer HT et 50 € de provisions | 7 800 € | 130 € | Une annonce, pas une moyenne |
+| [Bureau de 65 m² à Nancy](../sources/france/fiscalite/nancy-bureau-65m2-leboncoin.md) | 1 315 € charges comprises | 15 780 € | 242,77 € | Une autre annonce, avec d'autres prestations possibles |
+
+Ces prix représentent environ **110 à 243 € par m² et par an** si l'on ajoute aussi [un exemple de 70 m² à 640,84 € trouvé dans les annonces SeLoger](https://www.seloger.com/recherche/location/locaux-professionnels/nancy-54000/saint-pierre-rene-ii-54000/nbh2fr3800). Cette amplitude illustre la variabilité des biens et ne mesure pas un prix moyen de Nancy.
+
+Le scénario central retient **900 € par mois pour 60 m²**, soit **10 800 € par an**. Il ne s'agit pas d'un tarif de marché garanti, mais d'un budget de travail intermédiaire. Le scénario de 650 € utilise l'annonce directement, et celui de 1 200 € teste une marge de prudence supplémentaire.
+
+Les honoraires de bail, le dépôt de garantie, le mobilier et les travaux ne sont pas inclus. Ils doivent être chiffrés séparément avant la signature, notamment pour la trésorerie initiale.
+
+Le loyer est traité comme un coût d'exploitation. Le régime de TVA du bail et la récupération éventuelle de TVA sur le loyer et les autres achats ne sont pas modélisés : ils doivent être vérifiés avec le bailleur et la comptabilité.
+
+### 10.2. CFE à Nancy
+
+Le [taux officiel 2026 de la Métropole du Grand Nancy](../sources/france/fiscalite/taux-cfe-grand-nancy-2026.md) est de **29,65 %** en fiscalité professionnelle unique.
+
+Avec la même base illustrative de 8 000 € :
+
+```text
+CFE : 8 000 € x 29,65 % = 2 372,00 €
+Taxe additionnelle : 8 000 € x 1,12 % = 89,60 €
+Frais de gestion : (2 372 € + 89,60 €) x 1 % = 24,62 €
+Total arrondi : 2 486 €
+```
+
+La base de 8 000 € n'est pas la valeur locative du bureau simulé. Le taux de 29,65 % est documenté, mais l'impôt réel exige l'adresse, les locaux utilisés en N-2 et leur valeur locative. Il ne se calcule pas directement à partir du loyer.
+
+### 10.3. Détail des 40 000 € de frais généraux
+
+Le scénario de 40 000 € de frais généraux n'est plus un simple bloc. Il est illustré par la répartition suivante, à remplacer par les devis et dépenses réelles :
+
+| Poste annuel | Hypothèse de travail |
+| --- | ---: |
+| Logiciels métier, informatique et support | 6 000 € |
+| Comptabilité, paie et conseil juridique | 9 000 € |
+| Assurances et responsabilité civile professionnelle | 3 000 € |
+| Téléphonie et accès internet | 2 400 € |
+| Déplacements et visites de copropriétés | 6 000 € |
+| Fournitures et fonctionnement du bureau | 2 400 € |
+| Frais bancaires et moyens de paiement | 1 200 € |
+| Formation et prévention | 3 000 € |
+| Développement commercial | 3 000 € |
+| Autres dépenses et marge pour imprévus | 4 000 € |
+| **Total** | **40 000 €** |
+
+Cette répartition est une hypothèse de travail, pas un tarif de prestataires ni une moyenne sectorielle. Elle exclut les cotisations déjà comptées dans le coût du personnel et le loyer déjà présenté séparément.
+
+### 10.4. Coût annuel complet du scénario central
+
+| Composante | Montant annuel |
+| --- | ---: |
+| Coût total employeur de l'équipe | 323 284 € |
+| Loyer de 60 m² à 900 € par mois | 10 800 € |
+| CFE illustrative à Nancy | 2 486 € |
+| Autres frais détaillés ci-dessus | 40 000 € |
+| **Coût annuel total** | **376 570 €** |
+
+Le scénario conserve un objectif de bénéfice après IS égal à 10 % du CA HT :
+
+- **CA HT nécessaire : 427 965 € par an**, soit **35 664 € par mois** ;
+- bénéfice avant IS : **51 395 €** ;
+- IS : **8 599 €** ;
+- bénéfice après IS : **42 796 €** ;
+- montant avec TVA à 20 % : **513 558 € TTC**.
+
+Ce scénario est plus utile qu'un calcul du seul coût de personnel, mais il reste une estimation. Il ne tient pas compte des dépenses d'installation, du besoin en fonds de roulement ni de la fiscalité personnelle du dirigeant.
+
+### 10.5. Sensibilité au loyer mensuel
+
+| Loyer mensuel de 60 m² | Coût annuel total | CA HT nécessaire | Bénéfice après IS |
+| --- | ---: | ---: | ---: |
+| 650 €, exemple d'annonce | 373 570 € | **424 503 €** | **42 450 €** |
+| 900 €, scénario central | 376 570 € | **427 965 €** | **42 796 €** |
+| 1 200 €, hypothèse prudente | 380 170 € | **432 119 €** | **43 212 €** |
+| 1 214 €, prix de l'annonce de 65 m² ramené à 60 m² | 380 338 € | **432 313 €** | **43 231 €** |
+
+La formule utilisée reste : coût total annuel + loyer annuel + CFE illustrative + autres frais, puis application du taux réduit de 15 % jusqu'à 42 500 € de bénéfice et de 25 % au-delà.
+
+**Le scénario central recommandé pour la discussion est donc un budget de 60 m² à 900 € par mois et un objectif d'environ 428 000 € de CA HT par an.** Le scénario à 650 € par mois conduit à une cible proche de 424 500 € HT. Il faut ensuite remplacer les hypothèses de loyer, de valeur locative et de frais par les documents réels.
