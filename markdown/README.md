@@ -4,7 +4,7 @@ Les originaux sont conservés dans `sources/`. Les fichiers convertis reproduise
 Chaque conversion indique le fichier d’origine et, pour les PDF, les numéros de page.
 Les conversions automatiques sont des aides à la recherche et à la rédaction : le document d’origine fait foi en cas d’écart.
 
-**84 documents convertis.**
+**90 documents convertis.**
 
 | Document Markdown | Origine | Caractères | Statut |
 | --- | --- | ---: | --- |
@@ -81,13 +81,19 @@ Les conversions automatiques sont des aides à la recherche et à la rédaction 
 | [markdown/france/fiscalite/nancy-bureau-65m2-leboncoin.md](france/fiscalite/nancy-bureau-65m2-leboncoin.md) | `sources/france/fiscalite/nancy-bureau-65m2-leboncoin.md` | 1037 | ok |
 | [markdown/france/fiscalite/service-public-cfe.md](france/fiscalite/service-public-cfe.md) | `sources/france/fiscalite/service-public-cfe.html` | 59973 | ok |
 | [markdown/france/fiscalite/service-public-cotisations-salariales.md](france/fiscalite/service-public-cotisations-salariales.md) | `sources/france/fiscalite/service-public-cotisations-salariales.html` | 9379 | ok |
+| [markdown/france/fiscalite/service-public-cpf.md](france/fiscalite/service-public-cpf.md) | `sources/france/fiscalite/service-public-cpf.html` | 23472 | ok |
+| [markdown/france/fiscalite/service-public-cse.md](france/fiscalite/service-public-cse.md) | `sources/france/fiscalite/service-public-cse.html` | 36102 | ok |
 | [markdown/france/fiscalite/service-public-cvae.md](france/fiscalite/service-public-cvae.md) | `sources/france/fiscalite/service-public-cvae.html` | 27887 | ok |
 | [markdown/france/fiscalite/service-public-dirigeant-sasu.md](france/fiscalite/service-public-dirigeant-sasu.md) | `sources/france/fiscalite/service-public-dirigeant-sasu.html` | 20505 | ok |
+| [markdown/france/fiscalite/service-public-fiche-paie.md](france/fiscalite/service-public-fiche-paie.md) | `sources/france/fiscalite/service-public-fiche-paie.html` | 33320 | ok |
 | [markdown/france/fiscalite/service-public-micro-fiscalite.md](france/fiscalite/service-public-micro-fiscalite.md) | `sources/france/fiscalite/service-public-micro-fiscalite.html` | 60309 | ok |
+| [markdown/france/fiscalite/service-public-reduction-generale.md](france/fiscalite/service-public-reduction-generale.md) | `sources/france/fiscalite/service-public-reduction-generale.md` | 3100 | ok |
+| [markdown/france/fiscalite/service-public-taxe-apprentissage.md](france/fiscalite/service-public-taxe-apprentissage.md) | `sources/france/fiscalite/service-public-taxe-apprentissage.html` | 22049 | ok |
 | [markdown/france/fiscalite/service-public-taxe-salaires.md](france/fiscalite/service-public-taxe-salaires.md) | `sources/france/fiscalite/service-public-taxe-salaires.html` | 21216 | ok |
 | [markdown/france/fiscalite/service-public-tva-regimes.md](france/fiscalite/service-public-tva-regimes.md) | `sources/france/fiscalite/service-public-tva-regimes.html` | 25840 | ok |
 | [markdown/france/fiscalite/taux-cfe-grand-nancy-2026.md](france/fiscalite/taux-cfe-grand-nancy-2026.md) | `sources/france/fiscalite/taux-cfe-grand-nancy-2026.md` | 2014 | ok |
-| [markdown/france/fiscalite/urssaf-simulation-gestion-copropriete-2026.md](france/fiscalite/urssaf-simulation-gestion-copropriete-2026.md) | `sources/france/fiscalite/urssaf-simulation-gestion-copropriete-2026.md` | 6232 | ok |
+| [markdown/france/fiscalite/urssaf-assurance-chomage-ags.md](france/fiscalite/urssaf-assurance-chomage-ags.md) | `sources/france/fiscalite/urssaf-assurance-chomage-ags.md` | 2440 | ok |
+| [markdown/france/fiscalite/urssaf-simulation-gestion-copropriete-2026.md](france/fiscalite/urssaf-simulation-gestion-copropriete-2026.md) | `sources/france/fiscalite/urssaf-simulation-gestion-copropriete-2026.md` | 9589 | ok |
 | [markdown/france/legislation/code-commande-publique-edition-2026-12-04-miroir-droit-org.md](france/legislation/code-commande-publique-edition-2026-12-04-miroir-droit-org.md) | `sources/france/legislation/code-commande-publique-edition-2026-12-04-miroir-droit-org.pdf` | 1490444 | ok |
 | [markdown/france/simplification-administrative/crpa-edition-2026-11-23-miroir-droit-org.md](france/simplification-administrative/crpa-edition-2026-11-23-miroir-droit-org.md) | `sources/france/simplification-administrative/crpa-edition-2026-11-23-miroir-droit-org.pdf` | 476125 | ok |
 | [markdown/france/simplification-administrative/loi-2018-727-article-9.md](france/simplification-administrative/loi-2018-727-article-9.md) | `sources/france/simplification-administrative/loi-2018-727-article-9.md` | 14569 | ok |

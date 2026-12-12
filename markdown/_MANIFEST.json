@@ -584,6 +584,22 @@
     "statut": "ok"
   },
   {
+    "source": "sources/france/fiscalite/service-public-cpf.html",
+    "markdown": "markdown/france/fiscalite/service-public-cpf.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 23472,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/fiscalite/service-public-cse.html",
+    "markdown": "markdown/france/fiscalite/service-public-cse.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 36102,
+    "statut": "ok"
+  },
+  {
     "source": "sources/france/fiscalite/service-public-cvae.html",
     "markdown": "markdown/france/fiscalite/service-public-cvae.md",
     "conversion": "html-parser",
@@ -600,11 +616,35 @@
     "statut": "ok"
   },
   {
+    "source": "sources/france/fiscalite/service-public-fiche-paie.html",
+    "markdown": "markdown/france/fiscalite/service-public-fiche-paie.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 33320,
+    "statut": "ok"
+  },
+  {
     "source": "sources/france/fiscalite/service-public-micro-fiscalite.html",
     "markdown": "markdown/france/fiscalite/service-public-micro-fiscalite.md",
     "conversion": "html-parser",
     "pages": null,
     "caracteres": 60309,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/fiscalite/service-public-reduction-generale.md",
+    "markdown": "markdown/france/fiscalite/service-public-reduction-generale.md",
+    "conversion": "copie-markdown",
+    "pages": null,
+    "caracteres": 3100,
+    "statut": "ok"
+  },
+  {
+    "source": "sources/france/fiscalite/service-public-taxe-apprentissage.html",
+    "markdown": "markdown/france/fiscalite/service-public-taxe-apprentissage.md",
+    "conversion": "html-parser",
+    "pages": null,
+    "caracteres": 22049,
     "statut": "ok"
   },
   {
@@ -632,11 +672,19 @@
     "statut": "ok"
   },
   {
+    "source": "sources/france/fiscalite/urssaf-assurance-chomage-ags.md",
+    "markdown": "markdown/france/fiscalite/urssaf-assurance-chomage-ags.md",
+    "conversion": "copie-markdown",
+    "pages": null,
+    "caracteres": 2440,
+    "statut": "ok"
+  },
+  {
     "source": "sources/france/fiscalite/urssaf-simulation-gestion-copropriete-2026.md",
     "markdown": "markdown/france/fiscalite/urssaf-simulation-gestion-copropriete-2026.md",
     "conversion": "copie-markdown",
     "pages": null,
-    "caracteres": 6232,
+    "caracteres": 9589,
     "statut": "ok"
   },
   {
