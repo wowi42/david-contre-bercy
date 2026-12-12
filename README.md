@@ -21,7 +21,7 @@ Le Small Business Act américain sert de point de comparaison, mais **il n’est
 
 ### 1. Rassembler les lois et les éléments de preuve
 
-Le dépôt rassemble **61 sources** : textes américains, droit français de la commande publique et du travail, CRPA, directives européennes, Accord sur les marchés publics de l’OMC, règles sur les aides d’État, rapports officiels, données Insee/OECP et droit fédéral émirati du travail.
+Le dépôt rassemble **67 sources** : textes américains, droit français de la commande publique et du travail, CRPA, directives européennes, Accord sur les marchés publics de l’OMC, règles sur les aides d’État, rapports officiels, données Insee/OECP et droit fédéral émirati du travail.
 
 Les principales sources sont référencées dans [SOURCES.md](SOURCES.md), avec leur provenance, leur millésime et les documents restant seulement en ligne.
 
@@ -33,11 +33,12 @@ Le sommaire se trouve dans [markdown/README.md](markdown/README.md). Le manifest
 
 ### 3. Produire une proposition politique
 
-Six documents structurent le travail :
+Sept documents structurent le travail :
 
 - [Matrice de transposition du Small Business Act](analyse/matrice-transposition.md) : 23 mécanismes américains comparés aux règles françaises, européennes et OMC, avec les options possibles et les points à vérifier.
 - [La France où il est simple d’entreprendre, d’embaucher et de grandir](analyse/proposition-vision-pme-tpe-france.md) : proposition complète pour 2027, avec mesures, calendrier, gouvernance, discipline budgétaire et indicateurs.
 - [Chiffres sur les dirigeants de TPE/PME](analyse/chiffres-dirigeants-tpe-pme.md) : temps déclaré, complexité ressentie, trésorerie et isolement, avec échantillons et limites d’interprétation.
+- [Ce qui pèse sur les dirigeants et les salariés de PME](analyse/poids-dirigeants-salaries-pme.md) : activité, trésorerie, rémunération, charge, santé, parole et formation, sans confondre les échantillons ni les années.
 - [Quatre propositions concrètes](analyse/quatre-propositions-concretes.md) : Small Business Act, Bouclier Cyber, PEA-PME industriel, paiement à 30 jours et correction de bonne foi.
 - [Comparaison du Code du travail France - Émirats arabes unis](analyse/comparaison-code-travail-emirats.md) : contrats, probation, horaires, congés, rupture, discipline et sanctions, sans copie mécanique du modèle émirati.
 - [L'erreur doit se corriger, la violation doit se payer](analyse/grille-erreur-vs-regle.md) : critères de bonne foi, gravité, répétition, réparation et sanction, avec procédure écrite et recours.
@@ -71,10 +72,11 @@ sources/
   france/                  Commande publique, travail, simplification, données
   emirats/                 Loi, amendements et règlement du travail
   cadre-international/     Directives, PME, aides d’État et OMC
-markdown/                  Conversion des 61 sources en Markdown
+markdown/                  Conversion des 67 sources en Markdown
 analyse/
   matrice-transposition.md
   proposition-vision-pme-tpe-france.md
+  poids-dirigeants-salaries-pme.md
   comparaison-code-travail-emirats.md
   grille-erreur-vs-regle.md
 tools/

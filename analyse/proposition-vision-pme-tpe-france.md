@@ -57,6 +57,20 @@ Les enquêtes permettent de documenter le problème sans le réduire à une impr
 
 Ces chiffres justifient une politique qui agisse sur les formulaires et les textes, mais aussi sur les délais, les interlocuteurs, la trésorerie et la charge mentale. La méthodologie et les limites de chaque enquête sont détaillées dans [Chiffres sur les dirigeants de TPE/PME](chiffres-dirigeants-tpe-pme.md).
 
+### 2.2. Les salariés portent aussi la charge, le revenu et le manque de relais
+
+La priorité patronale ne doit pas masquer celle des salariés. Au quatrième trimestre 2026, le baromètre Bpifrance indique **68 % de dirigeants freinés par la demande insuffisante**, **37 % par une trésorerie difficile** et **32 % par les difficultés de recrutement**. Le recrutement n'est donc pas toujours le premier frein. Les mesures doivent agir sur l'activité et la trésorerie autant que sur la complexité.
+
+Pour les salariés, les sources ajoutées en décembre 2026 montrent :
+
+- un salaire net moyen en EQTP de **2 190 € dans les entreprises de moins de 10 salariés**, contre **2 730 € dans l'ensemble du privé**, en 2024. La structure des emplois explique une grande partie des écarts et ces moyennes ne décrivent pas chaque situation ;
+- **57 %** qui rencontrent souvent ou parfois une charge dépassant le temps disponible et **68 %** des périodes de stress intense au moins de temps en temps ;
+- **51 %** qui ont déjà travaillé alors que leur santé justifiait un arrêt. Parmi ces salariés, la crainte de conséquences sur la rémunération arrive en tête à **31 %** ;
+- **42 %** qui estiment ne pouvoir parler de leur santé mentale que rarement ou jamais sans crainte ;
+- **19 % de salariés formés en moyenne dans les TPE** en 2021, contre 69 % dans les entreprises de 250 salariés et plus.
+
+Ces résultats justifient des relais de remplacement, des horaires et délais réalistes, une parole protégée, une formation accessible et une rémunération conforme aux droits. La simplification ne doit pas déplacer les difficultés vers les salariés. Le détail des enquêtes, des bases de répondants et des limites figure dans [Ce qui pèse sur les dirigeants et les salariés de PME](poids-dirigeants-salaries-pme.md).
+
 ## 3. Un Small Business Act français : une loi-cadre, pas une copie américaine
 
 ### 3.1. Objet de la loi-cadre

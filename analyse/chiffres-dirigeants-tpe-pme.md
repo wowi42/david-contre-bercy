@@ -9,6 +9,8 @@ Cette note rassemble des chiffres publiés par l’Insee, Bpifrance Le Lab, la B
 - les **coûts financiers** liés aux retards de paiement et à certaines procédures ;
 - le **ressenti d’isolement**, qui ne constitue pas une mesure du temps administratif.
 
+Pour une comparaison séparée avec les salariés de PME, voir [Ce qui pèse sur les dirigeants et les salariés de PME](poids-dirigeants-salaries-pme.md) : rémunération, charge de travail, santé, parole et formation.
+
 ## 1. Ce que les chiffres permettent de dire
 
 1. **La complexité est massive** : 82 % des dirigeants de TPE-PME disent rencontrer au moins une démarche compliquée ; 74 % estiment qu’elle leur coûte du temps.
