@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Simulez le coût de vos salariés, les cotisations, les impôts et les reversements publics de votre TPE/PME, entièrement dans votre navigateur." />
+    <meta name="theme-color" content="#163f59" />
+    <title>Où va mon argent ? — Simulateur TPE/PME</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23163f59'/%3E%3Cpath d='M17 16h15c12 0 19 6 19 16s-7 16-19 16H17V16zm12 9v14h4c6 0 9-2 9-7s-3-7-9-7h-4z' fill='%23fff'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <a class="skip-link" href="#resultats">Aller aux résultats</a>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="David contre Bercy — accueil du simulateur">
+        <span class="brand-mark" aria-hidden="true">D<span>/</span>B</span>
+        <span class="brand-copy"><strong>David contre Bercy</strong><small>Les règles, en clair.</small></span>
+      </a>
+      <div class="header-actions">
+        <span class="local-badge"><span class="status-dot" aria-hidden="true"></span>100 % dans votre navigateur</span>
+        <button class="button button-quiet" type="button" data-action="print">Imprimer</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div>
+          <p class="eyebrow">Simulateur TPE/PME · France 2026</p>
+          <h1 id="hero-title">Où va vraiment<br /><span>votre argent&nbsp;?</span></h1>
+        </div>
+        <div class="hero-intro">
+          <p>Du chiffre d’affaires au résultat, visualisez ce qui revient à vos salariés, à la protection sociale, à l’État et aux collectivités.</p>
+          <p class="hero-note"><strong>Un chiffre honnête, pas un total trompeur.</strong> Les dépenses de l’entreprise sont distinguées des sommes simplement collectées pour les salariés et les clients.</p>
+        </div>
+      </section>
+
+      <nav class="section-nav" aria-label="Navigation dans le simulateur">
+        <a href="#resultats">Vue d’ensemble</a>
+        <a href="#salaries">Salariés</a>
+        <a href="#fiscalite">Impôts &amp; TVA</a>
+        <a href="#methodologie">Méthode &amp; sources</a>
+      </nav>
+
+      <div class="workspace">
+        <aside class="input-panel" aria-labelledby="scenario-title">
+          <div class="panel-heading">
+            <div><p class="section-kicker">Vos hypothèses</p><h2 id="scenario-title">Votre scénario</h2></div>
+            <button class="text-button" type="button" data-action="reset">Réinitialiser</button>
+          </div>
+
+          <form id="scenario-form" novalidate>
+            <details class="input-section" open>
+              <summary><span>01</span> Activité et charges</summary>
+              <div class="section-fields">
+                <div class="field field-full">
+                  <label for="company-revenue">Chiffre d’affaires annuel HT</label>
+                  <div class="input-unit"><input id="company-revenue" data-company="revenue" type="number" min="0" step="1000" inputmode="decimal" /><span>€</span></div>
+                </div>
+                <div class="field field-full">
+                  <label for="company-vatRate">Taux de TVA sur les ventes</label>
+                  <div class="select-unit"><select id="company-vatRate" data-company="vatRate"><option value="20">20 % — taux normal</option><option value="10">10 % — taux intermédiaire</option><option value="5.5">5,5 % — taux réduit</option><option value="2.1">2,1 % — taux particulier</option><option value="0">0 % — non facturée</option></select></div>
+                </div>
+                <div class="field field-full">
+                  <label for="company-purchases">Achats annuels HT</label>
+                  <div class="input-unit"><input id="company-purchases" data-company="purchases" type="number" min="0" step="500" inputmode="decimal" /><span>€</span></div>
+                </div>
+                <div class="field">
+                  <label for="company-purchasesVatRate">TVA sur achats</label>
+                  <div class="select-unit"><select id="company-purchasesVatRate" data-company="purchasesVatRate"><option value="20">20 %</option><option value="10">10 %</option><option value="5.5">5,5 %</option><option value="2.1">2,1 %</option><option value="0">0 %</option></select></div>
+                </div>
+                <div class="field">
+                  <label for="company-vatRecoveryRate">Part récupérable</label>
+                  <div class="input-unit"><input id="company-vatRecoveryRate" data-company="vatRecoveryRate" type="number" min="0" max="100" step="1" inputmode="decimal" /><span>%</span></div>
+                </div>
+                <div class="field field-full">
+                  <label for="company-otherExpenses">Autres charges déductibles</label>
+                  <div class="input-unit"><input id="company-otherExpenses" data-company="otherExpenses" type="number" min="0" step="500" inputmode="decimal" /><span>€</span></div>
+                  <small>Loyers, honoraires, amortissements, assurances…</small>
+                </div>
+              </div>
+            </details>
+
+            <details class="input-section" open>
+              <summary><span>02</span> Votre équipe</summary>
+              <div class="section-fields">
+                <div id="employee-list" class="employee-list field-full"></div>
+                <button class="button button-add field-full" type="button" data-action="add-employee"><span aria-hidden="true">+</span> Ajouter un salarié</button>
+              </div>
+            </details>
+
+            <details class="input-section">
+              <summary><span>03</span> Paramètres employeur</summary>
+              <div class="section-fields">
+                <div class="field field-full">
+                  <label for="company-employeeThreshold">Effectif de référence</label>
+                  <div class="select-unit"><select id="company-employeeThreshold" data-company="employeeThreshold"><option value="moins de 5">Moins de 5 salariés</option><option value="moins de 11">De 5 à 10 salariés</option><option value="moins de 20">De 11 à 19 salariés</option><option value="moins de 50">De 20 à 49 salariés</option><option value="moins de 150">De 50 à 149 salariés</option><option value="moins de 250">De 150 à 249 salariés</option><option value="plus de 250">250 salariés et plus</option></select></div>
+                  <small>Ce choix modifie certaines cotisations et allègements.</small>
+                </div>
+                <div class="field">
+                  <label for="company-atmpRate">Taux AT/MP</label>
+                  <div class="input-unit"><input id="company-atmpRate" data-company="atmpRate" type="number" min="0" max="100" step="0.01" inputmode="decimal" /><span>%</span></div>
+                  <small>2,08 % : moyenne 2026</small>
+                </div>
+                <div class="field">
+                  <label for="company-mobilityRate">Versement mobilité</label>
+                  <div class="input-unit"><input id="company-mobilityRate" data-company="mobilityRate" type="number" min="0" max="100" step="0.01" inputmode="decimal" /><span>%</span></div>
+                </div>
+                <div class="field field-full">
+                  <label for="company-salaryTaxRatio">Rapport d’assujettissement à la taxe sur les salaires</label>
+                  <div class="input-unit"><input id="company-salaryTaxRatio" data-company="salaryTaxRatio" type="number" min="0" max="100" step="1" inputmode="decimal" /><span>%</span></div>
+                  <small>0 % si l’activité est entièrement soumise à TVA. À renseigner sinon selon votre situation.</small>
+                </div>
+              </div>
+            </details>
+
+            <details class="input-section">
+              <summary><span>04</span> Impôts et ajustements</summary>
+              <div class="section-fields">
+                <label class="check-field field-full"><input data-company="reducedIs" type="checkbox" /><span><strong>Taux réduit d’IS PME</strong><small>Capital libéré et détention par des personnes physiques conformes.</small></span></label>
+                <label class="check-field field-full"><input data-company="cfeExempt" type="checkbox" /><span><strong>Exonération de CFE</strong><small>Par exemple l’année de création, sous conditions.</small></span></label>
+                <div class="field">
+                  <label for="company-cfeBase">Base CFE</label>
+                  <div class="input-unit"><input id="company-cfeBase" data-company="cfeBase" type="number" min="0" step="100" inputmode="decimal" /><span>€</span></div>
+                </div>
+                <div class="field">
+                  <label for="company-cfeRate">Taux communal CFE</label>
+                  <div class="input-unit"><input id="company-cfeRate" data-company="cfeRate" type="number" min="0" max="100" step="0.1" inputmode="decimal" /><span>%</span></div>
+                </div>
+                <div class="field field-full">
+                  <label for="company-cvaeValueAdded">Valeur ajoutée taxable CVAE</label>
+                  <div class="input-unit"><input id="company-cvaeValueAdded" data-company="cvaeValueAdded" type="number" min="0" step="500" inputmode="decimal" /><span>€</span></div>
+                  <small>Utile uniquement au-delà de 500 000 € de CA. La CVAE est nulle en dessous.</small>
+                </div>
+                <div class="field field-full">
+                  <label for="company-otherTaxes">Autres impôts et taxes déductibles</label>
+                  <div class="input-unit"><input id="company-otherTaxes" data-company="otherTaxes" type="number" min="0" step="100" inputmode="decimal" /><span>€</span></div>
+                </div>
+                <div class="field field-full">
+                  <label for="company-fiscalReintegrations">Réintégrations fiscales</label>
+                  <div class="input-unit"><input id="company-fiscalReintegrations" data-company="fiscalReintegrations" type="number" min="0" step="100" inputmode="decimal" /><span>€</span></div>
+                  <small>Charges comptabilisées mais non déductibles fiscalement.</small>
+                </div>
+              </div>
+            </details>
+          </form>
+
+          <div class="scenario-actions">
+            <button class="button button-primary" type="button" data-action="save">Sauvegarder ici</button>
+            <button class="button button-secondary" type="button" data-action="load">Restaurer</button>
+            <button class="button button-secondary" type="button" data-action="export">Exporter</button>
+            <button class="button button-secondary" type="button" data-action="import">Importer</button>
+            <input id="import-file" type="file" accept="application/json,.json" hidden />
+          </div>
+          <p class="privacy-note">Aucune transmission réseau. La sauvegarde reste sur cet appareil, uniquement lorsque vous cliquez sur « Sauvegarder ici ».</p>
+        </aside>
+
+        <div class="results-panel" id="resultats">
+          <div id="summary-results"></div>
+          <div id="distribution-results"></div>
+          <div id="payroll-results"></div>
+          <div id="fiscal-results"></div>
+
+          <section class="method-section" id="methodologie" aria-labelledby="method-title">
+            <p class="section-kicker">Comprendre les chiffres</p>
+            <h2 id="method-title">Méthode, sources et limites</h2>
+            <div class="method-grid">
+              <details open>
+                <summary>Les trois totaux ne mesurent pas la même chose</summary>
+                <dl class="definition-list">
+                  <div><dt>Charges et impôts propres</dt><dd>Cotisations patronales, IS, CFE, CVAE, taxe sur les salaires, autres taxes et TVA non récupérable.</dd></div>
+                  <div><dt>Sommes collectées pour des tiers</dt><dd>Cotisations salariales et prélèvement à la source retenus sur les salaires, plus la TVA nette collectée sur les ventes.</dd></div>
+                  <div><dt>Total reversé</dt><dd>Reversements directs estimés de l’entreprise aux organismes publics et sociaux. La TVA non récupérable, payée aux fournisseurs, reste dans les charges propres mais pas dans ce total.</dd></div>
+                </dl>
+              </details>
+              <details>
+                <summary>Moteur de calcul et millésime</summary>
+                <p>Cotisations et IS calculés localement avec <strong>Publicodes 1.10.4 et le modèle open source de mon-entreprise.urssaf.fr</strong>. Instantané du commit 001ed3f du 11 décembre 2026, vérifié contre l’API publique le 13 décembre 2026.</p>
+                <ul class="source-links">
+                  <li><a href="https://mon-entreprise.urssaf.fr/simulateurs/salaire-brut-net" target="_blank" rel="noreferrer">Simulateur salarié de l’Urssaf</a></li>
+                  <li><a href="https://mon-entreprise.urssaf.fr/d%C3%A9veloppeur/biblioth%C3%A8que-de-calcul" target="_blank" rel="noreferrer">Documentation du moteur de calcul</a></li>
+                  <li><a href="https://github.com/betagouv/mon-entreprise" target="_blank" rel="noreferrer">Code source du modèle</a></li>
+                </ul>
+              </details>
+              <details>
+                <summary>Règles fiscales utilisées</summary>
+                <ul class="source-links">
+                  <li>IS : 15 % jusqu’à 42 500 € sous conditions, puis 25 %. <a href="https://www.impots.gouv.fr/international-professionnel/impot-sur-les-societes" target="_blank" rel="noreferrer">Source impots.gouv.fr</a></li>
+                  <li>CFE : base × taux communal, taxe additionnelle de 1,12 % et frais de gestion de 1 %. <a href="https://entreprendre.service-public.fr/vosdroits/F23547" target="_blank" rel="noreferrer">Source Service-public</a></li>
+                  <li>CVAE : barème 2026, taux arrondi au centième et valeur ajoutée taxable saisie. <a href="https://bofip.impots.gouv.fr/bofip/839-PGP.html/identifiant=BOI-CVAE-LIQ-10-20251119" target="_blank" rel="noreferrer">Source BOFiP</a></li>
+                  <li>Taxe sur les salaires : barème progressif, rapport d’assujettissement, franchise et décote. <a href="https://entreprendre.service-public.fr/vosdroits/F22576" target="_blank" rel="noreferrer">Source Service-public</a></li>
+                  <li>TVA : montant collecté moins montant récupérable, présenté séparément du résultat. <a href="https://entreprendre.service-public.fr/vosdroits/F23566" target="_blank" rel="noreferrer">Source Service-public</a></li>
+                </ul>
+              </details>
+              <details>
+                <summary>Ce que le simulateur ne prétend pas faire</summary>
+                <p>Les résultats sont des <strong>estimations annuelles indicatives</strong>, pas des fiches de paie, une liasse fiscale ou un calendrier de trésorerie.</p>
+                <p>Sont notamment exclus : conventions collectives détaillées, régimes ultramarins et Alsace-Moselle, aides spécifiques, apprentissage et stages, heures supplémentaires, avantages en nature, crédits d’impôt, déficits antérieurs, rémunération et dividendes du dirigeant, et impôt sur le revenu du foyer.</p>
+                <p>La CVAE nécessite votre valeur ajoutée taxable. Le CFE réel dépend de votre commune et de vos exonérations. Faites valider les décisions importantes par votre expert-comptable.</p>
+              </details>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <span>David contre Bercy · Outil pédagogique pour les TPE/PME</span>
+      <span>Aucun compte. Aucun traceur. Vos données restent chez vous.</span>
+    </footer>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -172,6 +172,8 @@ Ces ressources dynamiques sont référencées mais non archivées :
 - [SAM.gov](https://sam.gov/), enregistrement des entreprises et avis de marchés fédéraux.
 - [Bureau of the Census  :  NAICS](https://www.census.gov/naics/), nomenclature sectorielle utilisée pour les seuils de taille.
 - [Acquisition.gov  :  FAR Overhaul](https://www.acquisition.gov/far-overhaul), guides et déviations publiés par les agences.
+- [Urssaf, simulateur de revenus pour salarié](https://mon-entreprise.urssaf.fr/simulateurs/salaire-brut-net), référence de comparaison pour le coût employeur, le brut et le net.
+- [Urssaf, bibliothèque JavaScript de calcul](https://mon-entreprise.urssaf.fr/d%C3%A9veloppeur/biblioth%C3%A8que-de-calcul) et [modèle open source](https://github.com/betagouv/mon-entreprise), utilisés localement par le simulateur TPE/PME dans `simulateur/`, avec Publicodes 1.10.4 et un instantané du modèle au commit `001ed3f` vérifié le 13 décembre 2026.
 
 ## 8. Limites de l’archivage
 

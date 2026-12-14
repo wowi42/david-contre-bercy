@@ -8,6 +8,33 @@ Il part d’un constat simple : les petites structures ne sont pas des grandes e
 
 Le projet cherche donc une voie précise : **rendre la règle publique plus simple sans réduire le système social, sans affaiblir les salariés, la concurrence, la santé et la sécurité, ni les finances publiques.** Les droits sociaux et le financement de la protection sociale ne sont pas des variables d’ajustement. Les tricheurs doivent restituer ce qu’ils ont indûment obtenu et être sanctionnés sur la base de preuves, avec une procédure contradictoire et un recours.
 
+## Simulateur TPE/PME : où va votre argent ?
+
+Le dossier [`simulateur/`](simulateur/) contient une application JavaScript qui calcule, du point de vue du dirigeant :
+
+- le coût de chaque salarié, son net et le détail des cotisations ;
+- les charges et impôts propres à l’entreprise, les sommes collectées pour des tiers et le total des reversements publics et sociaux ;
+- la répartition du chiffre d’affaires, le compte de résultat simplifié, l’IS, la TVA, la CFE, la CVAE et la taxe sur les salaires.
+
+Les calculs utilisent **Publicodes 1.10.4 et un instantané du modèle open source de l’Urssaf au 13 décembre 2026** (commit source `001ed3f`), avec les règles 2026. Tout fonctionne dans le navigateur, sans serveur de calcul ni transmission des données. La sauvegarde locale est facultative ; les scénarios peuvent aussi être importés et exportés en JSON.
+
+Node.js LTS est nécessaire pour le développement et la construction :
+
+```sh
+cd simulateur
+npm install
+npm run dev
+```
+
+Pour produire et prévisualiser l’application statique :
+
+```sh
+npm run build
+npm run preview
+```
+
+Le résultat est généré dans `simulateur/dist/`. Il s’agit d’un outil pédagogique indicatif, pas d’un logiciel de paie ou d’une liasse fiscale. Le périmètre et les sources sont détaillés dans l’application.
+
 ## Une vision en quatre transformations
 
 1. **La proportionnalité** : chaque norme doit être évaluée selon son objectif, son coût pour les petites structures et les solutions moins contraignantes permettant d’atteindre le même but.
@@ -84,6 +111,11 @@ analyse/
   simulation-gestion-copropriete.md
   comparaison-code-travail-emirats.md
   grille-erreur-vs-regle.md
+simulateur/                Application JavaScript autonome dans le navigateur
+  index.html
+  src/
+  public/
+  package.json
 tools/
   convertir_sources.py
   requirements.txt
