@@ -4,9 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Simulez le coût de vos salariés, les cotisations, les impôts et les reversements publics de votre TPE/PME, entièrement dans votre navigateur." />
-    <meta name="theme-color" content="#163f59" />
+    <meta name="theme-color" content="#000000" />
     <title>Où va mon argent ? — Simulateur TPE/PME</title>
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23163f59'/%3E%3Cpath d='M17 16h15c12 0 19 6 19 16s-7 16-19 16H17V16zm12 9v14h4c6 0 9-2 9-7s-3-7-9-7h-4z' fill='%23fff'/%3E%3C/svg%3E" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23F1D13F'/%3E%3Cpath d='M17 16h15c12 0 19 6 19 16s-7 16-19 16H17V16zm12 9v14h4c6 0 9-2 9-7s-3-7-9-7h-4z' fill='%23000'/%3E%3C/svg%3E" />
   </head>
   <body>
     <a class="skip-link" href="#resultats">Aller aux résultats</a>
@@ -17,6 +17,7 @@
       </a>
       <div class="header-actions">
         <span class="local-badge"><span class="status-dot" aria-hidden="true"></span>100 % dans votre navigateur</span>
+        <button class="button button-quiet" type="button" data-action="share" title="Copier un lien contenant tous les paramètres du scénario">Partager</button>
         <button class="button button-quiet" type="button" data-action="print">Imprimer</button>
       </div>
     </header>
@@ -24,13 +25,35 @@
     <main>
       <section class="hero" aria-labelledby="hero-title">
         <div>
-          <p class="eyebrow">Simulateur TPE/PME · France 2026</p>
+          <p class="eyebrow" id="model-eyebrow">Simulateur TPE/PME · France 2026</p>
           <h1 id="hero-title">Où va vraiment<br /><span>votre argent&nbsp;?</span></h1>
         </div>
         <div class="hero-intro">
-          <p>Du chiffre d’affaires au résultat, visualisez ce qui revient à vos salariés, à la protection sociale, à l’État et aux collectivités.</p>
-          <p class="hero-note"><strong>Un chiffre honnête, pas un total trompeur.</strong> Les dépenses de l’entreprise sont distinguées des sommes simplement collectées pour les salariés et les clients.</p>
+          <p id="hero-description">Du chiffre d’affaires au résultat, visualisez ce qui revient à vos salariés, à la protection sociale, à l’État et aux collectivités.</p>
+          <p class="hero-note" id="hero-note"><strong>Un chiffre honnête, pas un total trompeur.</strong> Les dépenses de l’entreprise sont distinguées des sommes simplement collectées pour les salariés et les clients.</p>
         </div>
+      </section>
+
+      <section class="model-separation" aria-labelledby="model-separation-title">
+        <div class="model-separation-heading">
+          <p class="section-kicker" id="model-separation-title">Deux modèles indépendants</p>
+          <p>Le même scénario d’entreprise, deux calculs clairement séparés.</p>
+        </div>
+        <div class="model-switch" aria-label="Choisir le modèle de calcul">
+          <button class="model-button is-active" type="button" data-action="set-model" data-model="current" aria-pressed="true">
+            <span class="model-number">01</span>
+            <span><strong>Situation actuelle</strong><small>Droit 2026 · règles Urssaf</small></span>
+          </button>
+          <button class="model-button" type="button" data-action="set-model" data-model="project" aria-pressed="false">
+            <span class="model-number">02</span>
+            <span><strong>Avec le projet</strong><small>Bascule achevée · hypothèses paramétriques</small></span>
+          </button>
+        </div>
+      </section>
+
+      <section class="project-banner" id="project-banner" aria-label="Avertissement sur le modèle du projet" hidden>
+        <strong>Modèle du projet, distinct du droit actuel.</strong>
+        <span>Illustration en euros constants, à bascule achevée, sans dividende de croissance. Les conventions et paramètres manquants sont visibles dans le formulaire et la méthode.</span>
       </section>
 
       <nav class="section-nav" aria-label="Navigation dans le simulateur">
@@ -87,7 +110,7 @@
               </div>
             </details>
 
-            <details class="input-section">
+            <details class="input-section" open>
               <summary><span>03</span> Paramètres employeur</summary>
               <div class="section-fields">
                 <div class="field field-full">
@@ -112,7 +135,7 @@
               </div>
             </details>
 
-            <details class="input-section">
+            <details class="input-section" open>
               <summary><span>04</span> Impôts et ajustements</summary>
               <div class="section-fields">
                 <label class="check-field field-full"><input data-company="reducedIs" type="checkbox" /><span><strong>Taux réduit d’IS PME</strong><small>Capital libéré et détention par des personnes physiques conformes.</small></span></label>
@@ -141,6 +164,34 @@
                 </div>
               </div>
             </details>
+
+            <details class="input-section project-inputs" id="project-inputs" open hidden>
+              <summary><span>05</span> Hypothèses du projet</summary>
+              <div class="section-fields">
+                <p class="project-input-note field-full">Les salaires et paramètres ci-dessus décrivent toujours votre <strong>situation actuelle</strong>. Ils servent de point de départ au modèle du projet.</p>
+                <div class="field">
+                  <label for="project-csgRate">CSG unique</label>
+                  <div class="input-unit"><input id="project-csgRate" data-project="csgRate" type="number" min="0" max="100" step="0.1" inputmode="decimal" /><span>%</span></div>
+                  <small>Hypothèse de la note : environ 21,5 %.</small>
+                </div>
+                <div class="field">
+                  <label for="project-monthlyExemption">Socle exonéré / mois</label>
+                  <div class="input-unit"><input id="project-monthlyExemption" data-project="monthlyExemption" type="number" min="0" step="50" inputmode="decimal" /><span>€</span></div>
+                  <small>Par personne, appliqué ici au brut mensuel.</small>
+                </div>
+                <div class="field field-full">
+                  <label for="project-grossPassThrough">Marge patronale affectée au brut</label>
+                  <div class="input-unit"><input id="project-grossPassThrough" data-project="grossPassThrough" type="number" min="0" max="100" step="5" inputmode="decimal" /><span>%</span></div>
+                  <small>90 % dans la note. Il ne s’agit pas d’une baisse uniforme du coût employeur.</small>
+                </div>
+                <label class="check-field field-full"><input data-project="localIsEnabled" type="checkbox" /><span><strong>Paramétrer la part locale d’IS</strong><small>Inactive par défaut : la note ne fournit pas son barème. Sans activation, le résultat reste affiché avant cette part.</small></span></label>
+                <div class="field field-full">
+                  <label for="project-localIsRate">Taux de part locale d’IS sur le bénéfice</label>
+                  <div class="input-unit"><input id="project-localIsRate" data-project="localIsRate" type="number" min="0" max="100" step="0.1" inputmode="decimal" /><span>%</span></div>
+                  <small>Hypothèse utilisateur, sans valeur nationale préremplie.</small>
+                </div>
+              </div>
+            </details>
           </form>
 
           <div class="scenario-actions">
@@ -150,7 +201,7 @@
             <button class="button button-secondary" type="button" data-action="import">Importer</button>
             <input id="import-file" type="file" accept="application/json,.json" hidden />
           </div>
-          <p class="privacy-note">Aucune transmission réseau. La sauvegarde reste sur cet appareil, uniquement lorsque vous cliquez sur « Sauvegarder ici ».</p>
+          <p class="privacy-note">Aucun calcul réseau. Les paramètres sont inscrits dans le fragment de l’URL, qui n’est pas envoyé au serveur. Partager le lien rend aussi ses montants visibles au destinataire. La sauvegarde locale reste facultative.</p>
         </aside>
 
         <div class="results-panel" id="resultats">
@@ -162,7 +213,7 @@
           <section class="method-section" id="methodologie" aria-labelledby="method-title">
             <p class="section-kicker">Comprendre les chiffres</p>
             <h2 id="method-title">Méthode, sources et limites</h2>
-            <div class="method-grid">
+            <div class="method-grid" id="current-method">
               <details open>
                 <summary>Les trois totaux ne mesurent pas la même chose</summary>
                 <dl class="definition-list">
@@ -195,6 +246,38 @@
                 <p>Les résultats sont des <strong>estimations annuelles indicatives</strong>, pas des fiches de paie, une liasse fiscale ou un calendrier de trésorerie.</p>
                 <p>Sont notamment exclus : conventions collectives détaillées, régimes ultramarins et Alsace-Moselle, aides spécifiques, apprentissage et stages, heures supplémentaires, avantages en nature, crédits d’impôt, déficits antérieurs, rémunération et dividendes du dirigeant, et impôt sur le revenu du foyer.</p>
                 <p>La CVAE nécessite votre valeur ajoutée taxable. Le CFE réel dépend de votre commune et de vos exonérations. Faites valider les décisions importantes par votre expert-comptable.</p>
+              </details>
+            </div>
+            <div class="method-grid" id="project-method" hidden>
+              <details open>
+                <summary>Un modèle indépendant, pas du droit en vigueur</summary>
+                <p>La situation actuelle utilise exclusivement les règles 2026 du simulateur. Le modèle du projet part de ces résultats, puis applique les hypothèses de <strong>Stabiliser, produire, partager</strong> dans un calcul séparé.</p>
+                <p>Source : note de politique économique de décembre 2026, pages 5 à 9. Maquette paramétrique, à bascule achevée, sans calendrier de transition ni inflation.</p>
+              </details>
+              <details open>
+                <summary>Brut, retraite et CSG du projet</summary>
+                <p>Les taux implicites des cotisations retraite actuelles sont conservés et appliqués au brut revalorisé. La CSG actuelle est remplacée par une CSG unique au taux réglable de 21,5 %, sur la part du brut mensuel dépassant 1 000 €.</p>
+                <p>La hausse du brut correspond à 90 % de la marge patronale dégagée, ajustée des cotisations retraite supplémentaires. Avec les montants de la note, cette mécanique retrouve environ 3 869 € de brut et 2 815 € de net avant impôt pour l’exemple du salarié moyen.</p>
+              </details>
+              <details>
+                <summary>Convention sur les autres cotisations</summary>
+                <p>Faute de liste exhaustive dans la note, toutes les lignes actuelles autres que la retraite et la CSG sont traitées comme basculées, et les allègements actuels ne sont pas reconduits. Cette convention de calcul ne signifie pas que les prestations correspondantes sont supprimées.</p>
+                <p>Le chômage, la santé, la prévoyance, les accidents du travail et les autres contributions devront faire l’objet d’une liste explicite avant tout usage normatif ou paie réelle.</p>
+              </details>
+              <details>
+                <summary>Fiscalité de l’entreprise</summary>
+                <p>La CFE et la CVAE sont mises à zéro. L’IS national est recalculé avec les règles actuelles sur le résultat du projet. La part locale d’IS reste inactive tant que vous ne renseignez pas un taux : le résultat est alors affiché avant cette part.</p>
+                <p>La TVA, la taxe sur les salaires et les autres taxes saisies sont conservées faute de table de correspondance détaillée avec les neuf impôts du programme.</p>
+              </details>
+              <details>
+                <summary>Ce qui reste hors du modèle</summary>
+                <p>Aucun dividende de croissance, effet sur l’emploi, prix de l’électricité ou variation du chiffre d’affaires n’est ajouté. Le nouvel impôt sur le revenu, les prestations du foyer, la taxe sur le terrain et les successions sont également exclus.</p>
+                <p>Si un taux de prélèvement à la source est saisi, il est appliqué au net avant impôt par convention. Cette maquette ne produit ni fiche de paie ni liasse fiscale.</p>
+              </details>
+              <details>
+                <summary>Données et paramètres</summary>
+                <p>Les calculs restent dans le navigateur. Tous les paramètres sont contenus dans le lien de partage ; les hypothèses du projet sont aussi enregistrées avec le scénario lorsque vous cliquez sur « Sauvegarder ici » ou « Exporter ».</p>
+                <p>Le changement de vue ne modifie jamais les valeurs de votre situation actuelle.</p>
               </details>
             </div>
           </section>

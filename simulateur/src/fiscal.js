@@ -61,17 +61,17 @@ export function calculateSimulation(state) {
   const totalRemitted = directOwnRemittances + thirdPartyRemittances
 
   const cashDistribution = [
-    { id: 'purchases', label: 'Achats et TVA non récupérable', amount: purchasesCost, color: '#b8b2a7' },
-    { id: 'other-expenses', label: 'Autres charges', amount: company.otherExpenses, color: '#d5cfc3' },
-    { id: 'net-employees', label: 'Net versé aux salariés', amount: payroll.netAfterTaxAnnual, color: '#167d72' },
-    { id: 'employee-contributions', label: 'Cotisations salariales', amount: payroll.employeeContributionsAnnual, color: '#efb366' },
-    { id: 'pas', label: 'Prélèvement à la source', amount: payroll.pasAnnual, color: '#d99a4e' },
-    { id: 'employer-contributions', label: 'Cotisations patronales', amount: payroll.employerContributionsAnnual, color: '#e4744f' },
-    { id: 'salary-tax', label: 'Taxe sur les salaires', amount: payroll.salaryTaxAnnual, color: '#c75c47' },
-    { id: 'other-employee-costs', label: 'Frais annexes liés aux salariés', amount: payroll.otherCostsAnnual, color: '#8d9b92' },
-    { id: 'local-taxes', label: 'CFE, CVAE et autres taxes', amount: cfeTotal + cvae + company.otherTaxes, color: '#7764a7' },
-    { id: 'corporate-tax', label: 'Impôt sur les sociétés', amount: corporateTax, color: '#a14978' },
-    { id: 'result', label: 'Résultat après IS', amount: afterTaxResult, color: afterTaxResult >= 0 ? '#163f59' : '#bf3b3b' },
+    { id: 'purchases', label: 'Achats et TVA non récupérable', amount: purchasesCost, color: '#fdf4df' },
+    { id: 'other-expenses', label: 'Autres charges', amount: company.otherExpenses, color: '#f7b7c4' },
+    { id: 'net-employees', label: 'Net versé aux salariés', amount: payroll.netAfterTaxAnnual, color: '#1c7768' },
+    { id: 'employee-contributions', label: 'Cotisations salariales', amount: payroll.employeeContributionsAnnual, color: '#f7b7c4' },
+    { id: 'pas', label: 'Prélèvement à la source', amount: payroll.pasAnnual, color: '#F1D13F' },
+    { id: 'employer-contributions', label: 'Cotisations patronales', amount: payroll.employerContributionsAnnual, color: '#e83f13' },
+    { id: 'salary-tax', label: 'Taxe sur les salaires', amount: payroll.salaryTaxAnnual, color: '#3c3cef' },
+    { id: 'other-employee-costs', label: 'Frais annexes liés aux salariés', amount: payroll.otherCostsAnnual, color: '#48bef9' },
+    { id: 'local-taxes', label: 'CFE, CVAE et autres taxes', amount: cfeTotal + cvae + company.otherTaxes, color: '#48bef9' },
+    { id: 'corporate-tax', label: 'Impôt sur les sociétés', amount: corporateTax, color: '#3c3cef' },
+    { id: 'result', label: 'Résultat après IS', amount: afterTaxResult, color: afterTaxResult >= 0 ? '#0F1822' : '#e83f13' },
   ]
 
   const publicRows = [

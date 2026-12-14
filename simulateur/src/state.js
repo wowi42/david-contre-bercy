@@ -1,11 +1,12 @@
 export const STORAGE_KEY = 'david-contre-bercy-simulation-v1'
-export const SCENARIO_VERSION = 1
+export const SCENARIO_VERSION = 2
 
 let nextEmployeeId = 4
 
 export function createEmployee(overrides = {}) {
+  const id = overrides.id ?? `salarie-${nextEmployeeId++}`
   return {
-    id: `salarie-${nextEmployeeId++}`,
+    id,
     label: 'Nouveau salarié',
     grossMonthly: 3000,
     months: 12,
@@ -15,6 +16,16 @@ export function createEmployee(overrides = {}) {
     pasRate: 0,
     otherMonthlyCost: 0,
     ...overrides,
+  }
+}
+
+function createDefaultProject() {
+  return {
+    csgRate: 21.5,
+    monthlyExemption: 1000,
+    grossPassThrough: 90,
+    localIsEnabled: false,
+    localIsRate: 0,
   }
 }
 
@@ -45,6 +56,7 @@ export function createDefaultState() {
       createEmployee({ id: 'salarie-2', label: 'Salarié B', grossMonthly: 3000 }),
       createEmployee({ id: 'salarie-3', label: 'Salarié C', grossMonthly: 4000, cadre: true }),
     ],
+    project: createDefaultProject(),
   }
 }
 
@@ -60,6 +72,7 @@ function booleanValue(value, fallback = false) {
 export function normalizeState(input) {
   const fallback = createDefaultState()
   const company = input && typeof input.company === 'object' ? input.company : {}
+  const project = input && typeof input.project === 'object' ? input.project : {}
   const employees = Array.isArray(input?.employees) ? input.employees : fallback.employees
   const allowedThresholds = new Set([
     'moins de 5',
@@ -91,14 +104,13 @@ export function normalizeState(input) {
       salaryTaxRatio: finiteNumber(company.salaryTaxRatio, 0, 0, 100),
       employeeThreshold: allowedThresholds.has(company.employeeThreshold)
         ? company.employeeThreshold
-        : 'moins de 5',
+        : fallback.company.employeeThreshold,
       atmpRate: finiteNumber(company.atmpRate, 2.08, 0, 100),
       mobilityRate: finiteNumber(company.mobilityRate, 0, 0, 100),
     },
     employees: employees.slice(0, 100).map((employee, index) => {
       let id = typeof employee?.id === 'string' && employee.id ? employee.id : `salarie-import-${index + 1}`
       while (seenIds.has(id)) id = `${id}-${index + 1}`
-      seenIds.add(id)
       return {
         id,
         label: String(employee?.label || `Salarié ${index + 1}`).slice(0, 80),
@@ -111,6 +123,13 @@ export function normalizeState(input) {
         otherMonthlyCost: finiteNumber(employee?.otherMonthlyCost, 0, 0, 1e7),
       }
     }),
+    project: {
+      csgRate: finiteNumber(project.csgRate, fallback.project.csgRate, 0, 100),
+      monthlyExemption: finiteNumber(project.monthlyExemption, fallback.project.monthlyExemption, 0, 1e6),
+      grossPassThrough: finiteNumber(project.grossPassThrough, fallback.project.grossPassThrough, 0, 100),
+      localIsEnabled: booleanValue(project.localIsEnabled),
+      localIsRate: finiteNumber(project.localIsRate, fallback.project.localIsRate, 0, 100),
+    },
   }
 }
 

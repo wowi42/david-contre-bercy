@@ -16,7 +16,11 @@ Le dossier [`simulateur/`](simulateur/) contient une application JavaScript qui 
 - les charges et impôts propres à l’entreprise, les sommes collectées pour des tiers et le total des reversements publics et sociaux ;
 - la répartition du chiffre d’affaires, le compte de résultat simplifié, l’IS, la TVA, la CFE, la CVAE et la taxe sur les salaires.
 
-Les calculs utilisent **Publicodes 1.10.4 et un instantané du modèle open source de l’Urssaf au 13 décembre 2026** (commit source `001ed3f`), avec les règles 2026. Tout fonctionne dans le navigateur, sans serveur de calcul ni transmission des données. La sauvegarde locale est facultative ; les scénarios peuvent aussi être importés et exportés en JSON.
+Deux espaces distincts partagent le même scénario d’entreprise : **Situation actuelle** applique le droit 2026 ; **Avec le projet** applique séparément les hypothèses de *Stabiliser, produire, partager*. Cette seconde vue est une maquette paramétrique à bascule achevée, sans dividende de croissance : CSG unique, revalorisation du brut, cotisations retraite conservées et fiscalité du projet. Ses conventions, ses paramètres réglables et ses limites sont affichés dans l’application. La part locale d’IS n’est pas inventée lorsque son barème n’est pas renseigné. La vue Projet indique aussi les écarts annuels avec la situation actuelle pour les salaires, le coût employeur, les reversements et la fiscalité.
+
+La situation actuelle utilise **Publicodes 1.10.4 et un instantané du modèle open source de l’Urssaf au 13 décembre 2026** (commit source `001ed3f`), avec les règles 2026. Le moteur du projet est indépendant et ne modifie pas ces règles officielles. Tout fonctionne dans le navigateur, sans serveur de calcul. Tous les paramètres sont synchronisés dans le fragment `#scenario=…` de l’URL et le bouton **Partager** copie ce lien : le fragment n’est pas envoyé au serveur, mais le destinataire du lien voit les montants partagés. La sauvegarde locale est facultative ; les scénarios et les hypothèses du projet peuvent aussi être importés et exportés en JSON.
+
+L’habillage reprend la palette noir, blanc et jaune de [La France Humaniste](https://lafrancehumaniste.fr/), ainsi que ses couleurs secondaires. La police Poppins est auto-hébergée dans `simulateur/public/fonts/`, avec sa licence SIL Open Font License, pour éviter les requêtes vers un fournisseur de polices tiers.
 
 Node.js LTS est nécessaire pour le développement et la construction :
 

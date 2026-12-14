@@ -1,6 +1,9 @@
 import './styles.css'
 import { calculateSimulation } from './fiscal.js'
+import { calculateProjectSimulation } from './project.js'
+import { renderProjectResults } from './project-view.js'
 import { documentationUrl, escapeHtml, formatEuros, formatPercent } from './format.js'
+import { readSharedScenario, writeSharedScenario } from './share.js'
 import {
   createDefaultState,
   createEmployee,
@@ -10,7 +13,11 @@ import {
   saveScenario,
 } from './state.js'
 
+const initialAnchor = window.location.hash && !window.location.hash.startsWith('#scenario=')
+  ? window.location.hash.slice(1)
+  : ''
 let state = createDefaultState()
+let activeModel = new URLSearchParams(window.location.search).get('vue') === 'projet' ? 'project' : 'current'
 let renderFrame = null
 let toastTimer = null
 
@@ -34,6 +41,32 @@ function showToast(message, error = false) {
   toastTimer = setTimeout(() => toast.classList.remove('visible'), 3500)
 }
 
+async function copyShareLink() {
+  try {
+    writeSharedScenario(state)
+    await navigator.clipboard.writeText(window.location.href)
+    showToast('Lien copié. Il contient les montants de ce scénario.')
+  } catch {
+    const field = document.createElement('textarea')
+    field.value = window.location.href
+    field.setAttribute('readonly', '')
+    field.style.position = 'fixed'
+    field.style.opacity = '0'
+    document.body.append(field)
+    let copied = false
+    try {
+      field.select()
+      copied = document.execCommand('copy')
+    } catch {
+      copied = false
+    } finally {
+      field.remove()
+    }
+    if (copied) showToast('Lien copié. Il contient les montants de ce scénario.')
+    else showToast('Copiez l’adresse affichée dans la barre du navigateur.', true)
+  }
+}
+
 function fillCompanyForm() {
   document.querySelectorAll('[data-company]').forEach((input) => {
     const value = state.company[input.dataset.company]
@@ -42,6 +75,45 @@ function fillCompanyForm() {
   })
   document.querySelector('#company-cfeBase').disabled = state.company.cfeExempt
   document.querySelector('#company-cfeRate').disabled = state.company.cfeExempt
+}
+
+function fillProjectForm() {
+  document.querySelectorAll('[data-project]').forEach((input) => {
+    const value = state.project[input.dataset.project]
+    if (input.type === 'checkbox') input.checked = value
+    else input.value = value
+  })
+  document.querySelector('#project-localIsRate').disabled = !state.project.localIsEnabled
+}
+
+function renderModel() {
+  const isProject = activeModel === 'project'
+  document.body.dataset.model = activeModel
+  document.querySelectorAll('[data-action="set-model"]').forEach((button) => {
+    const selected = button.dataset.model === activeModel
+    button.classList.toggle('is-active', selected)
+    button.setAttribute('aria-pressed', String(selected))
+  })
+  document.querySelector('#model-eyebrow').textContent = isProject
+    ? 'Simulateur TPE/PME · Avec le projet'
+    : 'Simulateur TPE/PME · France 2026'
+  document.querySelector('#hero-title').innerHTML = isProject
+    ? 'Et avec<br /><span>le projet&nbsp;?</span>'
+    : 'Où va vraiment<br /><span>votre argent&nbsp;?</span>'
+  document.querySelector('#hero-description').textContent = isProject
+    ? 'Visualisez la bascule vers la CSG unique, la revalorisation du brut et la fiscalité du projet, sans mélanger ces résultats avec le droit actuel.'
+    : 'Du chiffre d’affaires au résultat, visualisez ce qui revient à vos salariés, à la protection sociale, à l’État et aux collectivités.'
+  document.querySelector('#hero-note').innerHTML = isProject
+    ? '<strong>Une maquette, pas une promesse de paie.</strong> Les hypothèses sont réglables et les éléments non définis restent explicitement exclus.'
+    : '<strong>Un chiffre honnête, pas un total trompeur.</strong> Les dépenses de l’entreprise sont distinguées des sommes simplement collectées pour les salariés et les clients.'
+  document.querySelector('#project-banner').hidden = !isProject
+  document.querySelector('#project-inputs').hidden = !isProject
+  document.querySelector('#current-method').hidden = isProject
+  document.querySelector('#project-method').hidden = !isProject
+  document.title = isProject
+    ? 'Avec le projet — Simulateur TPE/PME'
+    : 'Où va mon argent ? — Simulateur TPE/PME'
+  fillProjectForm()
 }
 
 function employeeEditor(employee, index) {
@@ -163,12 +235,12 @@ function renderDistribution(result) {
 
 function employeeResult(employee) {
   const costRows = [
-    { label: 'Net salarié', amount: employee.netAfterTaxAnnual, color: '#167d72' },
-    { label: 'Prélèvement à la source', amount: employee.pasAnnual, color: '#d99a4e' },
-    { label: 'Cotisations salariales', amount: employee.employeeContributionsAnnual, color: '#efb366' },
-    { label: 'Cotisations patronales', amount: employee.employerContributionsAnnual, color: '#e4744f' },
-    { label: 'Taxe sur les salaires', amount: employee.salaryTaxAnnual, color: '#c75c47' },
-    { label: 'Frais annexes', amount: employee.otherCostsAnnual, color: '#8d9b92' },
+    { label: 'Net salarié', amount: employee.netAfterTaxAnnual, color: '#1c7768' },
+    { label: 'Prélèvement à la source', amount: employee.pasAnnual, color: '#F1D13F' },
+    { label: 'Cotisations salariales', amount: employee.employeeContributionsAnnual, color: '#f7b7c4' },
+    { label: 'Cotisations patronales', amount: employee.employerContributionsAnnual, color: '#e83f13' },
+    { label: 'Taxe sur les salaires', amount: employee.salaryTaxAnnual, color: '#3c3cef' },
+    { label: 'Frais annexes', amount: employee.otherCostsAnnual, color: '#48bef9' },
   ]
   const monthlyCost = employee.months > 0 ? employee.employerCostAnnual / employee.months : 0
   const socialRatio = employee.employerCostAnnual > 0
@@ -270,6 +342,15 @@ function renderFiscal(result) {
 
 function renderResults() {
   try {
+    writeSharedScenario(state)
+  } catch (error) {
+    console.error(error)
+  }
+  try {
+    if (activeModel === 'project') {
+      renderProjectResults(calculateProjectSimulation(state), state)
+      return
+    }
     const result = calculateSimulation(state)
     renderSummary(result)
     renderDistribution(result)
@@ -292,6 +373,7 @@ function scheduleResults() {
 function renderAll() {
   fillCompanyForm()
   renderEmployees()
+  renderModel()
   renderResults()
 }
 
@@ -308,6 +390,12 @@ companyForm.addEventListener('input', (event) => {
   if (input.dataset.company) {
     state.company[input.dataset.company] = inputValue(input)
     if (input.dataset.company === 'cfeExempt') fillCompanyForm()
+    scheduleResults()
+    return
+  }
+  if (input.dataset.project) {
+    state.project[input.dataset.project] = inputValue(input)
+    if (input.dataset.project === 'localIsEnabled') fillProjectForm()
     scheduleResults()
     return
   }
@@ -359,6 +447,16 @@ document.addEventListener('click', async (event) => {
   if (!button) return
   const action = button.dataset.action
 
+  if (action === 'set-model') {
+    activeModel = button.dataset.model === 'project' ? 'project' : 'current'
+    const url = new URL(window.location.href)
+    if (activeModel === 'project') url.searchParams.set('vue', 'projet')
+    else url.searchParams.delete('vue')
+    window.history.replaceState({}, '', url)
+    renderModel()
+    renderResults()
+  }
+  if (action === 'share') await copyShareLink()
   if (action === 'print') window.print()
   if (action === 'save') {
     try {
@@ -416,13 +514,59 @@ importFile.addEventListener('change', async () => {
   }
 })
 
+document.querySelectorAll('.input-section').forEach((section) => {
+  section.addEventListener('toggle', () => {
+    if (!section.open) section.open = true
+  })
+})
+
+document.addEventListener('click', (event) => {
+  const link = event.target.closest('a[href^="#"]')
+  if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+  const id = link.getAttribute('href').slice(1)
+  event.preventDefault()
+  if (!id) {
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+    return
+  }
+  const target = document.getElementById(id)
+  if (!target) return
+  if (link.classList.contains('skip-link')) {
+    target.setAttribute('tabindex', '-1')
+    target.focus({ preventScroll: true })
+  }
+  target.scrollIntoView({ behavior: 'smooth' })
+})
+
+let shared = null
 try {
-  const saved = loadSavedScenario()
-  if (saved) state = saved
+  shared = readSharedScenario()
 } catch {
-  deleteSavedScenario()
+  showToast('Le scénario contenu dans ce lien est illisible. La sauvegarde locale va être utilisée.', true)
+}
+if (shared) state = shared
+else {
+  try {
+    const saved = loadSavedScenario()
+    if (saved) state = saved
+  } catch {
+    deleteSavedScenario()
+  }
 }
 renderAll()
+if (initialAnchor) document.getElementById(initialAnchor)?.scrollIntoView()
+
+window.addEventListener('hashchange', () => {
+  try {
+    const sharedFromUrl = readSharedScenario()
+    if (!sharedFromUrl) return
+    state = sharedFromUrl
+    renderAll()
+    showToast('Scénario du lien chargé.')
+  } catch {
+    showToast('Le scénario contenu dans ce lien est illisible.', true)
+  }
+})
 
 if (import.meta.env.PROD && 'serviceWorker' in navigator) {
   window.addEventListener('load', () => {
